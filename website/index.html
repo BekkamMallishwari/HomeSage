@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeSafe – Free Quote</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --hs-bg:#0D1117;
+      --hs-surface:#161B22;
+      --hs-text:#E6EDF3;
+      --hs-muted:#8B949E;
+      --hs-border:#30363D;
+      --hs-gold:#C9A96E;
+      --hs-accent:#A67C52;
+    }
+    [data-theme='light']{
+      --hs-bg:#F7F7F8;
+      --hs-surface:#FFFFFF;
+      --hs-text:#0D1117;
+      --hs-muted:#4B5563;
+      --hs-border:#E5E7EB;
+      --hs-gold:#A67C52;
+      --hs-accent:#A67C52;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family:'DM Sans', sans-serif;
+      background:linear-gradient(135deg, var(--hs-bg) 0%, #1a1f26 100%);
+      color:var(--hs-text);
+      overflow-x:hidden;
+    }
+
+    .container{ max-width:1180px; margin:0 auto; padding:0 18px; }
+
+    /* Animations */
+    @keyframes hs-reveal{
+      from{ opacity:0; transform:translateY(14px); filter:blur(6px);} 
+      to{ opacity:1; transform:translateY(0); filter:blur(0);} 
+    }
+    .hs-reveal{ opacity:0; }
+    .hs-reveal.is-visible{ animation:hs-reveal .75s ease-out forwards; }
+
+    @keyframes hs-float{
+      0%{ transform:translateY(0);} 50%{ transform:translateY(-6px);} 100%{ transform:translateY(0);} }
+    .hs-anim-float{ animation:hs-float 4.5s ease-in-out infinite; }
+
+    /* Top nav */
+    .topbar{
+      padding:18px 0 6px;
+      text-align:center;
+    }
+    .brand{
+      font-family:'Playfair Display', serif;
+      color:var(--hs-gold);
+      font-size:30px;
+      font-weight:800;
+      letter-spacing:.3px;
+    }
+    .navlinks{
+      display:flex;
+      gap:22px;
+      justify-content:center;
+      flex-wrap:wrap;
+      opacity:.9;
+      font-size:14px;
+      margin-top:10px;
+    }
+    .cta-phone{
+      margin-top:6px;
+      font-weight:800;
+      opacity:.95;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid var(--hs-gold);
+      border-radius:14px;
+      padding:10px 16px;
+      background:rgba(0,0,0,.12);
+      font-weight:700;
+    }
+
+    /* Hero grid */
+    .hero{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1.2fr .75fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 980px){ .hero{ grid-template-columns: 1fr; } }
+
+    .card{
+      border:1px solid var(--hs-border);
+      border-radius:18px;
+      background:rgba(22,27,34,.6);
+      padding:18px;
+    }
+    .hero-main{
+      border:1px solid var(--hs-border);
+      background:linear-gradient(135deg, rgba(22,27,34,1) 0%, rgba(13,17,23,1) 100%);
+    }
+
+    .hero-title{
+      font-family:'Playfair Display', serif;
+      color:var(--hs-gold);
+      font-size:34px;
+      font-weight:900;
+      line-height:1.15;
+      margin:0;
+    }
+
+    .subtext{ margin-top:12px; opacity:.9; line-height:1.6; font-size:15px; }
+
+    .tagrow{ margin-top:14px; display:flex; gap:10px; flex-wrap:wrap; }
+    .tag{
+      border:1px solid var(--hs-gold);
+      border-radius:999px;
+      padding:8px 14px;
+      font-weight:800;
+      font-size:13px;
+      background:rgba(0,0,0,.08);
+    }
+
+    .lockrate{
+      margin-top:16px;
+      display:inline-flex;
+      padding:12px 18px;
+      border-radius:14px;
+      background:linear-gradient(135deg, var(--hs-gold) 0%, var(--hs-accent) 100%);
+      color:#0D1117;
+      font-weight:900;
+    }
+
+    .formbox{
+      border:1px solid var(--hs-gold);
+      background:rgba(22,27,34,.35);
+    }
+    .formbox h3{ margin:0; font-size:16px; font-weight:900; }
+    .formsub{ margin-top:6px; color:var(--hs-muted); font-size:13px; }
+    .divider{ border-top:1px solid rgba(201,169,110,.25); margin-top:14px; padding-top:14px; }
+    label{ display:block; color:var(--hs-gold); font-weight:800; font-size:12px; text-transform:uppercase; letter-spacing:.9px; }
+    .inputfake{ height:36px; border-radius:12px; border:1px solid rgba(201,169,110,.35); margin-top:8px; background:rgba(0,0,0,.06); }
+
+    .split{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px; }
+    .split > div{ min-width:120px; }
+
+    .nextbtn{
+      margin-top:14px;
+      height:42px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:14px;
+      border:1px solid var(--hs-gold);
+      background:rgba(0,0,0,.12);
+      font-weight:900;
+    }
+
+    .fineprint{ margin-top:14px; color:var(--hs-muted); font-size:12px; line-height:1.6; }
+
+    .section{ margin-top:18px; }
+    .featuregrid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; flex-wrap:wrap; }
+    @media (max-width: 980px){ .featuregrid{ grid-template-columns:1fr; } }
+
+    .feature{
+      border:1px solid rgba(201,169,110,.25);
+      border-radius:16px;
+      background:rgba(22,27,34,.35);
+      padding:16px;
+    }
+    .feature b{ font-weight:900; }
+    .feature p{ margin:6px 0 0; opacity:.85; font-size:13px; }
+
+    .section-title{
+      font-family:'Playfair Display', serif;
+      color:var(--hs-gold);
+      font-size:24px;
+      font-weight:800;
+      margin:0;
+    }
+
+    .steps{ margin-top:18px; display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+    @media (max-width:980px){ .steps{ grid-template-columns:1fr; } }
+    .step{
+      border:1px solid rgba(201,169,110,.25);
+      border-radius:18px;
+      background:rgba(22,27,34,.35);
+      padding:16px;
+    }
+    .step .num{ font-weight:900; color:var(--hs-gold); }
+    .step p{ margin-top:6px; opacity:.9; font-size:13px; line-height:1.5; }
+
+    footer{
+      margin-top:22px;
+      padding:26px 0 46px;
+      color:var(--hs-muted);
+      font-size:12px;
+      text-align:center;
+    }
+
+    .faq{ margin-top:12px; display:grid; grid-template-columns:1fr; gap:10px; }
+    .faqitem{ padding:12px 14px; border:1px solid rgba(201,169,110,.25); border-radius:16px; background:rgba(22,27,34,.35); }
+    .faqitem b{ font-weight:900; }
+    .faqitem div{ margin-top:8px; opacity:.85; font-size:13px; line-height:1.5; }
+
+    /* Theme toggle */
+    .themeToggle{
+      position:fixed; right:16px; top:16px;
+      z-index:10;
+      border:1px solid rgba(201,169,110,.4);
+      background:rgba(0,0,0,.2);
+      padding:10px 12px;
+      border-radius:14px;
+      color:var(--hs-text);
+      cursor:pointer;
+      font-weight:800;
+    }
+  </style>
+</head>
+<body>
+  <button class="themeToggle" id="themeBtn" type="button">Toggle Theme 🌗</button>
+
+  <div class="container topbar hs-reveal" data-reveal>
+    <div class="brand">HomeSafe</div>
+    <div class="navlinks" aria-label="Navigation">
+      <span>Home</span>
+      <span>How It Works</span>
+      <span>Coverage Plans</span>
+      <span>More</span>
+    </div>
+    <div class="cta-phone">1-800-856-4414</div>
+    <div style="margin-top:10px; display:flex; justify-content:center;">
+      <span class="pill">Get Free Quote</span>
+    </div>
+  </div>
+
+  <div class="container hero" style="margin-top:18px;">
+    <div class="hs-reveal card hero-main" data-reveal>
+      <h1 class="hero-title">Keep the Comfort, Ditch the Repair Bills.</h1>
+      <div class="subtext">
+        Your air conditioning, refrigerator, washer, and other major systems keep your life running—and when they break,
+        the costs add up fast. With HomeSafe, you’re covered.
+      </div>
+      <div class="tagrow">
+        <span class="tag">Highly customizable plans</span>
+        <span class="tag">Trusted, local pre-screened technicians</span>
+        <span class="tag">Easy, flexible payment terms</span>
+        <span class="tag">30-day money-back guarantee</span>
+      </div>
+      <div class="lockrate hs-anim-float">Lock in your monthly rate today!</div>
+    </div>
+
+    <div class="hs-reveal card formbox" data-reveal>
+      <h3>Get Your Free Customized Quote</h3>
+      <div class="formsub">Step 1 of 2 · Tell us about your home</div>
+      <div class="divider">
+        <label>Address</label>
+        <div class="inputfake"></div>
+
+        <div class="split">
+          <div>
+            <label>City</label>
+            <div class="inputfake"></div>
+          </div>
+          <div>
+            <label>State</label>
+            <div class="inputfake"></div>
+          </div>
+        </div>
+
+        <div>
+          <label style="margin-top:12px; display:block;">Zip Code</label>
+          <div class="inputfake"></div>
+        </div>
+
+        <div class="nextbtn">Next</div>
+
+        <div class="fineprint">
+          Questions? Talk with an agent at:<br>
+          <span style="color:var(--hs-text); font-weight:900;">1-800-856-4414</span>
+          <div style="margin-top:10px;">Secure. Free. Easy-to-use.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container section hs-reveal" data-reveal>
+    <div class="featuregrid">
+      <div class="feature"><b>Trusted Techs</b><p>Thousands of pre-screened technicians.</p></div>
+      <div class="feature"><b>24/7 Claims</b><p>File a claim online, anytime.</p></div>
+      <div class="feature"><b>Flexible Payments</b><p>Your home. Your terms.</p></div>
+    </div>
+  </div>
+
+  <div class="container section hs-reveal" data-reveal>
+    <h2 class="section-title">How your coverage with HomeSafe works</h2>
+    <div style="margin-top:6px; color:var(--hs-text); opacity:.85;">Protect your home with a HomeSafe warranty and save thousands of dollars on repair bills.</div>
+    <div class="steps">
+      <div class="step"><div class="num">1. Customize your plan</div><p>Tell us about your home. Work with HomeSafe to select a customized plan.</p></div>
+      <div class="step"><div class="num">2. Request service anytime</div><p>When a system breaks down, request service or file a claim online—24/7.</p></div>
+      <div class="step"><div class="num">3. Schedule your repair</div><p>We help schedule a trusted, pre-screened pro from our network.</p></div>
+    </div>
+  </div>
+
+  <div class="container section hs-reveal" data-reveal>
+    <h2 class="section-title">Yeah, we cover that</h2>
+    <div style="margin-top:6px; color:var(--hs-text); opacity:.85;">Real customer claim highlights (layout preview).</div>
+    <div class="steps" style="grid-template-columns:repeat(3, 1fr); margin-top:18px;">
+      <div class="step"><div class="num" style="color:var(--hs-text); font-size:16px;">Refrigerator</div><p style="margin-top:10px;">Customer's fridge died… we covered the rescue.</p><p style="margin-top:8px; color:var(--hs-muted); font-size:12px;">Real customer claim from 03/2025</p></div>
+      <div class="step"><div class="num" style="color:var(--hs-text); font-size:16px;">Air Conditioning Unit</div><p style="margin-top:10px;">A/C stopped working during a heat wave.</p><p style="margin-top:8px; color:var(--hs-muted); font-size:12px;">Real customer claim from 09/2024</p></div>
+      <div class="step"><div class="num" style="color:var(--hs-text); font-size:16px;">Electric Range</div><p style="margin-top:10px;">Stove stopped working — we helped cover the repair.</p><p style="margin-top:8px; color:var(--hs-muted); font-size:12px;">Real customer claim from 01/2025</p></div>
+    </div>
+  </div>
+
+  <div class="container section hs-reveal" data-reveal>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq">
+      <div class="faqitem"><b>What does a HomeSafe warranty cover?</b><div>Coverage for major systems and appliances. Plans vary by program.</div></div>
+      <div class="faqitem"><b>How is it different than home insurance?</b><div>HomeSafe is a service contract for repair bills; insurance generally protects against certain losses.</div></div>
+      <div class="faqitem"><b>Do I need an inspection or maintenance records?</b><div>Requirements vary by program. A specialist can guide you.</div></div>
+    </div>
+  </div>
+
+  <footer class="hs-reveal" data-reveal>
+    © 2026 HomeSafe · Demo landing (animations + layout)
+  </footer>
+
+  <script>
+    // Reveal on scroll
+    (function(){
+      const els = document.querySelectorAll('[data-reveal]');
+      els.forEach(el => el.classList.add('hs-reveal'));
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting){
+            e.target.classList.add('is-visible');
+            io.unobserve(e.target);
+          }
+        });
+      }, {threshold: 0.15});
+      els.forEach(el=>io.observe(el));
+    })();
+
+    // Theme toggle
+    (function(){
+      const btn = document.getElementById('themeBtn');
+      const stored = localStorage.getItem('hs_theme');
+      if(stored){ document.documentElement.setAttribute('data-theme', stored); }
+      btn.addEventListener('click', ()=>{
+        const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+        const next = cur === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('hs_theme', next);
+      });
+    })();
+  </script>
+</body>
+</html>
+

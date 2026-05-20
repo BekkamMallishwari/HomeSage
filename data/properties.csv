@@ -1,0 +1,1001 @@
+property_id,sector,property_type,bhk,built_up_area,facing,furnishing_status,age_of_property,floor,total_floors,num_amenities,amenities,price,price_per_sqft
+PROP0001,Sector 18,Builder Floor,5,3110,North-West,Fully Furnished,18,2,4,10,"Parking, Gym, Club House, Security, Garden, Swimming Pool, Intercom, CCTV, Power Backup, Lift",21714413,6982.13
+PROP0002,Sector 45,Flat,4,1411,North,Unfurnished,3,0,8,2,"Garden, Security",8049380,5704.73
+PROP0003,Sector 7,Penthouse,3,1214,North-West,Unfurnished,14,15,23,2,"Lift, Security",8319767,6853.19
+PROP0004,Sector 39,Flat,3,1233,West,Unfurnished,4,22,27,5,"Club House, Swimming Pool, Gym, Security, Lift",12245617,9931.56
+PROP0005,Sector 22,Penthouse,3,1454,North-East,Semi-Furnished,9,5,9,8,"Security, Power Backup, Swimming Pool, Parking, Lift, CCTV, Gym, Club House",15155795,10423.52
+PROP0006,Sector 41,Flat,2,1380,North-West,Unfurnished,13,6,9,7,"Parking, Power Backup, CCTV, Swimming Pool, Garden, Club House, Gym",6299695,4565.0
+PROP0007,Sector 49,Flat,5,1980,South,Semi-Furnished,8,0,4,2,"Gym, Club House",15785892,7972.67
+PROP0008,Sector 38,Flat,3,1860,East,Fully Furnished,1,20,23,7,"Club House, Gym, Power Backup, Swimming Pool, Garden, Lift, CCTV",11332686,6092.84
+PROP0009,Sector 32,Flat,5,2215,South,Unfurnished,13,18,20,4,"CCTV, Parking, Power Backup, Club House",10414242,4701.69
+PROP0010,Sector 32,Villa,2,1214,East,Semi-Furnished,15,16,17,9,"Power Backup, Gym, Swimming Pool, Garden, Parking, Intercom, CCTV, Lift, Club House",9868493,8128.91
+PROP0011,Sector 29,Flat,2,1337,East,Unfurnished,4,17,20,6,"Club House, Swimming Pool, Power Backup, CCTV, Gym, Parking",11601634,8677.36
+PROP0012,Sector 22,Flat,2,1775,North-East,Fully Furnished,17,15,23,2,"Garden, Swimming Pool",7926960,4465.89
+PROP0013,Sector 28,Villa,2,1695,West,Unfurnished,19,8,13,4,"Club House, Swimming Pool, Parking, Intercom",15646185,9230.79
+PROP0014,Sector 42,Studio,3,1784,South,Fully Furnished,19,3,8,3,"Security, Club House, Power Backup",8638234,4842.06
+PROP0015,Sector 26,Builder Floor,4,2669,South,Fully Furnished,10,19,25,4,"Power Backup, Security, Lift, Gym",26970900,10105.25
+PROP0016,Sector 22,Villa,1,722,North-West,Fully Furnished,7,3,8,6,"Intercom, Gym, Parking, Swimming Pool, Lift, CCTV",6679661,9251.61
+PROP0017,Sector 16,Studio,3,1487,North,Fully Furnished,8,18,21,6,"Lift, Parking, Club House, CCTV, Swimming Pool, Gym",6387077,4295.28
+PROP0018,Sector 48,Flat,5,2648,North-East,Fully Furnished,13,10,17,4,"Security, Intercom, Garden, Swimming Pool",20743226,7833.54
+PROP0019,Sector 46,Studio,2,915,South,Unfurnished,9,4,8,8,"Gym, Lift, Intercom, Parking, Garden, Swimming Pool, Security, Power Backup",6339709,6928.64
+PROP0020,Sector 32,Penthouse,3,1295,South,Unfurnished,17,15,23,3,"Swimming Pool, Security, Garden",10511910,8117.31
+PROP0021,Sector 10,Flat,2,1093,North-West,Semi-Furnished,0,15,19,9,"Lift, Club House, Power Backup, Garden, Intercom, Security, Gym, Parking, Swimming Pool",14284920,13069.46
+PROP0022,Sector 36,Flat,5,2486,North-East,Unfurnished,11,14,21,5,"CCTV, Parking, Intercom, Security, Power Backup",24740099,9951.77
+PROP0023,Sector 25,Flat,2,1380,West,Unfurnished,6,22,26,10,"Power Backup, Gym, Swimming Pool, CCTV, Lift, Club House, Security, Garden, Intercom, Parking",10853640,7864.96
+PROP0024,Sector 5,Flat,2,1505,West,Unfurnished,15,19,20,8,"Security, Gym, Swimming Pool, Club House, Lift, Intercom, Garden, Parking",6745817,4482.27
+PROP0025,Sector 10,Builder Floor,4,2557,North-West,Unfurnished,4,9,18,3,"Security, Garden, Lift",22124479,8652.51
+PROP0026,Sector 45,Builder Floor,2,975,North-East,Semi-Furnished,14,6,9,4,"Lift, CCTV, Garden, Parking",4935520,5062.07
+PROP0027,Sector 49,Flat,3,1623,South,Unfurnished,19,1,10,7,"Club House, Intercom, Swimming Pool, Gym, Lift, Garden, Parking",11278285,6949.04
+PROP0028,Sector 14,Flat,5,2754,East,Fully Furnished,0,7,16,9,"Gym, Parking, CCTV, Garden, Intercom, Swimming Pool, Power Backup, Security, Lift",21404030,7771.98
+PROP0029,Sector 50,Flat,2,1133,East,Semi-Furnished,0,6,10,4,"CCTV, Lift, Security, Garden",7292744,6436.67
+PROP0030,Sector 5,Flat,2,1629,North,Fully Furnished,11,9,18,2,"Club House, Intercom",8995635,5522.18
+PROP0031,Sector 5,Studio,5,2499,North-East,Unfurnished,18,21,24,10,"Club House, Intercom, Swimming Pool, Garden, CCTV, Security, Lift, Power Backup, Parking, Gym",7781741,3113.94
+PROP0032,Sector 39,Builder Floor,3,2026,East,Semi-Furnished,17,13,19,10,"Club House, CCTV, Security, Parking, Swimming Pool, Lift, Power Backup, Intercom, Garden, Gym",14950479,7379.31
+PROP0033,Sector 34,Flat,3,1570,East,Fully Furnished,18,8,13,9,"Intercom, Club House, Lift, Swimming Pool, Security, CCTV, Power Backup, Gym, Parking",19193794,12225.35
+PROP0034,Sector 20,Villa,5,2386,North-East,Semi-Furnished,12,6,7,10,"Swimming Pool, Club House, Gym, Power Backup, Security, Parking, Intercom, Lift, CCTV, Garden",25337017,10619.03
+PROP0035,Sector 27,Builder Floor,2,1073,East,Unfurnished,3,6,8,6,"Parking, Garden, CCTV, Lift, Swimming Pool, Security",5463027,5091.36
+PROP0036,Sector 45,Flat,1,988,North-West,Fully Furnished,10,3,7,2,"Swimming Pool, Garden",6142558,6217.16
+PROP0037,Sector 22,Flat,4,2096,South,Unfurnished,1,3,5,4,"Lift, Security, Gym, Power Backup",11211185,5348.85
+PROP0038,Sector 10,Villa,4,1433,North-West,Unfurnished,17,14,21,4,"Lift, Power Backup, Gym, Parking",15843285,11056.03
+PROP0039,Sector 41,Flat,4,2211,East,Fully Furnished,19,15,18,7,"Gym, CCTV, Lift, Swimming Pool, Parking, Security, Garden",10098596,4567.43
+PROP0040,Sector 9,Flat,3,1592,West,Fully Furnished,17,14,23,7,"Security, Power Backup, Garden, Swimming Pool, Intercom, Parking, Lift",14195193,8916.58
+PROP0041,Sector 45,Builder Floor,2,1191,East,Unfurnished,14,13,20,7,"Lift, Club House, Intercom, Swimming Pool, Gym, Garden, Parking",5251113,4408.99
+PROP0042,Sector 23,Villa,2,1516,West,Unfurnished,2,0,2,9,"Intercom, Lift, Security, Swimming Pool, Power Backup, Gym, CCTV, Parking, Garden",17494234,11539.73
+PROP0043,Sector 11,Studio,2,959,North-West,Unfurnished,2,19,21,4,"Security, Club House, Gym, Lift",2965033,3091.8
+PROP0044,Sector 18,Builder Floor,3,1552,East,Unfurnished,6,18,23,10,"Club House, Intercom, Parking, Security, Power Backup, Swimming Pool, Lift, Garden, CCTV, Gym",11176425,7201.3
+PROP0045,Sector 6,Flat,3,1932,West,Fully Furnished,17,12,19,5,"Security, Swimming Pool, Lift, CCTV, Parking",9399010,4864.91
+PROP0046,Sector 2,Builder Floor,4,1813,North-West,Unfurnished,2,21,23,9,"Parking, CCTV, Swimming Pool, Gym, Club House, Security, Garden, Intercom, Power Backup",20875678,11514.44
+PROP0047,Sector 36,Villa,2,1211,East,Semi-Furnished,18,14,18,9,"Power Backup, CCTV, Lift, Club House, Parking, Security, Garden, Gym, Intercom",16507419,13631.23
+PROP0048,Sector 42,Builder Floor,2,962,East,Unfurnished,2,21,30,2,"Garden, Lift",6584657,6844.76
+PROP0049,Sector 40,Villa,2,1569,South,Unfurnished,0,8,12,10,"Security, Gym, Power Backup, Intercom, Parking, Lift, Garden, Swimming Pool, Club House, CCTV",21500352,13703.22
+PROP0050,Sector 44,Studio,2,1419,West,Semi-Furnished,0,7,15,7,"Parking, Intercom, Lift, Club House, Security, Garden, Gym",13623432,9600.73
+PROP0051,Sector 28,Villa,2,1169,North-East,Semi-Furnished,14,5,14,2,"Garden, Security",12685518,10851.6
+PROP0052,Sector 49,Flat,3,1286,North,Unfurnished,1,18,21,4,"Club House, Power Backup, Intercom, Parking",10697154,8318.16
+PROP0053,Sector 3,Flat,3,1123,North-West,Unfurnished,15,4,10,9,"Power Backup, CCTV, Gym, Security, Intercom, Garden, Club House, Lift, Parking",9703842,8641.0
+PROP0054,Sector 31,Flat,1,1079,North,Fully Furnished,16,3,11,3,"Intercom, Club House, Lift",8913888,8261.25
+PROP0055,Sector 12,Builder Floor,2,1596,North,Semi-Furnished,17,5,14,9,"Security, Power Backup, Garden, Intercom, Swimming Pool, CCTV, Club House, Parking, Lift",15658359,9811.0
+PROP0056,Sector 2,Villa,2,1025,East,Semi-Furnished,19,13,15,8,"Garden, Parking, Intercom, Gym, Security, Lift, CCTV, Swimming Pool",16104841,15712.04
+PROP0057,Sector 25,Villa,3,1227,North-West,Unfurnished,5,6,13,3,"Parking, Security, Club House",14326171,11675.77
+PROP0058,Sector 46,Flat,2,1564,East,Unfurnished,12,6,10,9,"Intercom, Power Backup, CCTV, Club House, Swimming Pool, Lift, Garden, Parking, Gym",14934929,9549.19
+PROP0059,Sector 5,Villa,2,1385,East,Fully Furnished,16,21,30,3,"CCTV, Parking, Security",10637885,7680.78
+PROP0060,Sector 42,Villa,1,746,West,Fully Furnished,5,14,18,2,"Swimming Pool, Lift",10479686,14047.84
+PROP0061,Sector 37,Builder Floor,4,1674,North,Fully Furnished,13,1,8,8,"Security, CCTV, Intercom, Parking, Lift, Club House, Power Backup, Swimming Pool",10371180,6195.45
+PROP0062,Sector 9,Flat,2,1279,North-East,Semi-Furnished,14,1,6,8,"Club House, CCTV, Intercom, Swimming Pool, Power Backup, Garden, Security, Parking",11197944,8755.23
+PROP0063,Sector 26,Builder Floor,1,889,North,Unfurnished,13,18,23,3,"CCTV, Security, Gym",6521716,7336.01
+PROP0064,Sector 32,Builder Floor,5,2131,North-West,Unfurnished,8,11,17,9,"Parking, Club House, Swimming Pool, Gym, Power Backup, Security, Lift, Garden, CCTV",9539322,4476.45
+PROP0065,Sector 14,Flat,4,2373,North-East,Unfurnished,5,22,23,2,"Power Backup, Club House",12261370,5167.03
+PROP0066,Sector 6,Studio,4,2201,North-West,Unfurnished,19,18,19,9,"CCTV, Gym, Intercom, Garden, Swimming Pool, Lift, Parking, Power Backup, Club House",6554809,2978.1
+PROP0067,Sector 49,Studio,4,2501,North-West,Fully Furnished,4,12,18,2,"Power Backup, Garden",16824384,6727.06
+PROP0068,Sector 13,Flat,3,1811,North-West,Unfurnished,1,21,24,10,"Club House, Garden, Power Backup, CCTV, Gym, Lift, Security, Swimming Pool, Intercom, Parking",23569221,13014.48
+PROP0069,Sector 34,Flat,2,1133,North-East,Semi-Furnished,10,24,25,6,"Security, CCTV, Intercom, Parking, Garden, Club House",13214821,11663.57
+PROP0070,Sector 34,Villa,4,2400,East,Unfurnished,3,4,8,10,"Swimming Pool, CCTV, Gym, Lift, Intercom, Club House, Parking, Garden, Security, Power Backup",50908602,21211.92
+PROP0071,Sector 31,Builder Floor,2,1201,North-West,Fully Furnished,3,20,28,8,"Club House, Parking, Garden, Power Backup, Security, CCTV, Lift, Intercom",11208747,9332.85
+PROP0072,Sector 19,Builder Floor,3,2255,West,Fully Furnished,18,2,11,5,"Lift, Power Backup, Club House, CCTV, Garden",12702714,5633.13
+PROP0073,Sector 18,Penthouse,5,3243,West,Fully Furnished,2,18,19,2,"Lift, Gym",60509629,18658.53
+PROP0074,Sector 35,Villa,2,1615,North-East,Fully Furnished,4,2,9,7,"Lift, Swimming Pool, CCTV, Intercom, Power Backup, Garden, Security",37713367,23351.93
+PROP0075,Sector 20,Flat,2,1785,North,Semi-Furnished,17,5,7,2,"Power Backup, Gym",9942541,5570.05
+PROP0076,Sector 8,Builder Floor,4,2441,East,Unfurnished,2,0,9,4,"Parking, Swimming Pool, Garden, Power Backup",22843483,9358.25
+PROP0077,Sector 22,Villa,2,1617,East,Unfurnished,2,11,18,3,"Power Backup, Swimming Pool, Parking",13203721,8165.57
+PROP0078,Sector 41,Flat,5,1756,North-West,Semi-Furnished,4,8,15,3,"Security, Parking, Club House",8848693,5039.12
+PROP0079,Sector 22,Flat,5,1861,South,Semi-Furnished,16,1,8,9,"Power Backup, CCTV, Security, Swimming Pool, Garden, Lift, Intercom, Gym, Club House",9610824,5164.33
+PROP0080,Sector 47,Builder Floor,1,1236,West,Semi-Furnished,16,11,17,10,"Intercom, Parking, Lift, Gym, Power Backup, Garden, Security, Club House, Swimming Pool, CCTV",6455512,5222.91
+PROP0081,Sector 46,Flat,2,1610,East,Semi-Furnished,0,16,19,9,"Power Backup, Garden, Lift, Gym, Club House, CCTV, Swimming Pool, Security, Parking",17828107,11073.36
+PROP0082,Sector 33,Builder Floor,2,1764,South,Unfurnished,16,15,22,5,"Garden, Power Backup, Club House, Intercom, Security",5655754,3206.21
+PROP0083,Sector 2,Villa,4,2282,East,Fully Furnished,5,8,12,3,"Club House, CCTV, Intercom",46815876,20515.28
+PROP0084,Sector 14,Studio,2,1668,North-East,Unfurnished,4,21,26,9,"CCTV, Lift, Power Backup, Parking, Gym, Club House, Swimming Pool, Security, Intercom",7276102,4362.17
+PROP0085,Sector 35,Builder Floor,2,1596,West,Unfurnished,4,5,13,7,"Swimming Pool, Garden, Lift, Club House, Parking, Security, Power Backup",16250553,10182.05
+PROP0086,Sector 20,Flat,3,1528,West,Unfurnished,15,17,22,7,"Parking, Lift, Garden, CCTV, Power Backup, Gym, Intercom",8712688,5702.02
+PROP0087,Sector 35,Villa,5,2069,North,Fully Furnished,0,3,12,9,"Club House, Security, Garden, Lift, Parking, Gym, Power Backup, CCTV, Intercom",50896371,24599.5
+PROP0088,Sector 23,Flat,2,1534,South,Fully Furnished,3,4,11,7,"Intercom, Security, CCTV, Parking, Lift, Gym, Swimming Pool",12483554,8137.91
+PROP0089,Sector 17,Builder Floor,4,2452,East,Unfurnished,13,16,18,6,"Parking, Gym, Garden, CCTV, Lift, Security",12897779,5260.11
+PROP0090,Sector 41,Studio,4,1435,North,Fully Furnished,17,10,13,7,"Garden, Intercom, Security, CCTV, Gym, Power Backup, Lift",5232476,3646.32
+PROP0091,Sector 24,Flat,3,1494,North,Semi-Furnished,7,17,21,10,"Club House, Garden, Power Backup, Swimming Pool, Security, Parking, Intercom, Lift, CCTV, Gym",12184637,8155.71
+PROP0092,Sector 46,Villa,4,2050,North-East,Semi-Furnished,19,21,30,10,"Gym, Intercom, Garden, Parking, Club House, Security, CCTV, Lift, Swimming Pool, Power Backup",26683422,13016.3
+PROP0093,Sector 46,Builder Floor,5,1532,East,Fully Furnished,17,1,10,5,"Garden, Gym, Intercom, Swimming Pool, CCTV",11903565,7769.95
+PROP0094,Sector 46,Flat,4,2108,South,Semi-Furnished,14,6,10,10,"Security, Parking, Lift, Club House, Swimming Pool, Gym, Intercom, Power Backup, CCTV, Garden",21373025,10139.01
+PROP0095,Sector 4,Flat,4,1860,North-East,Semi-Furnished,2,0,6,6,"Parking, Power Backup, Security, Garden, CCTV, Lift",20255567,10890.09
+PROP0096,Sector 16,Villa,2,1171,East,Fully Furnished,13,2,8,2,"Lift, Club House",9110743,7780.31
+PROP0097,Sector 17,Flat,2,1107,East,Semi-Furnished,5,15,16,10,"Lift, Gym, Security, Club House, Intercom, CCTV, Power Backup, Garden, Parking, Swimming Pool",8798404,7947.97
+PROP0098,Sector 49,Flat,2,1636,West,Semi-Furnished,6,22,29,5,"Swimming Pool, Club House, Intercom, Garden, CCTV",14485723,8854.35
+PROP0099,Sector 39,Flat,3,1181,North-East,Fully Furnished,12,6,12,4,"Intercom, Gym, Power Backup, Garden",12503268,10587.02
+PROP0100,Sector 23,Villa,1,1037,West,Unfurnished,3,17,19,10,"Power Backup, Intercom, Swimming Pool, Club House, Parking, CCTV, Security, Lift, Gym, Garden",10695383,10313.77
+PROP0101,Sector 40,Flat,3,2022,North,Unfurnished,13,2,5,9,"Parking, Lift, Intercom, Swimming Pool, CCTV, Club House, Security, Power Backup, Gym",13672709,6761.97
+PROP0102,Sector 23,Flat,2,978,East,Unfurnished,11,7,11,8,"Intercom, Gym, Power Backup, Lift, Parking, Club House, Garden, Swimming Pool",6416759,6561.1
+PROP0103,Sector 37,Flat,3,1576,North-West,Semi-Furnished,12,16,21,7,"Lift, Intercom, Swimming Pool, CCTV, Power Backup, Gym, Club House",10521326,6675.97
+PROP0104,Sector 18,Studio,3,2219,South,Unfurnished,9,7,13,2,"Garden, Swimming Pool",10762981,4850.37
+PROP0105,Sector 34,Villa,2,971,West,Unfurnished,18,21,24,7,"Gym, Security, CCTV, Club House, Power Backup, Lift, Intercom",13482586,13885.26
+PROP0106,Sector 11,Builder Floor,3,1456,East,Unfurnished,2,3,6,4,"CCTV, Swimming Pool, Club House, Parking",5517260,3789.33
+PROP0107,Sector 38,Flat,2,1697,North-West,Unfurnished,7,13,18,8,"Security, Lift, Garden, Gym, Parking, Swimming Pool, Intercom, CCTV",8140686,4797.1
+PROP0108,Sector 10,Builder Floor,2,1457,North-East,Unfurnished,16,15,17,6,"Club House, Swimming Pool, Garden, Power Backup, Lift, CCTV",9854363,6763.46
+PROP0109,Sector 26,Flat,4,1665,South,Fully Furnished,7,9,14,6,"Security, Parking, Swimming Pool, Power Backup, Club House, Garden",19047600,11440.0
+PROP0110,Sector 33,Builder Floor,1,1241,North-East,Fully Furnished,9,9,14,2,"Swimming Pool, Club House",5189462,4181.68
+PROP0111,Sector 13,Flat,3,1890,East,Fully Furnished,0,23,30,5,"Club House, Gym, Swimming Pool, Power Backup, Lift",26331845,13932.19
+PROP0112,Sector 32,Flat,3,1199,West,Unfurnished,5,19,25,3,"Power Backup, Intercom, Lift",6712219,5598.18
+PROP0113,Sector 50,Flat,2,1326,South,Semi-Furnished,9,23,28,3,"Power Backup, Garden, Parking",7133087,5379.4
+PROP0114,Sector 25,Flat,2,1735,West,Fully Furnished,17,16,19,8,"Parking, Lift, Club House, CCTV, Power Backup, Swimming Pool, Intercom, Security",14438760,8322.05
+PROP0115,Sector 46,Builder Floor,4,2284,East,Semi-Furnished,15,6,11,3,"Intercom, Gym, Lift",15235663,6670.61
+PROP0116,Sector 44,Builder Floor,3,1808,East,Fully Furnished,2,3,4,10,"Garden, CCTV, Parking, Club House, Security, Gym, Intercom, Swimming Pool, Lift, Power Backup",23058648,12753.68
+PROP0117,Sector 35,Flat,4,1606,South,Unfurnished,14,15,17,10,"Gym, Parking, Lift, Power Backup, Garden, Swimming Pool, Club House, CCTV, Security, Intercom",18465389,11497.75
+PROP0118,Sector 14,Builder Floor,4,2317,East,Fully Furnished,6,21,30,5,"Garden, Intercom, Power Backup, Gym, Lift",12332287,5322.52
+PROP0119,Sector 39,Flat,3,1526,North,Unfurnished,1,14,19,4,"Gym, Parking, Garden, Intercom",15759438,10327.29
+PROP0120,Sector 18,Villa,1,893,North-West,Fully Furnished,1,8,16,7,"Club House, Gym, Garden, Swimming Pool, Intercom, CCTV, Parking",14416044,16143.39
+PROP0121,Sector 18,Flat,1,1180,East,Unfurnished,18,16,20,5,"Lift, Swimming Pool, Gym, Power Backup, Parking",7863432,6663.93
+PROP0122,Sector 10,Flat,1,714,North-West,Semi-Furnished,5,12,15,6,"Lift, Garden, Security, Gym, Power Backup, Intercom",8047975,11271.67
+PROP0123,Sector 10,Studio,3,1857,North-West,Fully Furnished,18,22,30,5,"Swimming Pool, Parking, Gym, Power Backup, Garden",12608256,6789.58
+PROP0124,Sector 25,Studio,1,734,North-West,Semi-Furnished,5,6,15,9,"Security, Parking, Intercom, Lift, Power Backup, Gym, Swimming Pool, Garden, Club House",4861561,6623.38
+PROP0125,Sector 43,Flat,5,1750,West,Semi-Furnished,8,8,17,3,"Parking, Gym, Intercom",7531158,4303.52
+PROP0126,Sector 21,Flat,3,1337,North,Fully Furnished,6,23,32,10,"Garden, Lift, Club House, Parking, CCTV, Intercom, Security, Power Backup, Swimming Pool, Gym",15420811,11533.89
+PROP0127,Sector 24,Flat,4,2384,North,Fully Furnished,14,13,14,7,"Parking, Security, Intercom, Club House, Lift, Garden, Power Backup",16570075,6950.53
+PROP0128,Sector 16,Flat,3,1754,North-West,Fully Furnished,9,1,9,8,"Gym, CCTV, Parking, Lift, Club House, Intercom, Garden, Swimming Pool",10760022,6134.56
+PROP0129,Sector 15,Penthouse,4,1658,North,Semi-Furnished,15,13,18,9,"Power Backup, Garden, Club House, CCTV, Intercom, Swimming Pool, Gym, Security, Lift",16430723,9909.97
+PROP0130,Sector 25,Flat,1,964,East,Semi-Furnished,1,8,15,6,"Intercom, Parking, Security, CCTV, Swimming Pool, Club House",8374119,8686.85
+PROP0131,Sector 16,Penthouse,5,1998,North-West,Unfurnished,11,0,4,6,"Power Backup, Swimming Pool, Garden, CCTV, Gym, Parking",17924004,8970.97
+PROP0132,Sector 1,Flat,5,2702,North-East,Semi-Furnished,3,22,26,8,"CCTV, Lift, Swimming Pool, Club House, Garden, Security, Gym, Parking",21285495,7877.68
+PROP0133,Sector 5,Studio,2,1166,North-West,Semi-Furnished,2,18,27,3,"Gym, CCTV, Garden",4586428,3933.47
+PROP0134,Sector 28,Builder Floor,2,1115,West,Semi-Furnished,6,11,18,10,"Intercom, Lift, CCTV, Swimming Pool, Parking, Security, Power Backup, Gym, Club House, Garden",9239509,8286.56
+PROP0135,Sector 20,Builder Floor,2,1183,West,Fully Furnished,3,21,24,9,"Power Backup, Club House, Gym, Swimming Pool, Security, Parking, Intercom, Lift, CCTV",8233067,6959.48
+PROP0136,Sector 21,Flat,2,1487,North-West,Unfurnished,15,19,25,3,"Intercom, Security, Swimming Pool",10682354,7183.83
+PROP0137,Sector 14,Penthouse,3,1556,North-West,Fully Furnished,2,10,11,9,"Security, Lift, Power Backup, Swimming Pool, Parking, Gym, Intercom, Garden, Club House",22323775,14346.9
+PROP0138,Sector 9,Builder Floor,5,2618,North,Fully Furnished,12,13,19,5,"Parking, Intercom, Garden, Swimming Pool, Gym",21060310,8044.43
+PROP0139,Sector 25,Builder Floor,1,835,North-West,Semi-Furnished,11,1,9,3,"CCTV, Parking, Swimming Pool",5249367,6286.67
+PROP0140,Sector 46,Penthouse,3,1176,West,Unfurnished,11,2,3,10,"Club House, Garden, CCTV, Intercom, Power Backup, Lift, Swimming Pool, Gym, Parking, Security",19220463,16343.93
+PROP0141,Sector 12,Villa,2,1206,West,Unfurnished,3,23,28,10,"Gym, CCTV, Swimming Pool, Power Backup, Club House, Intercom, Lift, Garden, Security, Parking",24336233,20179.3
+PROP0142,Sector 22,Flat,2,1325,North,Unfurnished,5,10,19,3,"Power Backup, Intercom, CCTV",6489519,4897.75
+PROP0143,Sector 49,Villa,3,1636,West,Unfurnished,10,0,1,9,"CCTV, Parking, Lift, Intercom, Club House, Power Backup, Garden, Swimming Pool, Gym",20014776,12233.97
+PROP0144,Sector 41,Flat,1,1070,North-East,Fully Furnished,17,14,15,4,"Garden, Swimming Pool, Club House, CCTV",5178948,4840.14
+PROP0145,Sector 33,Builder Floor,5,2978,North,Fully Furnished,0,17,25,2,"Club House, Power Backup",13297228,4465.15
+PROP0146,Sector 28,Villa,5,2227,East,Fully Furnished,14,10,16,3,"Power Backup, Intercom, Security",27299707,12258.51
+PROP0147,Sector 2,Villa,4,2786,South,Unfurnished,13,13,18,8,"Security, Swimming Pool, Lift, Parking, Garden, Gym, Club House, Intercom",47480879,17042.67
+PROP0148,Sector 43,Flat,3,1430,North-East,Semi-Furnished,15,11,19,4,"Security, Power Backup, Gym, Club House",5685330,3975.76
+PROP0149,Sector 33,Villa,3,1298,West,Unfurnished,17,8,10,3,"CCTV, Lift, Garden",6566240,5058.74
+PROP0150,Sector 49,Flat,3,1133,East,Fully Furnished,19,9,10,7,"Security, Lift, Gym, Garden, Power Backup, Intercom, Club House",8652513,7636.82
+PROP0151,Sector 37,Studio,2,1699,West,Semi-Furnished,16,24,27,5,"Parking, Swimming Pool, Lift, Intercom, CCTV",6590982,3879.33
+PROP0152,Sector 23,Flat,2,1133,East,Semi-Furnished,1,8,11,8,"Garden, Swimming Pool, Club House, Lift, Intercom, Power Backup, CCTV, Gym",8846404,7807.95
+PROP0153,Sector 17,Builder Floor,2,1193,South,Fully Furnished,4,9,10,2,"Gym, Intercom",7561442,6338.17
+PROP0154,Sector 12,Flat,3,1759,North-East,Unfurnished,13,11,12,7,"Lift, CCTV, Garden, Power Backup, Club House, Security, Swimming Pool",18457232,10493.03
+PROP0155,Sector 36,Flat,2,1585,East,Fully Furnished,18,9,16,6,"CCTV, Gym, Club House, Intercom, Power Backup, Security",15018811,9475.59
+PROP0156,Sector 45,Flat,4,2639,East,Fully Furnished,17,11,16,8,"Gym, Lift, Security, CCTV, Garden, Parking, Intercom, Power Backup",16638972,6305.03
+PROP0157,Sector 21,Flat,4,1718,North-West,Unfurnished,15,24,26,2,"Swimming Pool, CCTV",12731396,7410.59
+PROP0158,Sector 37,Flat,5,2979,North,Fully Furnished,17,17,18,8,"Gym, CCTV, Garden, Power Backup, Parking, Security, Lift, Club House",20398216,6847.34
+PROP0159,Sector 45,Builder Floor,1,760,North-West,Semi-Furnished,1,12,20,7,"Gym, Garden, Club House, Parking, Lift, Security, Power Backup",4617437,6075.57
+PROP0160,Sector 27,Flat,3,2110,North,Unfurnished,4,0,2,4,"Lift, Parking, Security, Power Backup",12220133,5791.53
+PROP0161,Sector 50,Flat,3,2087,North-West,Semi-Furnished,10,3,10,3,"CCTV, Club House, Power Backup",10507713,5034.84
+PROP0162,Sector 49,Villa,1,865,North-West,Unfurnished,1,20,21,6,"Power Backup, Security, Swimming Pool, Club House, Lift, Garden",12106605,13996.08
+PROP0163,Sector 18,Penthouse,3,2191,West,Fully Furnished,1,17,22,2,"CCTV, Security",41632000,19001.37
+PROP0164,Sector 44,Flat,3,2232,North,Unfurnished,9,15,24,2,"CCTV, Swimming Pool",21715621,9729.22
+PROP0165,Sector 14,Builder Floor,1,1215,North-East,Semi-Furnished,11,10,17,10,"Swimming Pool, Lift, Power Backup, Security, Gym, Garden, CCTV, Parking, Club House, Intercom",6464962,5320.96
+PROP0166,Sector 34,Flat,5,1726,East,Semi-Furnished,12,9,16,7,"Swimming Pool, Lift, Garden, CCTV, Club House, Parking, Intercom",19099419,11065.71
+PROP0167,Sector 10,Villa,1,1112,North-East,Unfurnished,18,20,27,4,"Power Backup, CCTV, Lift, Swimming Pool",13381372,12033.61
+PROP0168,Sector 26,Builder Floor,2,1596,North,Semi-Furnished,17,14,15,10,"Security, CCTV, Parking, Lift, Gym, Intercom, Garden, Club House, Power Backup, Swimming Pool",12945091,8110.96
+PROP0169,Sector 12,Flat,2,1481,West,Fully Furnished,13,13,21,8,"Swimming Pool, Gym, Garden, Security, Parking, Club House, Power Backup, CCTV",18459734,12464.37
+PROP0170,Sector 34,Villa,3,1171,West,Semi-Furnished,11,24,27,9,"Club House, Intercom, Lift, Power Backup, Gym, CCTV, Garden, Parking, Swimming Pool",20742706,17713.67
+PROP0171,Sector 42,Penthouse,4,1772,East,Fully Furnished,19,13,22,2,"Swimming Pool, Power Backup",22874369,12908.79
+PROP0172,Sector 26,Flat,1,1078,East,Semi-Furnished,8,7,14,6,"Gym, Parking, Security, CCTV, Swimming Pool, Garden",11686691,10841.09
+PROP0173,Sector 30,Villa,4,2022,North-East,Fully Furnished,13,3,12,3,"Gym, Swimming Pool, CCTV",13392609,6623.45
+PROP0174,Sector 12,Flat,3,1812,North-West,Semi-Furnished,0,0,8,3,"CCTV, Parking, Security",23744325,13103.93
+PROP0175,Sector 30,Villa,3,1295,South,Semi-Furnished,17,15,23,5,"Gym, Intercom, Club House, Parking, Garden",7440766,5745.77
+PROP0176,Sector 29,Villa,3,1242,North,Semi-Furnished,7,22,31,10,"Club House, Intercom, Lift, Swimming Pool, Power Backup, CCTV, Security, Parking, Gym, Garden",20077273,16165.28
+PROP0177,Sector 27,Flat,3,2290,North-East,Unfurnished,7,16,19,5,"Club House, Lift, CCTV, Power Backup, Gym",13425528,5862.68
+PROP0178,Sector 22,Penthouse,2,1755,North-East,Fully Furnished,11,10,13,4,"Security, CCTV, Club House, Gym",17975678,10242.55
+PROP0179,Sector 20,Villa,2,1432,North,Fully Furnished,11,0,6,5,"Swimming Pool, Garden, Lift, Security, Club House",15204076,10617.37
+PROP0180,Sector 29,Builder Floor,3,1281,North,Unfurnished,10,7,11,6,"Parking, Club House, Garden, Swimming Pool, Security, Lift",9342032,7292.77
+PROP0181,Sector 40,Flat,2,1173,East,Fully Furnished,1,4,7,4,"Parking, Gym, CCTV, Garden",11404263,9722.3
+PROP0182,Sector 27,Flat,2,1203,North-West,Fully Furnished,4,19,24,9,"CCTV, Security, Power Backup, Club House, Parking, Lift, Swimming Pool, Intercom, Garden",8916757,7412.1
+PROP0183,Sector 11,Villa,3,1534,West,Fully Furnished,14,18,19,2,"Club House, Power Backup",8767960,5715.75
+PROP0184,Sector 6,Studio,3,1974,North-West,Unfurnished,5,20,22,7,"Lift, Swimming Pool, Garden, CCTV, Gym, Parking, Power Backup",7829963,3966.55
+PROP0185,Sector 45,Studio,3,1556,West,Semi-Furnished,0,19,21,2,"Lift, Club House",7911833,5084.73
+PROP0186,Sector 19,Flat,2,1334,North-East,Semi-Furnished,11,9,11,10,"Power Backup, Club House, Lift, Gym, Parking, Swimming Pool, Garden, Intercom, CCTV, Security",10386862,7786.25
+PROP0187,Sector 3,Penthouse,5,2630,West,Unfurnished,10,7,10,2,"CCTV, Garden",40008620,15212.4
+PROP0188,Sector 48,Flat,3,1186,North-West,Fully Furnished,7,24,32,8,"Lift, Intercom, Swimming Pool, Gym, Security, Power Backup, Club House, Parking",11743937,9902.14
+PROP0189,Sector 8,Flat,3,1315,North-West,Semi-Furnished,2,10,17,5,"Garden, Club House, Swimming Pool, Power Backup, Lift",16522592,12564.71
+PROP0190,Sector 16,Villa,3,1927,South,Fully Furnished,11,4,13,5,"Gym, Swimming Pool, Power Backup, CCTV, Garden",16570069,8598.89
+PROP0191,Sector 34,Builder Floor,2,1407,North,Unfurnished,13,14,19,3,"Power Backup, CCTV, Lift",12220457,8685.47
+PROP0192,Sector 48,Flat,4,2237,North-West,Unfurnished,1,15,19,8,"Power Backup, Garden, Club House, Lift, Swimming Pool, CCTV, Parking, Security",21200706,9477.29
+PROP0193,Sector 32,Builder Floor,5,1683,South,Fully Furnished,8,2,9,10,"Garden, Power Backup, Club House, Gym, CCTV, Lift, Swimming Pool, Parking, Intercom, Security",9790584,5817.34
+PROP0194,Sector 50,Builder Floor,1,819,West,Fully Furnished,0,8,9,3,"Power Backup, Security, Garden",5072213,6193.18
+PROP0195,Sector 10,Penthouse,2,1344,North-East,Semi-Furnished,7,12,15,9,"Swimming Pool, Security, Garden, Lift, CCTV, Club House, Power Backup, Intercom, Gym",28031013,20856.41
+PROP0196,Sector 33,Penthouse,3,2044,North-East,Semi-Furnished,12,6,13,9,"Garden, Gym, Club House, Intercom, Lift, Power Backup, Parking, CCTV, Swimming Pool",16874878,8255.81
+PROP0197,Sector 11,Villa,2,1431,North-East,Fully Furnished,9,23,24,8,"Lift, CCTV, Intercom, Security, Power Backup, Garden, Gym, Swimming Pool",11009023,7693.24
+PROP0198,Sector 28,Builder Floor,4,2521,West,Fully Furnished,2,7,10,9,"Club House, Parking, Lift, Security, Swimming Pool, Intercom, Power Backup, Gym, Garden",22851225,9064.35
+PROP0199,Sector 32,Builder Floor,4,2248,North,Semi-Furnished,5,5,8,10,"Garden, Security, Lift, Swimming Pool, Gym, CCTV, Intercom, Power Backup, Parking, Club House",12948808,5760.15
+PROP0200,Sector 12,Penthouse,3,1627,North-West,Unfurnished,3,16,18,5,"Intercom, Parking, Security, Club House, Lift",34462214,21181.45
+PROP0201,Sector 33,Flat,3,1978,East,Semi-Furnished,2,15,21,3,"Gym, Security, Power Backup",10568242,5342.89
+PROP0202,Sector 8,Studio,3,2004,North,Fully Furnished,13,10,17,3,"Lift, Security, Intercom",15862432,7915.39
+PROP0203,Sector 29,Flat,5,2422,North-East,Unfurnished,15,16,23,8,"Swimming Pool, Security, CCTV, Garden, Parking, Lift, Club House, Intercom",18784021,7755.58
+PROP0204,Sector 29,Villa,3,1403,North,Semi-Furnished,14,13,21,10,"Garden, Power Backup, Swimming Pool, CCTV, Gym, Lift, Security, Parking, Intercom, Club House",17995828,12826.68
+PROP0205,Sector 2,Flat,3,1116,North-West,Semi-Furnished,12,0,3,3,"Swimming Pool, Power Backup, CCTV",11433534,10245.1
+PROP0206,Sector 2,Villa,5,1916,North-East,Fully Furnished,0,11,12,9,"Club House, Gym, Power Backup, Swimming Pool, Lift, CCTV, Intercom, Parking, Security",49234513,25696.51
+PROP0207,Sector 30,Flat,3,1680,West,Fully Furnished,16,19,24,10,"Parking, Club House, Intercom, CCTV, Power Backup, Garden, Swimming Pool, Gym, Lift, Security",8238909,4904.11
+PROP0208,Sector 17,Flat,2,1541,East,Fully Furnished,13,8,12,2,"Intercom, Lift",10148841,6585.88
+PROP0209,Sector 12,Villa,3,1425,East,Unfurnished,4,5,9,2,"Gym, Garden",25591536,17958.97
+PROP0210,Sector 38,Villa,3,1997,North-East,Unfurnished,10,20,25,5,"Lift, Gym, Parking, Intercom, Security",12806177,6412.71
+PROP0211,Sector 20,Builder Floor,3,1280,North,Unfurnished,5,0,8,4,"Parking, CCTV, Garden, Security",6893649,5385.66
+PROP0212,Sector 29,Flat,3,1213,East,Unfurnished,11,1,2,5,"Swimming Pool, Club House, Security, Gym, Lift",9085818,7490.37
+PROP0213,Sector 21,Builder Floor,3,1475,North-East,Fully Furnished,0,0,9,2,"Club House, CCTV",13498468,9151.5
+PROP0214,Sector 19,Villa,5,2862,East,Semi-Furnished,14,9,12,4,"CCTV, Power Backup, Intercom, Gym",29365962,10260.64
+PROP0215,Sector 21,Studio,3,2065,West,Semi-Furnished,11,1,6,3,"Lift, Intercom, Gym",12619005,6110.9
+PROP0216,Sector 25,Villa,2,1040,West,Unfurnished,3,17,22,2,"Garden, Intercom",12615323,12130.12
+PROP0217,Sector 3,Villa,5,3086,South,Unfurnished,16,16,17,9,"Garden, Intercom, Parking, CCTV, Gym, Swimming Pool, Power Backup, Security, Club House",42007115,13612.16
+PROP0218,Sector 43,Flat,4,2629,East,Unfurnished,16,22,24,4,"Club House, Parking, CCTV, Lift",9028235,3434.09
+PROP0219,Sector 12,Builder Floor,4,2706,East,Semi-Furnished,7,1,3,3,"Garden, Gym, Parking",28718778,10613.0
+PROP0220,Sector 40,Flat,1,793,East,Semi-Furnished,12,5,6,8,"CCTV, Parking, Club House, Swimming Pool, Garden, Intercom, Lift, Power Backup",5824259,7344.59
+PROP0221,Sector 38,Penthouse,2,974,South,Fully Furnished,6,14,22,6,"Garden, Gym, Swimming Pool, Power Backup, Security, Parking",9491930,9745.31
+PROP0222,Sector 31,Flat,4,1385,South,Unfurnished,3,8,13,9,"Parking, Lift, Swimming Pool, Security, Club House, CCTV, Power Backup, Intercom, Garden",13872927,10016.55
+PROP0223,Sector 13,Builder Floor,3,1679,East,Fully Furnished,2,19,21,8,"Swimming Pool, Parking, CCTV, Gym, Garden, Power Backup, Club House, Lift",20227232,12047.19
+PROP0224,Sector 13,Villa,3,1873,West,Fully Furnished,18,18,21,7,"CCTV, Intercom, Swimming Pool, Gym, Garden, Security, Parking",31068827,16587.73
+PROP0225,Sector 32,Studio,5,2528,North,Semi-Furnished,7,19,23,2,"Intercom, Club House",9226156,3649.59
+PROP0226,Sector 13,Villa,3,1164,West,Unfurnished,4,6,11,2,"Security, Gym",18423779,15827.99
+PROP0227,Sector 37,Villa,4,1531,South,Semi-Furnished,8,14,23,3,"CCTV, Lift, Garden",14826080,9683.92
+PROP0228,Sector 44,Villa,1,720,North,Unfurnished,8,20,22,4,"Parking, Club House, CCTV, Power Backup",11748067,16316.76
+PROP0229,Sector 8,Studio,3,1832,South,Semi-Furnished,1,14,20,2,"Security, Parking",16216070,8851.57
+PROP0230,Sector 8,Builder Floor,2,1210,North,Unfurnished,19,16,25,2,"Garden, Gym",8809097,7280.25
+PROP0231,Sector 4,Flat,5,2111,North-East,Semi-Furnished,14,17,23,4,"Power Backup, Garden, Lift, Swimming Pool",17897644,8478.28
+PROP0232,Sector 12,Flat,2,1735,West,Fully Furnished,1,4,10,9,"Gym, Club House, Power Backup, Security, Lift, Parking, Swimming Pool, CCTV, Intercom",28616402,16493.6
+PROP0233,Sector 26,Villa,2,1059,North-East,Fully Furnished,15,1,2,10,"Gym, Club House, Parking, CCTV, Security, Intercom, Lift, Garden, Swimming Pool, Power Backup",17455740,16483.23
+PROP0234,Sector 48,Flat,2,1066,South,Unfurnished,8,20,22,2,"Gym, CCTV",8108846,7606.8
+PROP0235,Sector 24,Flat,3,2182,West,Fully Furnished,0,14,15,4,"Intercom, Power Backup, Security, Gym",20154129,9236.54
+PROP0236,Sector 5,Flat,1,916,East,Unfurnished,11,5,14,3,"CCTV, Swimming Pool, Power Backup",4427393,4833.4
+PROP0237,Sector 8,Flat,5,2973,South,Semi-Furnished,5,24,28,3,"Swimming Pool, CCTV, Club House",32663914,10986.85
+PROP0238,Sector 42,Flat,4,2531,North-West,Fully Furnished,7,9,17,2,"Garden, Security",21148773,8355.9
+PROP0239,Sector 8,Builder Floor,4,1876,North,Fully Furnished,6,23,25,7,"Security, Power Backup, Lift, Parking, Club House, Swimming Pool, Intercom",21058679,11225.31
+PROP0240,Sector 6,Builder Floor,3,1498,North,Semi-Furnished,16,5,8,4,"Intercom, Power Backup, Swimming Pool, Garden",5547700,3703.4
+PROP0241,Sector 24,Villa,2,1129,North,Fully Furnished,7,10,17,6,"Power Backup, Intercom, Swimming Pool, Gym, Garden, Club House",13918978,12328.59
+PROP0242,Sector 2,Villa,2,1352,East,Fully Furnished,19,5,13,9,"Club House, Intercom, Security, Lift, CCTV, Gym, Power Backup, Swimming Pool, Garden",23534688,17407.31
+PROP0243,Sector 5,Builder Floor,2,1299,North-West,Unfurnished,13,0,9,5,"Power Backup, Parking, Gym, Security, Intercom",5419732,4172.23
+PROP0244,Sector 6,Flat,1,863,East,Fully Furnished,19,24,28,10,"Intercom, Security, Gym, Swimming Pool, CCTV, Garden, Club House, Lift, Power Backup, Parking",4509739,5225.65
+PROP0245,Sector 11,Villa,4,2796,West,Fully Furnished,9,10,13,10,"Gym, Swimming Pool, Intercom, Club House, Security, Lift, CCTV, Power Backup, Parking, Garden",22221381,7947.56
+PROP0246,Sector 34,Flat,3,2008,North-West,Semi-Furnished,1,9,10,10,"Club House, Gym, Lift, Power Backup, CCTV, Garden, Swimming Pool, Security, Parking, Intercom",31105066,15490.57
+PROP0247,Sector 45,Flat,2,1151,South,Unfurnished,8,1,2,2,"Club House, Gym",6651619,5778.99
+PROP0248,Sector 47,Flat,3,1536,West,Fully Furnished,0,1,6,9,"Parking, Power Backup, Swimming Pool, Gym, Lift, Security, Intercom, Club House, CCTV",14482511,9428.72
+PROP0249,Sector 17,Flat,4,2695,West,Semi-Furnished,6,21,22,8,"Lift, Swimming Pool, Gym, Garden, Club House, CCTV, Parking, Intercom",18961339,7035.75
+PROP0250,Sector 37,Builder Floor,2,1034,North-West,Fully Furnished,7,10,17,6,"Intercom, Garden, Lift, Gym, Swimming Pool, Parking",7137723,6903.02
+PROP0251,Sector 36,Penthouse,4,1745,East,Fully Furnished,12,21,29,5,"Club House, Gym, Garden, Parking, CCTV",34309852,19661.81
+PROP0252,Sector 4,Flat,1,1295,South,Fully Furnished,19,24,32,4,"Club House, Gym, Swimming Pool, Security",10242375,7909.17
+PROP0253,Sector 2,Villa,3,1700,North-West,Fully Furnished,18,17,25,8,"Club House, CCTV, Gym, Parking, Intercom, Lift, Swimming Pool, Garden",29539448,17376.15
+PROP0254,Sector 32,Flat,2,1588,South,Semi-Furnished,17,2,4,9,"Lift, Power Backup, Club House, Gym, Garden, CCTV, Intercom, Security, Parking",8388535,5282.45
+PROP0255,Sector 2,Villa,3,1431,North,Unfurnished,9,23,26,9,"Parking, Security, Gym, Lift, CCTV, Power Backup, Garden, Swimming Pool, Club House",26144227,18269.9
+PROP0256,Sector 27,Builder Floor,2,1330,South,Unfurnished,9,0,1,3,"Power Backup, Club House, Intercom",5910373,4443.89
+PROP0257,Sector 14,Flat,4,2188,West,Unfurnished,0,9,14,6,"Gym, Parking, Power Backup, Intercom, Security, Garden",14925881,6821.7
+PROP0258,Sector 22,Villa,3,2180,North,Unfurnished,16,15,21,8,"Swimming Pool, Garden, Gym, Lift, Intercom, Club House, Parking, CCTV",15444800,7084.77
+PROP0259,Sector 7,Flat,4,2686,North-West,Fully Furnished,9,7,16,8,"CCTV, Swimming Pool, Club House, Security, Intercom, Parking, Garden, Power Backup",13230513,4925.73
+PROP0260,Sector 23,Builder Floor,4,2535,North-East,Unfurnished,11,20,24,3,"Club House, Swimming Pool, Parking",11539326,4552.0
+PROP0261,Sector 47,Studio,3,1205,East,Semi-Furnished,9,8,13,2,"Intercom, CCTV",5420332,4498.2
+PROP0262,Sector 35,Builder Floor,2,1415,West,Unfurnished,16,10,19,10,"Gym, Intercom, Swimming Pool, CCTV, Parking, Lift, Power Backup, Garden, Security, Club House",12155559,8590.5
+PROP0263,Sector 26,Flat,2,1594,East,Fully Furnished,19,11,12,7,"Intercom, Power Backup, Gym, CCTV, Security, Garden, Club House",14999087,9409.72
+PROP0264,Sector 35,Builder Floor,3,1976,East,Fully Furnished,9,4,11,4,"Parking, Swimming Pool, Security, Lift",21110457,10683.43
+PROP0265,Sector 4,Flat,4,1981,East,Semi-Furnished,11,19,22,10,"Garden, Lift, Swimming Pool, Security, Gym, Parking, Power Backup, Club House, Intercom, CCTV",17684314,8926.96
+PROP0266,Sector 28,Studio,3,1525,North-East,Unfurnished,2,22,26,6,"Intercom, Garden, Power Backup, Parking, Lift, Gym",10008761,6563.12
+PROP0267,Sector 41,Flat,2,1372,South,Semi-Furnished,17,7,9,3,"Power Backup, Garden, Intercom",5900637,4300.76
+PROP0268,Sector 9,Flat,2,1128,West,Semi-Furnished,10,16,22,10,"CCTV, Club House, Power Backup, Gym, Security, Lift, Intercom, Garden, Parking, Swimming Pool",11619619,10301.08
+PROP0269,Sector 26,Villa,3,1340,North-West,Fully Furnished,15,22,26,6,"Security, Parking, Power Backup, Intercom, Club House, Lift",21472776,16024.46
+PROP0270,Sector 24,Flat,3,1796,North-East,Semi-Furnished,13,12,20,7,"Lift, Swimming Pool, Parking, Gym, CCTV, Security, Power Backup",12080880,6726.55
+PROP0271,Sector 2,Villa,2,949,East,Fully Furnished,18,9,11,2,"Lift, Club House",14913512,15714.98
+PROP0272,Sector 44,Studio,3,1634,North-East,Fully Furnished,4,21,23,4,"Security, CCTV, Lift, Parking",14979862,9167.6
+PROP0273,Sector 10,Villa,2,1462,East,Fully Furnished,2,18,21,4,"Gym, Swimming Pool, Garden, Security",24898935,17030.74
+PROP0274,Sector 4,Flat,1,1031,North-East,Fully Furnished,17,13,22,10,"Parking, Intercom, Security, Power Backup, Lift, Gym, Swimming Pool, Club House, CCTV, Garden",10156256,9850.88
+PROP0275,Sector 46,Villa,3,2224,North,Unfurnished,15,18,25,5,"Security, CCTV, Swimming Pool, Gym, Lift",26012725,11696.37
+PROP0276,Sector 14,Flat,3,1303,West,Fully Furnished,6,19,23,5,"Garden, Power Backup, Intercom, Lift, Parking",9339477,7167.67
+PROP0277,Sector 39,Flat,2,987,North-West,Semi-Furnished,15,16,21,3,"Security, CCTV, Gym",8730873,8845.87
+PROP0278,Sector 45,Flat,2,1268,North-West,Fully Furnished,0,4,12,2,"Garden, Intercom",9647208,7608.21
+PROP0279,Sector 40,Villa,3,1723,North-West,Semi-Furnished,2,16,20,9,"Lift, Parking, Security, Gym, Intercom, Swimming Pool, Power Backup, Club House, CCTV",23539475,13661.91
+PROP0280,Sector 23,Villa,3,1529,East,Semi-Furnished,11,4,9,8,"Gym, Security, Power Backup, Club House, CCTV, Intercom, Garden, Parking",15340126,10032.78
+PROP0281,Sector 6,Flat,3,1594,North-East,Semi-Furnished,10,3,7,5,"Parking, Lift, Swimming Pool, Intercom, Garden",8233222,5165.13
+PROP0282,Sector 41,Villa,2,1561,North-East,Fully Furnished,11,23,25,4,"Garden, Intercom, Power Backup, Club House",13087603,8384.11
+PROP0283,Sector 36,Flat,3,1246,South,Unfurnished,6,15,23,10,"Security, Power Backup, CCTV, Garden, Intercom, Swimming Pool, Lift, Gym, Parking, Club House",13641112,10947.92
+PROP0284,Sector 18,Flat,3,1805,South,Semi-Furnished,12,2,3,10,"Club House, Intercom, Garden, Parking, Gym, Power Backup, Lift, CCTV, Swimming Pool, Security",16054450,8894.43
+PROP0285,Sector 9,Flat,2,1139,East,Unfurnished,17,11,17,3,"Intercom, Club House, Gym",8076965,7091.28
+PROP0286,Sector 46,Flat,2,900,North-East,Unfurnished,0,5,9,6,"Intercom, Club House, Power Backup, Parking, Garden, Swimming Pool",9773240,10859.16
+PROP0287,Sector 21,Studio,2,1603,North,Fully Furnished,19,9,11,3,"Gym, Lift, Power Backup",8559448,5339.64
+PROP0288,Sector 20,Builder Floor,2,1264,East,Semi-Furnished,3,19,28,5,"Power Backup, Security, Swimming Pool, Lift, Gym",7582533,5998.84
+PROP0289,Sector 19,Builder Floor,5,1981,East,Semi-Furnished,6,20,28,8,"Lift, Garden, Power Backup, Parking, Intercom, Club House, Gym, Security",13967896,7050.93
+PROP0290,Sector 17,Builder Floor,2,1119,North-West,Semi-Furnished,1,4,5,4,"Gym, Swimming Pool, Intercom, Security",6823620,6097.96
+PROP0291,Sector 22,Penthouse,2,1534,North-West,Fully Furnished,17,4,5,2,"Lift, CCTV",13161030,8579.55
+PROP0292,Sector 36,Villa,2,1329,North-East,Fully Furnished,14,2,10,2,"Gym, Power Backup",19804247,14901.62
+PROP0293,Sector 50,Villa,2,1123,North-East,Unfurnished,2,24,30,5,"Garden, Parking, Lift, Power Backup, Intercom",9765646,8696.03
+PROP0294,Sector 29,Flat,2,1274,North-West,Fully Furnished,4,1,7,9,"CCTV, Garden, Swimming Pool, Gym, Parking, Club House, Lift, Intercom, Power Backup",14926722,11716.42
+PROP0295,Sector 43,Villa,2,1576,North-East,Fully Furnished,6,14,23,6,"Swimming Pool, Garden, Club House, Intercom, CCTV, Gym",12770587,8103.16
+PROP0296,Sector 2,Flat,5,3018,North-West,Semi-Furnished,3,3,4,3,"Parking, Swimming Pool, Club House",36004254,11929.84
+PROP0297,Sector 32,Builder Floor,2,1574,West,Semi-Furnished,2,5,12,9,"Garden, Parking, Security, Intercom, CCTV, Club House, Swimming Pool, Power Backup, Gym",9089758,5774.94
+PROP0298,Sector 42,Penthouse,4,2307,North-West,Semi-Furnished,10,0,8,3,"Parking, Security, Power Backup",33780857,14642.76
+PROP0299,Sector 43,Flat,3,2130,West,Semi-Furnished,4,20,24,9,"Swimming Pool, Power Backup, Parking, Security, Garden, Intercom, CCTV, Gym, Lift",10430566,4896.98
+PROP0300,Sector 35,Flat,3,2272,North-West,Unfurnished,14,13,21,3,"Swimming Pool, CCTV, Power Backup",21765236,9579.77
+PROP0301,Sector 34,Studio,2,1639,North-East,Semi-Furnished,1,23,26,6,"Power Backup, CCTV, Parking, Intercom, Garden, Gym",16553521,10099.77
+PROP0302,Sector 23,Studio,3,1704,South,Semi-Furnished,19,18,23,4,"Garden, Parking, Club House, Intercom",6225624,3653.54
+PROP0303,Sector 1,Flat,3,1204,South,Semi-Furnished,8,0,3,8,"Swimming Pool, Club House, Lift, Intercom, Parking, Power Backup, Security, Garden",9291478,7717.17
+PROP0304,Sector 33,Villa,3,1673,North-East,Semi-Furnished,15,15,21,2,"Gym, Power Backup",10460967,6252.82
+PROP0305,Sector 41,Flat,2,1472,South,Fully Furnished,16,17,22,2,"Power Backup, Club House",6700423,4551.92
+PROP0306,Sector 27,Builder Floor,2,1324,South,Semi-Furnished,7,12,16,10,"Security, Power Backup, Intercom, Parking, Gym, Swimming Pool, CCTV, Lift, Club House, Garden",7419018,5603.49
+PROP0307,Sector 43,Flat,2,1390,North-West,Unfurnished,1,22,23,10,"Club House, Parking, CCTV, Swimming Pool, Power Backup, Garden, Gym, Security, Intercom, Lift",7235037,5205.06
+PROP0308,Sector 21,Villa,4,2130,North-East,Unfurnished,3,4,13,3,"Garden, Lift, Parking",29103318,13663.53
+PROP0309,Sector 47,Penthouse,1,854,West,Unfurnished,17,2,7,2,"Security, Intercom",8018006,9388.77
+PROP0310,Sector 49,Flat,3,2055,South,Fully Furnished,19,19,25,5,"Power Backup, Parking, Security, Swimming Pool, CCTV",15718546,7648.93
+PROP0311,Sector 8,Builder Floor,2,1471,North,Semi-Furnished,10,5,8,10,"Gym, Garden, Club House, Intercom, Swimming Pool, Power Backup, Lift, CCTV, Parking, Security",15698085,10671.71
+PROP0312,Sector 49,Penthouse,3,1948,North-West,Semi-Furnished,13,12,16,9,"Club House, Parking, Security, CCTV, Gym, Power Backup, Lift, Garden, Intercom",31627039,16235.65
+PROP0313,Sector 46,Villa,3,2023,West,Semi-Furnished,11,8,14,7,"Power Backup, Gym, Intercom, Lift, Parking, Garden, CCTV",28581023,14128.04
+PROP0314,Sector 7,Villa,3,1348,North-East,Fully Furnished,1,8,15,4,"Swimming Pool, Club House, Security, Parking",10993392,8155.34
+PROP0315,Sector 26,Flat,2,1403,South,Unfurnished,8,23,30,7,"Security, Club House, Parking, Power Backup, Lift, CCTV, Intercom",15102199,10764.22
+PROP0316,Sector 1,Villa,3,1299,South,Unfurnished,12,24,31,3,"Intercom, Security, CCTV",11432540,8801.03
+PROP0317,Sector 2,Villa,2,1367,South,Unfurnished,16,4,5,7,"Gym, Lift, Parking, Garden, CCTV, Security, Intercom",21838152,15975.24
+PROP0318,Sector 7,Flat,3,2103,North-East,Semi-Furnished,6,23,24,2,"Garden, Gym",9303045,4423.7
+PROP0319,Sector 39,Villa,3,1189,North,Semi-Furnished,3,12,19,10,"Lift, Intercom, CCTV, Parking, Power Backup, Club House, Security, Gym, Swimming Pool, Garden",22211908,18681.17
+PROP0320,Sector 2,Flat,3,1147,East,Fully Furnished,11,14,17,9,"Intercom, Club House, CCTV, Parking, Gym, Security, Garden, Swimming Pool, Power Backup",15617024,13615.54
+PROP0321,Sector 33,Villa,3,1442,East,Semi-Furnished,9,12,19,7,"Parking, Garden, Security, Club House, Intercom, CCTV, Power Backup",10480736,7268.19
+PROP0322,Sector 13,Flat,2,1363,South,Semi-Furnished,15,22,29,3,"Gym, Lift, Parking",13334647,9783.31
+PROP0323,Sector 9,Flat,4,2273,South,Unfurnished,5,7,15,9,"CCTV, Club House, Gym, Swimming Pool, Power Backup, Intercom, Parking, Security, Lift",21015758,9245.82
+PROP0324,Sector 26,Studio,5,2310,North-East,Unfurnished,8,21,23,5,"Parking, Intercom, Garden, CCTV, Club House",16960987,7342.42
+PROP0325,Sector 28,Villa,3,1861,West,Fully Furnished,2,23,30,7,"Club House, Swimming Pool, Parking, CCTV, Intercom, Lift, Garden",27620015,14841.49
+PROP0326,Sector 15,Builder Floor,1,932,East,Semi-Furnished,6,24,30,9,"Club House, Power Backup, Parking, Gym, Lift, Swimming Pool, CCTV, Garden, Intercom",5270491,5655.03
+PROP0327,Sector 18,Builder Floor,3,1884,South,Unfurnished,11,12,14,3,"Intercom, Lift, Club House",11457204,6081.32
+PROP0328,Sector 27,Penthouse,3,1908,South,Unfurnished,6,19,20,10,"CCTV, Club House, Lift, Power Backup, Parking, Gym, Swimming Pool, Intercom, Garden, Security",22197005,11633.65
+PROP0329,Sector 26,Villa,4,2596,West,Semi-Furnished,7,24,31,7,"Lift, Power Backup, Parking, Club House, Gym, Security, Garden",43604792,16796.92
+PROP0330,Sector 31,Penthouse,2,1042,West,Fully Furnished,16,7,11,2,"Gym, Garden",15528220,14902.32
+PROP0331,Sector 20,Builder Floor,3,1372,West,Unfurnished,6,23,27,10,"Club House, Gym, Intercom, Security, Parking, CCTV, Lift, Swimming Pool, Power Backup, Garden",7605836,5543.61
+PROP0332,Sector 28,Studio,3,2019,North,Unfurnished,0,0,2,5,"Power Backup, Intercom, Gym, Swimming Pool, Security",13076564,6476.75
+PROP0333,Sector 33,Villa,4,2780,West,Semi-Furnished,10,22,30,6,"Parking, Swimming Pool, Power Backup, Intercom, Gym, Club House",19305641,6944.48
+PROP0334,Sector 47,Flat,2,1264,North,Unfurnished,1,14,15,4,"Parking, Swimming Pool, Gym, Lift",8491142,6717.68
+PROP0335,Sector 48,Studio,2,1413,North,Unfurnished,12,23,30,7,"Garden, Intercom, Power Backup, Club House, Swimming Pool, Parking, Lift",7808037,5525.86
+PROP0336,Sector 5,Studio,2,1384,North,Fully Furnished,8,4,13,6,"Intercom, Garden, Swimming Pool, Club House, Parking, CCTV",5925761,4281.62
+PROP0337,Sector 19,Villa,2,1594,East,Fully Furnished,7,8,12,9,"Swimming Pool, Garden, Gym, Intercom, Security, Power Backup, Lift, CCTV, Club House",21357832,13398.89
+PROP0338,Sector 1,Flat,2,1066,West,Semi-Furnished,8,24,30,3,"Intercom, Club House, Lift",7469162,7006.72
+PROP0339,Sector 9,Penthouse,2,1770,East,Semi-Furnished,4,8,17,5,"Lift, Power Backup, CCTV, Gym, Security",29363413,16589.5
+PROP0340,Sector 24,Flat,3,1157,South,Unfurnished,14,0,7,8,"Parking, Power Backup, Gym, Lift, Security, Club House, Garden, Intercom",7251027,6267.09
+PROP0341,Sector 41,Builder Floor,3,1206,South,Semi-Furnished,9,24,27,3,"Gym, Lift, Security",4782053,3965.22
+PROP0342,Sector 12,Villa,2,1128,South,Semi-Furnished,5,5,7,6,"Gym, Club House, Swimming Pool, Security, Garden, Lift",23420134,20762.53
+PROP0343,Sector 35,Builder Floor,2,961,North-West,Fully Furnished,5,12,19,5,"CCTV, Lift, Swimming Pool, Power Backup, Garden",11946460,12431.28
+PROP0344,Sector 2,Flat,3,2019,East,Fully Furnished,17,20,29,6,"Parking, Swimming Pool, CCTV, Lift, Club House, Gym",23172573,11477.25
+PROP0345,Sector 10,Flat,4,2152,North-East,Fully Furnished,9,8,14,8,"CCTV, Gym, Club House, Parking, Garden, Security, Intercom, Swimming Pool",24450391,11361.71
+PROP0346,Sector 45,Flat,2,1353,North,Semi-Furnished,5,11,13,2,"Gym, Lift",8071849,5965.89
+PROP0347,Sector 49,Builder Floor,3,1875,North-West,Semi-Furnished,10,0,6,6,"CCTV, Gym, Club House, Security, Intercom, Lift",13074673,6973.16
+PROP0348,Sector 38,Flat,4,2092,North,Fully Furnished,18,10,12,5,"Security, Club House, Gym, CCTV, Parking",9904027,4734.24
+PROP0349,Sector 15,Villa,3,1786,North-East,Semi-Furnished,12,8,17,4,"Power Backup, Garden, Intercom, CCTV",14634645,8194.09
+PROP0350,Sector 31,Flat,1,755,South,Fully Furnished,12,3,9,8,"CCTV, Swimming Pool, Garden, Power Backup, Lift, Security, Club House, Parking",7851578,10399.44
+PROP0351,Sector 44,Villa,4,2587,South,Semi-Furnished,18,16,19,7,"CCTV, Security, Lift, Swimming Pool, Parking, Intercom, Club House",41066816,15874.3
+PROP0352,Sector 21,Builder Floor,3,1421,North-East,Semi-Furnished,13,2,3,4,"Club House, Gym, CCTV, Swimming Pool",10541445,7418.33
+PROP0353,Sector 38,Builder Floor,4,1664,North-East,Fully Furnished,3,2,11,6,"Parking, Power Backup, Intercom, Gym, Garden, Club House",8634118,5188.77
+PROP0354,Sector 30,Builder Floor,3,1323,West,Unfurnished,3,1,7,9,"Swimming Pool, Parking, Security, Lift, Gym, Power Backup, Intercom, Garden, CCTV",5614663,4243.89
+PROP0355,Sector 24,Studio,3,1412,West,Fully Furnished,13,22,29,10,"Security, Intercom, Club House, Garden, Parking, Power Backup, Lift, Gym, Swimming Pool, CCTV",7822775,5540.21
+PROP0356,Sector 25,Flat,4,2168,North-West,Unfurnished,15,17,25,7,"Swimming Pool, Lift, Parking, CCTV, Club House, Gym, Intercom",13692455,6315.71
+PROP0357,Sector 45,Villa,2,1540,East,Semi-Furnished,12,1,6,9,"Club House, Swimming Pool, Power Backup, Gym, Intercom, Garden, Security, Lift, Parking",15463855,10041.46
+PROP0358,Sector 15,Builder Floor,3,2005,East,Fully Furnished,18,4,5,3,"CCTV, Gym, Power Backup",8958387,4468.02
+PROP0359,Sector 37,Studio,2,1452,West,Semi-Furnished,13,4,9,9,"Power Backup, Lift, Intercom, CCTV, Swimming Pool, Garden, Gym, Security, Club House",6374894,4390.42
+PROP0360,Sector 22,Villa,3,2108,West,Unfurnished,3,3,7,3,"Parking, Club House, Garden",16399727,7779.76
+PROP0361,Sector 9,Flat,2,1065,North-West,Semi-Furnished,19,24,31,4,"CCTV, Power Backup, Intercom, Garden",7767366,7293.3
+PROP0362,Sector 29,Flat,3,1472,North,Semi-Furnished,18,23,25,10,"Garden, Parking, Power Backup, Club House, Intercom, Swimming Pool, Lift, Security, CCTV, Gym",12397553,8422.25
+PROP0363,Sector 14,Flat,2,1612,North-East,Semi-Furnished,9,2,11,4,"Gym, CCTV, Security, Garden",8969491,5564.2
+PROP0364,Sector 48,Studio,2,1138,North-West,Unfurnished,19,22,27,6,"Parking, Lift, CCTV, Security, Swimming Pool, Gym",5221591,4588.39
+PROP0365,Sector 50,Flat,4,1867,North-West,Unfurnished,6,24,30,10,"Intercom, Lift, Power Backup, Club House, Swimming Pool, Gym, CCTV, Security, Garden, Parking",11417055,6115.19
+PROP0366,Sector 31,Villa,5,2394,North-West,Unfurnished,8,17,24,10,"Security, CCTV, Intercom, Gym, Parking, Lift, Garden, Club House, Power Backup, Swimming Pool",34234028,14299.93
+PROP0367,Sector 24,Flat,4,2193,South,Unfurnished,14,6,15,3,"CCTV, Parking, Gym",12638349,5763.04
+PROP0368,Sector 43,Builder Floor,2,1355,North,Fully Furnished,19,21,29,6,"Gym, Security, Power Backup, Club House, CCTV, Swimming Pool",4457109,3289.38
+PROP0369,Sector 29,Flat,3,1631,East,Unfurnished,4,20,26,9,"Security, Garden, Parking, Club House, Lift, Swimming Pool, Gym, Intercom, CCTV",14768185,9054.68
+PROP0370,Sector 43,Flat,3,1345,North-West,Semi-Furnished,7,24,29,2,"Garden, Parking",5856467,4354.25
+PROP0371,Sector 41,Villa,2,1317,North-East,Semi-Furnished,18,8,17,8,"Intercom, Lift, Security, Power Backup, Gym, Swimming Pool, Garden, CCTV",8589875,6522.3
+PROP0372,Sector 9,Flat,3,2211,East,Semi-Furnished,8,12,13,9,"Security, Intercom, Power Backup, Swimming Pool, CCTV, Parking, Gym, Lift, Garden",20847888,9429.17
+PROP0373,Sector 5,Studio,2,1331,North,Fully Furnished,0,10,11,10,"Gym, CCTV, Lift, Garden, Security, Club House, Parking, Intercom, Power Backup, Swimming Pool",6644726,4992.28
+PROP0374,Sector 35,Villa,1,824,North,Fully Furnished,7,2,9,4,"Power Backup, Gym, Intercom, Security",15742013,19104.38
+PROP0375,Sector 14,Builder Floor,1,772,North-West,Semi-Furnished,17,15,17,2,"Swimming Pool, Parking",3212026,4160.66
+PROP0376,Sector 3,Builder Floor,4,1601,North-West,Fully Furnished,17,7,16,4,"Intercom, Club House, Security, Parking",12097832,7556.42
+PROP0377,Sector 2,Builder Floor,1,729,North-East,Unfurnished,6,23,32,5,"Power Backup, Parking, CCTV, Intercom, Garden",7020735,9630.64
+PROP0378,Sector 3,Villa,2,1685,West,Unfurnished,1,16,23,3,"Lift, Swimming Pool, Intercom",26016296,15439.94
+PROP0379,Sector 24,Builder Floor,4,2081,West,Semi-Furnished,5,7,8,10,"Gym, Club House, Parking, Security, Power Backup, Garden, Swimming Pool, CCTV, Intercom, Lift",15291405,7348.1
+PROP0380,Sector 36,Flat,2,1188,South,Semi-Furnished,2,21,27,8,"Intercom, CCTV, Security, Club House, Gym, Lift, Garden, Power Backup",16033955,13496.6
+PROP0381,Sector 43,Studio,3,1573,East,Unfurnished,9,11,16,2,"Security, Parking",4079577,2593.5
+PROP0382,Sector 35,Villa,3,1768,South,Semi-Furnished,15,2,10,2,"Power Backup, Lift",26418540,14942.61
+PROP0383,Sector 48,Flat,2,1311,West,Unfurnished,4,17,18,4,"Parking, CCTV, Intercom, Swimming Pool",10987944,8381.35
+PROP0384,Sector 45,Penthouse,2,1686,North-West,Fully Furnished,14,7,16,2,"Intercom, Garden",16696321,9902.92
+PROP0385,Sector 46,Flat,3,1890,West,Semi-Furnished,13,1,3,4,"Swimming Pool, CCTV, Power Backup, Intercom",16217694,8580.79
+PROP0386,Sector 15,Penthouse,2,1182,West,Fully Furnished,12,17,19,4,"Gym, Security, Club House, Intercom",12148350,10277.79
+PROP0387,Sector 10,Villa,5,2543,West,Fully Furnished,1,1,3,8,"Club House, Gym, Lift, Security, CCTV, Garden, Parking, Swimming Pool",48816061,19196.25
+PROP0388,Sector 4,Flat,3,1345,East,Unfurnished,12,7,12,2,"Power Backup, Intercom",9825709,7305.36
+PROP0389,Sector 23,Villa,3,1232,North-West,Semi-Furnished,16,19,22,7,"Gym, Intercom, Security, Garden, Parking, CCTV, Club House",10564588,8575.15
+PROP0390,Sector 44,Flat,5,2599,North-East,Semi-Furnished,10,6,13,3,"Security, Garden, Parking",29602921,11390.12
+PROP0391,Sector 49,Flat,3,1778,South,Unfurnished,15,9,13,8,"CCTV, Parking, Gym, Intercom, Lift, Security, Club House, Swimming Pool",13372087,7520.86
+PROP0392,Sector 5,Villa,2,1240,West,Fully Furnished,12,16,24,8,"Power Backup, Security, Gym, Lift, Parking, Intercom, Swimming Pool, Club House",10826384,8730.95
+PROP0393,Sector 41,Flat,4,2380,West,Unfurnished,9,4,8,9,"Gym, Swimming Pool, Club House, Garden, Power Backup, Intercom, Lift, Parking, Security",11607212,4876.98
+PROP0394,Sector 10,Villa,3,1328,South,Fully Furnished,18,1,9,9,"Club House, Parking, Security, Lift, Gym, Power Backup, CCTV, Garden, Intercom",19986990,15050.44
+PROP0395,Sector 37,Villa,3,2119,North-East,Fully Furnished,10,1,5,9,"CCTV, Security, Parking, Garden, Lift, Swimming Pool, Intercom, Club House, Gym",25789360,12170.53
+PROP0396,Sector 15,Flat,4,2621,West,Semi-Furnished,1,18,21,9,"Lift, Security, Swimming Pool, Intercom, Power Backup, CCTV, Club House, Gym, Parking",18200163,6943.98
+PROP0397,Sector 17,Penthouse,3,1974,North-East,Unfurnished,6,4,10,6,"Swimming Pool, Garden, Security, Intercom, CCTV, Gym",21934768,11111.84
+PROP0398,Sector 10,Builder Floor,2,1514,South,Unfurnished,4,24,28,5,"Intercom, Parking, Lift, CCTV, Security",12405543,8193.89
+PROP0399,Sector 13,Builder Floor,3,2066,West,Fully Furnished,5,24,30,8,"Power Backup, Parking, Gym, Security, Lift, Club House, Swimming Pool, Intercom",25093569,12145.97
+PROP0400,Sector 13,Builder Floor,1,979,North,Semi-Furnished,9,11,17,9,"Garden, Club House, Lift, Parking, CCTV, Power Backup, Intercom, Swimming Pool, Security",9813547,10024.05
+PROP0401,Sector 21,Villa,5,1596,North-West,Unfurnished,3,17,23,8,"Swimming Pool, Security, Gym, CCTV, Power Backup, Intercom, Parking, Lift",23804232,14914.93
+PROP0402,Sector 8,Flat,4,2340,South,Semi-Furnished,9,8,12,2,"Club House, CCTV",23274552,9946.39
+PROP0403,Sector 44,Flat,2,1013,South,Unfurnished,14,19,22,5,"CCTV, Security, Garden, Intercom, Power Backup",9915093,9787.85
+PROP0404,Sector 22,Builder Floor,2,1341,North-East,Semi-Furnished,11,13,15,7,"CCTV, Gym, Garden, Swimming Pool, Power Backup, Intercom, Security",6097709,4547.14
+PROP0405,Sector 33,Flat,3,2109,South,Unfurnished,0,12,18,7,"Lift, Garden, Power Backup, Gym, Swimming Pool, Security, Club House",11550206,5476.63
+PROP0406,Sector 35,Builder Floor,1,1022,East,Semi-Furnished,18,19,25,7,"Parking, Lift, Power Backup, Gym, Security, Swimming Pool, Garden",9205900,9007.73
+PROP0407,Sector 12,Flat,3,1678,East,Fully Furnished,19,2,5,5,"CCTV, Lift, Club House, Parking, Swimming Pool",17588985,10482.11
+PROP0408,Sector 36,Flat,4,1916,South,Unfurnished,19,15,24,9,"Swimming Pool, CCTV, Power Backup, Gym, Club House, Lift, Security, Garden, Parking",16562493,8644.31
+PROP0409,Sector 37,Flat,4,2568,East,Fully Furnished,17,15,22,8,"Club House, Lift, Gym, CCTV, Power Backup, Parking, Security, Garden",17272268,6725.96
+PROP0410,Sector 37,Studio,1,1201,North-West,Unfurnished,17,5,7,7,"Swimming Pool, Security, Power Backup, Lift, Club House, Parking, Intercom",4734053,3941.76
+PROP0411,Sector 4,Flat,4,2750,West,Semi-Furnished,9,2,8,4,"Lift, CCTV, Garden, Power Backup",24678907,8974.15
+PROP0412,Sector 3,Builder Floor,3,1539,North-West,Unfurnished,5,22,28,10,"Intercom, Parking, Gym, CCTV, Lift, Security, Power Backup, Club House, Garden, Swimming Pool",14623861,9502.18
+PROP0413,Sector 25,Builder Floor,3,1642,West,Unfurnished,1,17,26,5,"Power Backup, Security, Club House, Swimming Pool, Garden",10897076,6636.47
+PROP0414,Sector 18,Flat,2,1547,North-East,Semi-Furnished,4,8,10,4,"Swimming Pool, Garden, Intercom, Power Backup",14064001,9091.14
+PROP0415,Sector 49,Villa,5,1882,North,Unfurnished,9,6,14,5,"CCTV, Club House, Security, Power Backup, Gym",23036636,12240.51
+PROP0416,Sector 50,Builder Floor,2,1234,South,Fully Furnished,6,13,19,4,"Parking, Intercom, Power Backup, Garden",6520522,5284.05
+PROP0417,Sector 50,Builder Floor,3,1266,North,Unfurnished,10,15,19,8,"Security, Gym, CCTV, Power Backup, Lift, Parking, Garden, Club House",5479958,4328.56
+PROP0418,Sector 11,Flat,4,2644,North,Semi-Furnished,8,4,8,10,"Gym, Garden, Power Backup, Club House, Parking, Intercom, Security, CCTV, Swimming Pool, Lift",11794503,4460.86
+PROP0419,Sector 5,Flat,3,1630,South,Unfurnished,14,22,29,7,"Power Backup, Parking, Intercom, CCTV, Lift, Garden, Club House",7430582,4558.64
+PROP0420,Sector 24,Builder Floor,3,1828,North-East,Semi-Furnished,11,13,19,2,"Lift, Club House",9813663,5368.52
+PROP0421,Sector 29,Villa,1,1174,North-West,Fully Furnished,5,7,12,4,"Security, Parking, Intercom, CCTV",18765244,15984.02
+PROP0422,Sector 27,Flat,3,2081,North,Unfurnished,4,5,9,10,"Garden, CCTV, Gym, Power Backup, Parking, Lift, Security, Swimming Pool, Club House, Intercom",12383734,5950.86
+PROP0423,Sector 47,Flat,2,1595,North-East,Fully Furnished,16,10,16,7,"Power Backup, Intercom, Parking, CCTV, Garden, Security, Club House",10465359,6561.35
+PROP0424,Sector 4,Builder Floor,3,1313,North-East,Fully Furnished,8,3,10,10,"Security, CCTV, Lift, Club House, Gym, Swimming Pool, Power Backup, Garden, Intercom, Parking",11494266,8754.2
+PROP0425,Sector 15,Studio,3,1237,North,Fully Furnished,1,0,5,10,"Lift, Parking, Power Backup, CCTV, Security, Gym, Intercom, Swimming Pool, Garden, Club House",6273840,5071.82
+PROP0426,Sector 6,Flat,5,2479,South,Semi-Furnished,10,15,18,5,"Gym, CCTV, Swimming Pool, Garden, Parking",12245205,4939.57
+PROP0427,Sector 18,Villa,2,1283,North-East,Unfurnished,11,6,10,8,"Lift, Power Backup, Garden, Parking, CCTV, Gym, Club House, Security",14861355,11583.29
+PROP0428,Sector 1,Flat,3,1411,West,Fully Furnished,19,4,6,3,"Security, Garden, Lift",8601731,6096.19
+PROP0429,Sector 5,Flat,1,1099,North,Semi-Furnished,2,5,14,10,"Gym, Lift, CCTV, Power Backup, Swimming Pool, Security, Garden, Club House, Intercom, Parking",7723514,7027.77
+PROP0430,Sector 6,Flat,1,1010,West,Unfurnished,8,23,24,6,"CCTV, Security, Gym, Intercom, Garden, Club House",5566409,5511.3
+PROP0431,Sector 21,Villa,3,1994,North-West,Unfurnished,6,20,23,7,"Club House, CCTV, Swimming Pool, Lift, Intercom, Power Backup, Parking",27630984,13857.06
+PROP0432,Sector 16,Flat,5,2641,South,Semi-Furnished,17,20,23,5,"CCTV, Power Backup, Parking, Club House, Security",12033143,4556.28
+PROP0433,Sector 21,Flat,2,1156,South,Semi-Furnished,3,19,22,10,"Power Backup, CCTV, Club House, Lift, Parking, Security, Garden, Swimming Pool, Intercom, Gym",13495550,11674.35
+PROP0434,Sector 38,Flat,4,2024,East,Unfurnished,10,11,19,3,"CCTV, Parking, Power Backup",8696959,4296.92
+PROP0435,Sector 19,Penthouse,3,2015,West,Fully Furnished,7,6,14,10,"Club House, Swimming Pool, Intercom, Gym, Garden, Security, Parking, Lift, CCTV, Power Backup",32699956,16228.27
+PROP0436,Sector 8,Builder Floor,3,1218,North-West,Fully Furnished,4,14,20,10,"CCTV, Lift, Parking, Gym, Garden, Club House, Swimming Pool, Power Backup, Intercom, Security",14341835,11774.91
+PROP0437,Sector 24,Studio,3,1480,North-East,Semi-Furnished,9,7,15,2,"CCTV, Lift",6507568,4397.01
+PROP0438,Sector 2,Flat,5,1667,North-East,Semi-Furnished,10,16,23,2,"Power Backup, Lift",18268566,10958.95
+PROP0439,Sector 23,Builder Floor,2,1494,West,Semi-Furnished,12,1,5,7,"Lift, CCTV, Garden, Power Backup, Swimming Pool, Parking, Gym",7957126,5326.05
+PROP0440,Sector 9,Builder Floor,2,1286,North,Semi-Furnished,0,23,26,7,"Garden, Power Backup, Gym, CCTV, Swimming Pool, Security, Lift",12538371,9749.9
+PROP0441,Sector 49,Builder Floor,2,1495,East,Unfurnished,7,17,21,4,"Intercom, Swimming Pool, Gym, Parking",9805604,6558.93
+PROP0442,Sector 26,Flat,3,2138,North,Unfurnished,1,8,15,7,"Lift, CCTV, Club House, Power Backup, Intercom, Parking, Garden",23219045,10860.17
+PROP0443,Sector 44,Studio,2,1037,North,Semi-Furnished,5,15,20,3,"Garden, Swimming Pool, Club House",9191673,8863.72
+PROP0444,Sector 25,Builder Floor,4,2492,North,Unfurnished,8,20,23,4,"Power Backup, Parking, Security, CCTV",16259031,6524.49
+PROP0445,Sector 25,Studio,3,1912,North-West,Unfurnished,2,15,16,3,"Power Backup, Lift, Intercom",10530951,5507.82
+PROP0446,Sector 1,Flat,5,3073,South,Unfurnished,0,6,10,3,"Security, Intercom, Club House",22732201,7397.4
+PROP0447,Sector 28,Villa,1,885,North-East,Semi-Furnished,16,16,19,7,"CCTV, Gym, Intercom, Parking, Garden, Swimming Pool, Security",9412981,10636.14
+PROP0448,Sector 10,Villa,5,2803,North-East,Fully Furnished,2,17,19,6,"Club House, CCTV, Parking, Intercom, Power Backup, Swimming Pool",54081849,19294.27
+PROP0449,Sector 40,Villa,4,1915,North-West,Unfurnished,1,6,9,3,"Power Backup, Security, Gym",22956204,11987.57
+PROP0450,Sector 7,Builder Floor,4,2284,North-East,Fully Furnished,5,23,30,9,"Swimming Pool, Intercom, CCTV, Garden, Lift, Parking, Security, Gym, Power Backup",11773633,5154.83
+PROP0451,Sector 15,Builder Floor,3,1654,West,Unfurnished,11,18,22,8,"Gym, Club House, Security, Swimming Pool, Garden, Power Backup, CCTV, Lift",7194815,4349.95
+PROP0452,Sector 13,Builder Floor,2,1626,South,Fully Furnished,2,24,30,3,"Garden, Swimming Pool, Intercom",17194235,10574.56
+PROP0453,Sector 31,Villa,2,1030,North-West,Semi-Furnished,18,2,9,2,"Club House, Swimming Pool",10855172,10539.0
+PROP0454,Sector 19,Flat,2,1366,North-West,Unfurnished,18,4,7,8,"Intercom, Club House, Power Backup, CCTV, Gym, Lift, Garden, Swimming Pool",9051781,6626.49
+PROP0455,Sector 41,Villa,3,1957,West,Fully Furnished,18,23,26,7,"Power Backup, Garden, Club House, Parking, CCTV, Gym, Security",14876426,7601.65
+PROP0456,Sector 10,Villa,2,1326,East,Semi-Furnished,17,16,20,9,"Lift, Gym, Intercom, Club House, CCTV, Power Backup, Parking, Swimming Pool, Security",17389395,13114.17
+PROP0457,Sector 4,Penthouse,5,1977,North-West,Fully Furnished,6,13,14,6,"Lift, Security, Parking, Swimming Pool, Power Backup, Garden",35402412,17907.14
+PROP0458,Sector 27,Flat,3,1525,North-East,Semi-Furnished,19,16,17,3,"Lift, Swimming Pool, Garden",6547269,4293.29
+PROP0459,Sector 13,Flat,3,1349,North-West,Unfurnished,10,7,16,2,"Parking, Swimming Pool",12867720,9538.71
+PROP0460,Sector 3,Flat,3,1536,South,Unfurnished,2,10,13,2,"Club House, Intercom",14526752,9457.52
+PROP0461,Sector 42,Villa,2,1226,North-West,Unfurnished,19,15,17,9,"Swimming Pool, Parking, Power Backup, Garden, CCTV, Gym, Security, Club House, Intercom",11605577,9466.21
+PROP0462,Sector 27,Builder Floor,3,1383,West,Semi-Furnished,11,13,15,4,"Lift, Gym, Intercom, Club House",6438724,4655.62
+PROP0463,Sector 48,Villa,4,1824,North,Unfurnished,2,3,9,6,"Lift, Swimming Pool, Garden, Intercom, Security, CCTV",22816445,12509.02
+PROP0464,Sector 19,Studio,5,1854,South,Fully Furnished,14,11,16,6,"CCTV, Parking, Security, Intercom, Garden, Power Backup",9662442,5211.67
+PROP0465,Sector 16,Builder Floor,3,1457,North-West,Semi-Furnished,5,6,8,5,"Security, Club House, Intercom, Lift, Swimming Pool",7635788,5240.76
+PROP0466,Sector 11,Flat,4,1336,North-West,Fully Furnished,12,0,8,6,"Power Backup, Garden, Security, Intercom, Lift, Club House",6136132,4592.91
+PROP0467,Sector 12,Villa,3,1536,West,Fully Furnished,13,24,26,2,"Swimming Pool, Club House",27469569,17883.83
+PROP0468,Sector 43,Flat,2,977,South,Fully Furnished,13,9,13,4,"Lift, Club House, CCTV, Swimming Pool",4384378,4487.59
+PROP0469,Sector 18,Flat,2,1288,East,Unfurnished,17,5,8,2,"Intercom, Power Backup",8419359,6536.77
+PROP0470,Sector 21,Builder Floor,2,1650,North-East,Semi-Furnished,8,6,12,10,"Club House, CCTV, Lift, Swimming Pool, Intercom, Power Backup, Security, Gym, Parking, Garden",13963113,8462.49
+PROP0471,Sector 14,Studio,3,2142,West,Fully Furnished,16,17,20,6,"Garden, Parking, Swimming Pool, Security, Power Backup, Gym",7996954,3733.41
+PROP0472,Sector 31,Flat,1,732,North,Fully Furnished,9,10,17,2,"Gym, Swimming Pool",7071236,9660.16
+PROP0473,Sector 23,Villa,4,1417,North,Unfurnished,17,23,27,5,"Parking, Garden, Security, Club House, CCTV",10906999,7697.25
+PROP0474,Sector 26,Villa,2,1101,North-East,Fully Furnished,19,19,24,5,"Power Backup, Garden, Lift, Club House, Security",16106501,14628.97
+PROP0475,Sector 16,Builder Floor,2,1451,North,Semi-Furnished,10,16,19,6,"Swimming Pool, Lift, Power Backup, Security, Gym, CCTV",6637588,4574.49
+PROP0476,Sector 8,Flat,2,1072,South,Fully Furnished,11,24,26,7,"Swimming Pool, CCTV, Power Backup, Parking, Garden, Lift, Security",13294183,12401.29
+PROP0477,Sector 36,Penthouse,3,1406,North,Unfurnished,10,5,11,9,"Club House, Swimming Pool, CCTV, Security, Intercom, Gym, Garden, Lift, Power Backup",27805661,19776.43
+PROP0478,Sector 38,Builder Floor,1,1270,North-West,Unfurnished,14,0,2,5,"Swimming Pool, Security, Intercom, Lift, Garden",4478577,3526.44
+PROP0479,Sector 45,Flat,3,1726,North,Semi-Furnished,18,1,9,2,"Garden, Security",8327360,4824.66
+PROP0480,Sector 40,Flat,4,1768,South,Unfurnished,13,4,10,7,"Lift, CCTV, Swimming Pool, Security, Gym, Power Backup, Parking",11767956,6656.08
+PROP0481,Sector 29,Flat,3,2265,North,Unfurnished,17,14,16,4,"Lift, Parking, Garden, Power Backup",15063060,6650.36
+PROP0482,Sector 27,Villa,3,1490,East,Unfurnished,13,1,4,8,"Security, Parking, CCTV, Garden, Lift, Swimming Pool, Gym, Power Backup",11911278,7994.15
+PROP0483,Sector 36,Villa,3,2034,South,Unfurnished,17,14,22,2,"Intercom, Club House",25527060,12550.18
+PROP0484,Sector 5,Flat,2,1504,East,Unfurnished,13,21,25,9,"Club House, Parking, Intercom, Power Backup, Gym, Garden, CCTV, Security, Lift",7253083,4822.53
+PROP0485,Sector 40,Studio,3,1837,East,Unfurnished,9,6,8,7,"Garden, CCTV, Club House, Parking, Intercom, Security, Swimming Pool",9661255,5259.26
+PROP0486,Sector 15,Flat,3,2113,West,Unfurnished,5,24,31,8,"Power Backup, Gym, Club House, Swimming Pool, CCTV, Parking, Intercom, Garden",12956961,6132.02
+PROP0487,Sector 13,Flat,2,1302,North-East,Fully Furnished,4,23,27,4,"Lift, Intercom, Garden, Security",16443229,12629.21
+PROP0488,Sector 17,Studio,3,1732,West,Fully Furnished,0,20,21,7,"Gym, Club House, Lift, Intercom, Security, Garden, Parking",10645663,6146.46
+PROP0489,Sector 37,Flat,4,2784,South,Unfurnished,8,1,2,2,"Club House, Power Backup",16550032,5944.7
+PROP0490,Sector 46,Flat,4,2637,West,Fully Furnished,1,14,23,10,"Lift, Security, CCTV, Power Backup, Intercom, Parking, Club House, Swimming Pool, Gym, Garden",34224512,12978.58
+PROP0491,Sector 29,Penthouse,2,1731,East,Fully Furnished,14,15,22,3,"Garden, Swimming Pool, Power Backup",26528589,15325.59
+PROP0492,Sector 46,Studio,1,1048,East,Unfurnished,4,10,16,5,"Power Backup, Swimming Pool, CCTV, Lift, Gym",6826789,6514.11
+PROP0493,Sector 24,Villa,3,1482,North-East,Unfurnished,19,6,11,4,"Power Backup, Club House, Lift, Swimming Pool",11447713,7724.5
+PROP0494,Sector 37,Villa,3,1883,East,Fully Furnished,12,23,28,8,"Swimming Pool, Gym, Lift, Garden, Security, Intercom, Parking, Power Backup",20226317,10741.54
+PROP0495,Sector 4,Flat,2,1272,West,Semi-Furnished,17,3,8,6,"Security, Power Backup, Garden, Swimming Pool, Parking, Intercom",9555416,7512.12
+PROP0496,Sector 47,Builder Floor,2,1679,South,Fully Furnished,18,2,8,8,"Garden, Gym, CCTV, Security, Club House, Swimming Pool, Power Backup, Intercom",9469583,5640.01
+PROP0497,Sector 43,Flat,1,818,North-East,Unfurnished,6,24,26,3,"Lift, Power Backup, Club House",3390018,4144.28
+PROP0498,Sector 46,Flat,3,1369,North,Semi-Furnished,1,11,16,4,"Security, Power Backup, Gym, CCTV",14773619,10791.54
+PROP0499,Sector 49,Villa,4,1962,North-West,Fully Furnished,16,17,22,6,"Lift, Garden, CCTV, Power Backup, Club House, Intercom",24678570,12578.27
+PROP0500,Sector 1,Studio,2,1616,West,Fully Furnished,16,16,23,2,"Club House, Security",7529759,4659.5
+PROP0501,Sector 38,Villa,3,1314,West,Fully Furnished,18,6,14,6,"Garden, Swimming Pool, Intercom, Parking, Power Backup, CCTV",8884840,6761.67
+PROP0502,Sector 6,Flat,2,1216,North-East,Semi-Furnished,17,1,7,7,"Power Backup, Parking, Swimming Pool, Club House, Security, Garden, Lift",6040960,4967.89
+PROP0503,Sector 19,Flat,5,1613,North-West,Fully Furnished,16,22,30,8,"Parking, Swimming Pool, Gym, Intercom, Club House, Lift, Power Backup, Security",11688835,7246.64
+PROP0504,Sector 29,Builder Floor,3,2222,North-East,Fully Furnished,1,6,7,8,"Security, Garden, Parking, Club House, Swimming Pool, Lift, Power Backup, CCTV",21320812,9595.32
+PROP0505,Sector 29,Builder Floor,3,1471,South,Unfurnished,15,11,19,10,"Lift, Garden, Intercom, Gym, CCTV, Swimming Pool, Parking, Security, Power Backup, Club House",10343550,7031.65
+PROP0506,Sector 4,Flat,3,1982,South,Semi-Furnished,6,24,25,8,"Club House, Gym, Parking, Garden, Swimming Pool, Power Backup, Intercom, CCTV",18626856,9398.01
+PROP0507,Sector 14,Flat,3,1365,North-West,Fully Furnished,6,20,23,6,"Intercom, Club House, Lift, Gym, Power Backup, Swimming Pool",8980005,6578.76
+PROP0508,Sector 20,Flat,3,2067,West,Semi-Furnished,7,19,27,6,"Power Backup, Gym, Security, CCTV, Intercom, Club House",14078988,6811.31
+PROP0509,Sector 50,Penthouse,2,1569,North-East,Fully Furnished,5,11,18,7,"Swimming Pool, CCTV, Garden, Club House, Power Backup, Security, Lift",18812396,11990.05
+PROP0510,Sector 4,Villa,2,1674,West,Semi-Furnished,7,23,25,3,"Club House, CCTV, Power Backup",22343105,13347.14
+PROP0511,Sector 26,Flat,2,1154,South,Semi-Furnished,14,13,22,10,"Club House, Power Backup, Parking, CCTV, Lift, Swimming Pool, Intercom, Security, Gym, Garden",12004360,10402.39
+PROP0512,Sector 6,Flat,4,2594,West,Semi-Furnished,11,3,6,4,"Garden, Intercom, Power Backup, Lift",12418410,4787.36
+PROP0513,Sector 4,Studio,5,2270,West,Semi-Furnished,12,17,19,7,"Garden, Intercom, Power Backup, Swimming Pool, Parking, Security, Lift",13591068,5987.25
+PROP0514,Sector 16,Villa,4,2784,North-East,Fully Furnished,19,0,4,10,"Intercom, Club House, Garden, Power Backup, Lift, CCTV, Gym, Swimming Pool, Parking, Security",22706169,8155.95
+PROP0515,Sector 22,Flat,2,1767,North-West,Fully Furnished,5,3,10,4,"Security, Garden, Parking, Lift",11284589,6386.3
+PROP0516,Sector 47,Flat,3,2088,East,Fully Furnished,3,17,21,6,"Security, Intercom, CCTV, Power Backup, Club House, Lift",16785195,8038.89
+PROP0517,Sector 31,Builder Floor,3,1333,West,Semi-Furnished,3,6,12,10,"Swimming Pool, Power Backup, Security, Garden, CCTV, Parking, Intercom, Lift, Gym, Club House",11567387,8677.71
+PROP0518,Sector 43,Flat,5,2019,North,Fully Furnished,4,8,11,7,"Security, Parking, Lift, CCTV, Garden, Club House, Intercom",11308178,5600.88
+PROP0519,Sector 13,Flat,3,1179,North-West,Fully Furnished,8,23,27,6,"Club House, Security, Power Backup, Parking, Swimming Pool, Garden",13949155,11831.34
+PROP0520,Sector 16,Flat,3,1555,West,Semi-Furnished,11,7,10,7,"Security, Lift, Club House, Intercom, CCTV, Gym, Parking",9321801,5994.73
+PROP0521,Sector 15,Villa,3,1343,North-East,Fully Furnished,15,14,15,6,"CCTV, Lift, Intercom, Garden, Gym, Parking",10505310,7822.27
+PROP0522,Sector 13,Villa,3,1531,North-East,Unfurnished,0,9,17,3,"Club House, Power Backup, Parking",25322323,16539.73
+PROP0523,Sector 31,Villa,5,1562,East,Fully Furnished,11,15,20,10,"Intercom, CCTV, Gym, Power Backup, Parking, Lift, Swimming Pool, Club House, Security, Garden",25871000,16562.74
+PROP0524,Sector 36,Builder Floor,3,1606,North,Unfurnished,0,8,17,4,"Intercom, Lift, Gym, Security",15804046,9840.63
+PROP0525,Sector 12,Villa,5,2747,West,Unfurnished,10,20,28,9,"Security, Parking, CCTV, Garden, Lift, Power Backup, Gym, Intercom, Swimming Pool",46832236,17048.5
+PROP0526,Sector 5,Flat,2,1060,East,Fully Furnished,15,15,24,3,"Security, Club House, Power Backup",5094728,4806.35
+PROP0527,Sector 25,Builder Floor,2,1297,North-West,Unfurnished,16,3,12,5,"Security, Parking, Gym, Swimming Pool, Power Backup",7114709,5485.51
+PROP0528,Sector 4,Studio,3,1655,North,Semi-Furnished,16,13,15,8,"Lift, Swimming Pool, Parking, Intercom, Security, Club House, Garden, Gym",9893923,5978.2
+PROP0529,Sector 14,Studio,4,2034,North,Semi-Furnished,6,22,27,10,"Garden, Parking, Swimming Pool, CCTV, Power Backup, Club House, Security, Gym, Lift, Intercom",9498565,4669.89
+PROP0530,Sector 28,Penthouse,3,1175,North-East,Fully Furnished,7,18,24,3,"Club House, Power Backup, Security",19649126,16722.66
+PROP0531,Sector 12,Builder Floor,3,1904,West,Unfurnished,11,2,8,7,"Power Backup, Swimming Pool, Club House, Garden, Gym, CCTV, Security",18343387,9634.13
+PROP0532,Sector 29,Penthouse,5,2398,South,Fully Furnished,11,13,18,5,"Intercom, Gym, Parking, CCTV, Security",39992164,16677.3
+PROP0533,Sector 44,Flat,3,1260,West,Fully Furnished,15,14,21,4,"Garden, Gym, CCTV, Lift",14985015,11892.87
+PROP0534,Sector 32,Penthouse,1,1127,North-East,Unfurnished,17,24,27,4,"Swimming Pool, Power Backup, Intercom, Gym",8808115,7815.54
+PROP0535,Sector 42,Flat,3,1778,North-West,Unfurnished,15,16,18,4,"Security, Power Backup, Club House, Parking",11566041,6505.08
+PROP0536,Sector 23,Builder Floor,4,2099,North-West,Fully Furnished,19,2,5,4,"Parking, CCTV, Lift, Power Backup",10840739,5164.72
+PROP0537,Sector 29,Builder Floor,3,2038,North-East,Semi-Furnished,9,2,6,5,"Parking, Intercom, Club House, Security, Swimming Pool",16425453,8059.59
+PROP0538,Sector 29,Penthouse,2,1199,North-East,Unfurnished,3,7,11,7,"Intercom, Swimming Pool, Security, Gym, Lift, Garden, Parking",21729927,18123.38
+PROP0539,Sector 17,Flat,3,1955,South,Fully Furnished,6,6,15,3,"Club House, Gym, Swimming Pool",13629049,6971.38
+PROP0540,Sector 6,Flat,3,1937,East,Unfurnished,13,15,24,6,"Club House, Security, Lift, Swimming Pool, Garden, Power Backup",8698298,4490.6
+PROP0541,Sector 4,Studio,3,1894,West,Unfurnished,2,21,27,5,"Swimming Pool, Gym, Parking, Lift, Power Backup",11721667,6188.84
+PROP0542,Sector 49,Flat,3,1915,South,Fully Furnished,5,6,12,5,"Garden, Swimming Pool, Lift, CCTV, Club House",19220322,10036.72
+PROP0543,Sector 5,Flat,2,1253,North-West,Semi-Furnished,5,6,14,6,"CCTV, Parking, Lift, Garden, Gym, Intercom",7634171,6092.71
+PROP0544,Sector 9,Flat,1,1182,South,Unfurnished,15,13,16,4,"Swimming Pool, Intercom, CCTV, Gym",8751133,7403.67
+PROP0545,Sector 9,Flat,3,1101,North-East,Fully Furnished,15,20,28,10,"CCTV, Power Backup, Parking, Garden, Security, Swimming Pool, Gym, Lift, Intercom, Club House",11255703,10223.16
+PROP0546,Sector 1,Villa,5,2210,North-West,Semi-Furnished,1,0,2,2,"Power Backup, Lift",26961026,12199.56
+PROP0547,Sector 39,Flat,3,1388,North-East,Unfurnished,10,24,32,4,"Swimming Pool, CCTV, Club House, Gym",11985506,8635.09
+PROP0548,Sector 37,Studio,3,1589,North-East,Fully Furnished,15,24,29,3,"Parking, Gym, Lift",6926024,4358.73
+PROP0549,Sector 19,Flat,1,998,North-West,Semi-Furnished,0,4,10,3,"Intercom, Power Backup, Gym",8397420,8414.25
+PROP0550,Sector 23,Flat,4,1564,North,Semi-Furnished,13,10,16,8,"Parking, CCTV, Intercom, Club House, Lift, Security, Gym, Swimming Pool",9312557,5954.32
+PROP0551,Sector 28,Villa,3,2255,West,Fully Furnished,9,8,14,7,"CCTV, Swimming Pool, Garden, Parking, Lift, Power Backup, Security",30002812,13305.02
+PROP0552,Sector 40,Villa,3,1960,North-East,Fully Furnished,17,21,26,6,"Garden, Parking, Club House, Lift, CCTV, Swimming Pool",22784209,11624.6
+PROP0553,Sector 49,Flat,2,1155,North-East,Fully Furnished,14,6,11,9,"Lift, CCTV, Power Backup, Parking, Gym, Swimming Pool, Security, Club House, Garden",10322302,8937.06
+PROP0554,Sector 35,Flat,3,1164,East,Unfurnished,2,2,4,4,"Garden, Intercom, CCTV, Parking",13723857,11790.26
+PROP0555,Sector 38,Flat,2,1342,North-West,Unfurnished,16,6,9,7,"Swimming Pool, Security, Parking, Club House, Intercom, Garden, Lift",5828982,4343.5
+PROP0556,Sector 22,Flat,5,1727,South,Unfurnished,4,19,23,5,"CCTV, Gym, Club House, Swimming Pool, Garden",8608411,4984.6
+PROP0557,Sector 32,Flat,5,2416,South,Semi-Furnished,10,12,14,4,"Parking, Gym, Power Backup, Intercom",12888411,5334.61
+PROP0558,Sector 34,Flat,2,1261,East,Semi-Furnished,6,16,23,6,"Gym, Club House, Intercom, CCTV, Swimming Pool, Power Backup",15703598,12453.29
+PROP0559,Sector 6,Builder Floor,3,1173,East,Semi-Furnished,10,23,24,8,"Parking, Swimming Pool, Garden, Security, Intercom, Gym, CCTV, Club House",5618625,4789.96
+PROP0560,Sector 25,Flat,2,1066,South,Semi-Furnished,19,16,17,2,"Intercom, Swimming Pool",6185554,5802.58
+PROP0561,Sector 30,Villa,4,2591,North-West,Semi-Furnished,14,20,22,8,"Lift, Club House, Intercom, Gym, CCTV, Security, Power Backup, Garden",16957095,6544.61
+PROP0562,Sector 11,Flat,2,1236,North-East,Semi-Furnished,11,11,12,9,"Parking, Garden, Power Backup, Swimming Pool, Intercom, Lift, Gym, Security, CCTV",5846077,4729.84
+PROP0563,Sector 32,Flat,3,1703,North-West,Unfurnished,1,23,27,5,"Garden, Intercom, Gym, CCTV, Power Backup",10572046,6207.9
+PROP0564,Sector 2,Flat,1,1183,North-West,Fully Furnished,2,24,30,4,"CCTV, Security, Swimming Pool, Garden",17191690,14532.28
+PROP0565,Sector 25,Flat,5,2208,West,Fully Furnished,3,16,22,5,"Club House, Intercom, Garden, Parking, Security",20390222,9234.7
+PROP0566,Sector 23,Flat,4,2472,North-East,Semi-Furnished,11,6,14,9,"Gym, Parking, Lift, CCTV, Security, Intercom, Power Backup, Club House, Garden",17490277,7075.35
+PROP0567,Sector 50,Flat,4,1588,East,Unfurnished,13,23,30,2,"Security, Swimming Pool",7382347,4648.83
+PROP0568,Sector 1,Flat,2,1051,West,Semi-Furnished,13,9,12,10,"Gym, Garden, Club House, Power Backup, Security, Parking, Swimming Pool, CCTV, Lift, Intercom",8031939,7642.19
+PROP0569,Sector 32,Builder Floor,3,1402,East,Unfurnished,11,15,16,6,"Parking, Garden, Intercom, Club House, Swimming Pool, Security",5999499,4279.24
+PROP0570,Sector 49,Flat,3,1508,North,Unfurnished,11,12,18,7,"Garden, Security, Swimming Pool, Power Backup, Club House, CCTV, Parking",12475300,8272.75
+PROP0571,Sector 6,Builder Floor,1,1095,East,Fully Furnished,17,12,15,10,"Gym, Intercom, CCTV, Parking, Power Backup, Garden, Club House, Lift, Security, Swimming Pool",5304437,4844.23
+PROP0572,Sector 19,Builder Floor,3,1963,North-West,Unfurnished,14,15,24,9,"CCTV, Intercom, Garden, Parking, Gym, Security, Lift, Swimming Pool, Club House",11624846,5921.98
+PROP0573,Sector 28,Studio,3,2082,East,Semi-Furnished,16,24,27,6,"CCTV, Gym, Security, Power Backup, Parking, Lift",11345377,5449.27
+PROP0574,Sector 28,Builder Floor,2,1642,North-West,Unfurnished,18,9,17,2,"Intercom, Gym",9119304,5553.78
+PROP0575,Sector 13,Flat,3,1496,North,Fully Furnished,6,3,7,6,"Gym, CCTV, Garden, Club House, Intercom, Swimming Pool",20182063,13490.68
+PROP0576,Sector 21,Penthouse,2,977,North-West,Semi-Furnished,11,19,22,8,"Security, Parking, CCTV, Intercom, Garden, Power Backup, Gym, Lift",16861408,17258.35
+PROP0577,Sector 50,Villa,3,1653,North,Fully Furnished,9,15,24,9,"Security, Intercom, Lift, Parking, Gym, CCTV, Club House, Power Backup, Swimming Pool",16116640,9749.93
+PROP0578,Sector 13,Builder Floor,3,1927,West,Unfurnished,4,18,23,5,"Intercom, Security, Club House, Lift, Power Backup",17813092,9243.95
+PROP0579,Sector 42,Studio,3,1980,East,Fully Furnished,10,1,9,8,"Lift, Power Backup, Parking, Club House, Garden, CCTV, Security, Intercom",13616074,6876.81
+PROP0580,Sector 5,Flat,2,1401,North-West,Semi-Furnished,18,8,10,4,"Security, Swimming Pool, Garden, Club House",6572090,4691.0
+PROP0581,Sector 28,Builder Floor,3,1821,North-East,Semi-Furnished,11,23,24,4,"Parking, Security, Power Backup, Lift",12610093,6924.82
+PROP0582,Sector 13,Flat,5,2965,West,Fully Furnished,18,20,28,9,"Intercom, Garden, Power Backup, Lift, CCTV, Swimming Pool, Gym, Club House, Parking",31695385,10689.84
+PROP0583,Sector 46,Villa,3,2050,West,Semi-Furnished,18,23,24,4,"Gym, Intercom, Swimming Pool, Security",24654755,12026.71
+PROP0584,Sector 33,Flat,4,1977,East,Fully Furnished,17,9,16,4,"Gym, Power Backup, Club House, Lift",7913386,4002.72
+PROP0585,Sector 11,Flat,2,1273,South,Unfurnished,16,12,14,3,"Swimming Pool, Garden, Lift",4496229,3531.99
+PROP0586,Sector 29,Builder Floor,2,1117,East,Fully Furnished,15,3,8,4,"Swimming Pool, Power Backup, Garden, Security",7789020,6973.16
+PROP0587,Sector 14,Flat,3,2010,North-West,Unfurnished,16,24,30,2,"Parking, Gym",9604675,4778.45
+PROP0588,Sector 41,Builder Floor,3,2084,South,Fully Furnished,4,12,17,3,"Parking, Swimming Pool, Security",10801642,5183.13
+PROP0589,Sector 48,Flat,1,1174,North-East,Fully Furnished,6,1,3,3,"CCTV, Intercom, Lift",10703015,9116.71
+PROP0590,Sector 24,Flat,4,1854,East,Unfurnished,14,5,13,3,"Garden, CCTV, Intercom",10320636,5566.69
+PROP0591,Sector 14,Studio,2,1239,North,Fully Furnished,10,3,7,6,"Intercom, Garden, Gym, Power Backup, Security, Parking",5819148,4696.65
+PROP0592,Sector 3,Flat,5,2854,North,Unfurnished,13,21,23,9,"CCTV, Club House, Parking, Intercom, Lift, Power Backup, Security, Swimming Pool, Gym",25521125,8942.23
+PROP0593,Sector 49,Flat,2,1392,North-East,Fully Furnished,16,20,23,8,"Gym, Club House, Intercom, Parking, Garden, Swimming Pool, Security, Power Backup",12843217,9226.45
+PROP0594,Sector 45,Flat,1,880,North,Fully Furnished,10,21,30,4,"Intercom, Gym, Security, Parking",5970340,6784.48
+PROP0595,Sector 22,Flat,4,2109,West,Fully Furnished,0,17,20,2,"Swimming Pool, Parking",13256506,6285.68
+PROP0596,Sector 25,Builder Floor,1,735,North-East,Unfurnished,12,19,21,7,"Parking, Security, Club House, Intercom, Gym, Swimming Pool, CCTV",4640225,6313.23
+PROP0597,Sector 21,Builder Floor,3,2094,South,Fully Furnished,7,16,25,7,"Gym, Garden, CCTV, Parking, Swimming Pool, Club House, Intercom",18740386,8949.56
+PROP0598,Sector 20,Flat,3,1775,South,Unfurnished,3,19,27,7,"Garden, CCTV, Parking, Gym, Swimming Pool, Intercom, Power Backup",11897897,6703.04
+PROP0599,Sector 33,Flat,3,1123,North,Semi-Furnished,16,23,32,5,"Security, Intercom, Swimming Pool, Parking, Gym",4785644,4261.48
+PROP0600,Sector 16,Flat,1,924,South,Fully Furnished,13,4,5,4,"Parking, Swimming Pool, Lift, Power Backup",5282408,5716.89
+PROP0601,Sector 20,Flat,2,1061,East,Semi-Furnished,9,12,16,8,"Gym, CCTV, Security, Garden, Swimming Pool, Parking, Intercom, Lift",7324206,6903.12
+PROP0602,Sector 46,Villa,1,1065,North-West,Fully Furnished,3,13,18,3,"Garden, Club House, Lift",17044914,16004.61
+PROP0603,Sector 42,Villa,5,2998,North-West,Unfurnished,7,11,20,3,"Club House, Parking, CCTV",32661436,10894.41
+PROP0604,Sector 33,Flat,3,2029,East,Unfurnished,3,8,12,3,"CCTV, Gym, Parking",9549828,4706.67
+PROP0605,Sector 27,Builder Floor,3,1874,North-East,Unfurnished,2,12,19,6,"Parking, Garden, Club House, Swimming Pool, Power Backup, Intercom",9469829,5053.27
+PROP0606,Sector 33,Flat,4,2034,South,Unfurnished,2,1,2,7,"Lift, Security, Power Backup, Parking, Intercom, CCTV, Gym",9845979,4840.7
+PROP0607,Sector 6,Flat,1,792,South,Semi-Furnished,1,12,17,9,"Security, Parking, Power Backup, Garden, Gym, Intercom, Club House, CCTV, Swimming Pool",5126497,6472.85
+PROP0608,Sector 21,Flat,2,1258,North,Fully Furnished,15,5,10,10,"Gym, Club House, CCTV, Garden, Intercom, Lift, Parking, Security, Swimming Pool, Power Backup",12622897,10034.1
+PROP0609,Sector 24,Flat,3,2266,South,Unfurnished,14,7,9,9,"Swimming Pool, Lift, Security, Intercom, Gym, Parking, CCTV, Club House, Power Backup",14768974,6517.64
+PROP0610,Sector 19,Villa,4,1371,North-East,Fully Furnished,16,17,20,8,"Gym, Security, Garden, Swimming Pool, Lift, Club House, Intercom, Power Backup",14881857,10854.75
+PROP0611,Sector 24,Flat,3,1212,North-West,Semi-Furnished,13,19,24,8,"Club House, Intercom, Lift, Parking, Swimming Pool, Security, Gym, Garden",8546031,7051.18
+PROP0612,Sector 42,Studio,5,3175,North-West,Unfurnished,8,21,25,9,"Lift, Garden, Intercom, Parking, Security, Power Backup, Swimming Pool, CCTV, Gym",18097692,5700.06
+PROP0613,Sector 19,Villa,3,1565,South,Semi-Furnished,7,14,23,8,"Parking, Intercom, Club House, CCTV, Gym, Power Backup, Lift, Garden",20502940,13100.92
+PROP0614,Sector 13,Studio,3,1595,East,Unfurnished,16,24,28,3,"Club House, Swimming Pool, Gym",9194138,5764.35
+PROP0615,Sector 7,Flat,3,2060,North-East,Semi-Furnished,3,0,5,9,"Parking, Security, Power Backup, Garden, CCTV, Intercom, Lift, Gym, Club House",10437263,5066.63
+PROP0616,Sector 36,Flat,3,2051,North-East,Unfurnished,10,19,22,6,"Club House, Garden, Parking, Power Backup, Security, Swimming Pool",21416337,10441.9
+PROP0617,Sector 37,Builder Floor,3,1923,North-East,Unfurnished,6,15,16,5,"Security, Club House, Parking, Gym, CCTV",10303694,5358.14
+PROP0618,Sector 4,Flat,4,2162,North-West,Fully Furnished,4,24,26,10,"Swimming Pool, CCTV, Club House, Lift, Security, Gym, Garden, Parking, Intercom, Power Backup",26654725,12328.73
+PROP0619,Sector 11,Builder Floor,1,1153,East,Semi-Furnished,16,6,8,9,"Power Backup, Lift, CCTV, Gym, Security, Club House, Swimming Pool, Intercom, Garden",3878619,3363.94
+PROP0620,Sector 44,Flat,3,1162,South,Unfurnished,1,5,10,2,"Lift, Parking",13558147,11667.94
+PROP0621,Sector 1,Studio,2,1022,North,Semi-Furnished,15,24,29,10,"Garden, Gym, Club House, CCTV, Power Backup, Lift, Parking, Swimming Pool, Intercom, Security",4857962,4753.39
+PROP0622,Sector 14,Flat,1,876,North-East,Fully Furnished,15,0,5,5,"Gym, Swimming Pool, Garden, Security, Intercom",5074412,5792.71
+PROP0623,Sector 16,Flat,1,849,West,Unfurnished,12,22,23,2,"Power Backup, CCTV",3745289,4411.41
+PROP0624,Sector 1,Builder Floor,1,1073,North,Semi-Furnished,0,22,27,8,"Garden, Parking, Security, Gym, Lift, Intercom, Swimming Pool, CCTV",8060784,7512.38
+PROP0625,Sector 6,Builder Floor,3,1106,North-West,Unfurnished,3,22,24,3,"Garden, Power Backup, CCTV",4937214,4464.03
+PROP0626,Sector 11,Builder Floor,3,1607,South,Semi-Furnished,7,23,24,5,"Gym, Club House, Intercom, Parking, Swimming Pool",6297620,3918.87
+PROP0627,Sector 13,Builder Floor,3,2097,North-East,Unfurnished,0,9,11,6,"Security, Garden, Power Backup, Gym, Swimming Pool, Parking",20292544,9676.94
+PROP0628,Sector 20,Flat,1,776,East,Semi-Furnished,9,23,25,2,"Security, Club House",4825033,6217.83
+PROP0629,Sector 34,Studio,4,2640,West,Unfurnished,2,5,6,8,"Parking, Swimming Pool, Club House, Security, Gym, Lift, Garden, Power Backup",22456096,8506.1
+PROP0630,Sector 13,Flat,2,1197,North-West,Semi-Furnished,10,11,16,4,"Power Backup, Gym, Club House, Lift",13184403,11014.54
+PROP0631,Sector 41,Flat,3,1784,North-West,Semi-Furnished,10,12,18,3,"Security, Gym, CCTV",9039784,5067.14
+PROP0632,Sector 15,Flat,3,1323,East,Semi-Furnished,16,23,29,5,"Power Backup, CCTV, Swimming Pool, Parking, Gym",6260164,4731.79
+PROP0633,Sector 47,Flat,1,1189,North,Fully Furnished,6,11,19,2,"Garden, Security",8915363,7498.2
+PROP0634,Sector 50,Flat,3,1671,North-West,Unfurnished,18,9,10,10,"Power Backup, Lift, Intercom, Garden, Swimming Pool, Parking, CCTV, Gym, Security, Club House",7926520,4743.58
+PROP0635,Sector 38,Flat,5,2587,East,Fully Furnished,18,0,7,10,"Security, Intercom, Swimming Pool, Parking, CCTV, Power Backup, Gym, Lift, Club House, Garden",13566748,5244.2
+PROP0636,Sector 26,Flat,4,1737,North-West,Unfurnished,1,23,25,4,"Gym, Swimming Pool, Security, Garden",19377865,11155.94
+PROP0637,Sector 16,Penthouse,3,1658,West,Semi-Furnished,6,4,12,4,"Club House, Lift, Parking, Garden",17204120,10376.43
+PROP0638,Sector 16,Builder Floor,4,2055,East,Unfurnished,16,15,18,7,"Club House, Gym, Lift, Power Backup, CCTV, Swimming Pool, Security",8828299,4296.01
+PROP0639,Sector 42,Flat,2,1547,North-West,Semi-Furnished,12,17,21,4,"Power Backup, Swimming Pool, Parking, CCTV",12547510,8110.87
+PROP0640,Sector 10,Flat,2,1141,South,Fully Furnished,12,24,28,7,"Lift, Intercom, Swimming Pool, Power Backup, Parking, Gym, CCTV",12099926,10604.67
+PROP0641,Sector 45,Flat,3,1690,North-West,Semi-Furnished,3,2,8,6,"Intercom, CCTV, Security, Power Backup, Parking, Club House",11262372,6664.13
+PROP0642,Sector 2,Builder Floor,3,1918,South,Unfurnished,8,3,8,10,"Intercom, Gym, Parking, CCTV, Power Backup, Swimming Pool, Garden, Club House, Security, Lift",19693899,10267.93
+PROP0643,Sector 29,Flat,4,2632,North,Unfurnished,17,6,9,5,"Swimming Pool, Garden, Club House, Gym, Parking",18732247,7117.12
+PROP0644,Sector 29,Villa,3,1569,East,Fully Furnished,13,10,15,9,"Security, Garden, Lift, Power Backup, CCTV, Gym, Parking, Swimming Pool, Intercom",22035428,14044.25
+PROP0645,Sector 15,Builder Floor,3,1851,South,Fully Furnished,8,13,16,7,"Swimming Pool, Gym, Club House, Power Backup, CCTV, Intercom, Parking",9641780,5208.96
+PROP0646,Sector 18,Flat,3,1915,West,Unfurnished,18,17,24,4,"Gym, Lift, Power Backup, Security",12251508,6397.65
+PROP0647,Sector 41,Builder Floor,3,1974,North-East,Unfurnished,10,21,28,8,"CCTV, Parking, Gym, Security, Intercom, Lift, Club House, Power Backup",7761716,3931.97
+PROP0648,Sector 23,Flat,2,1687,North-West,Unfurnished,10,17,25,2,"Gym, Intercom",9557320,5665.28
+PROP0649,Sector 19,Flat,3,1120,West,Semi-Furnished,4,11,14,7,"Club House, Garden, Lift, Gym, Parking, Power Backup, Swimming Pool",10247646,9149.68
+PROP0650,Sector 21,Flat,1,941,West,Unfurnished,0,14,19,8,"Intercom, Swimming Pool, Parking, Club House, Lift, CCTV, Garden, Power Backup",9149799,9723.48
+PROP0651,Sector 44,Villa,2,1179,North-West,Semi-Furnished,7,10,19,6,"Club House, Parking, CCTV, Garden, Lift, Power Backup",21207306,17987.54
+PROP0652,Sector 17,Builder Floor,3,2289,North-East,Semi-Furnished,1,15,17,7,"Lift, Garden, Intercom, CCTV, Gym, Security, Parking",15915794,6953.16
+PROP0653,Sector 32,Builder Floor,2,1231,South,Semi-Furnished,14,0,1,3,"Garden, Club House, Swimming Pool",4879689,3964.0
+PROP0654,Sector 33,Flat,3,1403,North-West,Unfurnished,15,24,25,2,"Parking, Lift",4992691,3558.58
+PROP0655,Sector 19,Flat,4,1675,North-West,Fully Furnished,17,3,9,10,"Parking, Garden, Power Backup, Intercom, Club House, Swimming Pool, Gym, Lift, Security, CCTV",13151034,7851.36
+PROP0656,Sector 4,Flat,2,1588,North,Unfurnished,1,19,23,7,"Gym, Swimming Pool, Intercom, Power Backup, Parking, Lift, CCTV",15416173,9707.92
+PROP0657,Sector 14,Flat,4,1849,North-West,Unfurnished,7,22,27,4,"Lift, Gym, Club House, Garden",10691307,5782.21
+PROP0658,Sector 10,Flat,4,2640,East,Semi-Furnished,2,7,13,8,"Lift, Parking, Club House, Security, Intercom, Swimming Pool, CCTV, Gym",30280878,11470.03
+PROP0659,Sector 24,Flat,3,1444,North-West,Unfurnished,3,4,13,3,"CCTV, Lift, Power Backup",9831560,6808.56
+PROP0660,Sector 24,Flat,3,1559,West,Fully Furnished,10,6,11,6,"Gym, Garden, Swimming Pool, Lift, CCTV, Parking",12712121,8154.02
+PROP0661,Sector 36,Penthouse,5,2706,North-East,Semi-Furnished,13,18,22,5,"CCTV, Gym, Security, Power Backup, Lift",49966366,18465.03
+PROP0662,Sector 41,Flat,1,1060,East,Unfurnished,17,8,11,7,"Security, Parking, Garden, Swimming Pool, CCTV, Lift, Gym",4176903,3940.47
+PROP0663,Sector 40,Flat,2,1281,North,Fully Furnished,1,10,16,9,"Power Backup, Security, Gym, Swimming Pool, Garden, Lift, CCTV, Club House, Parking",12381648,9665.61
+PROP0664,Sector 27,Studio,3,1997,North-East,Fully Furnished,4,1,9,9,"Lift, Garden, Power Backup, Club House, Gym, Security, Parking, Intercom, Swimming Pool",10402085,5208.86
+PROP0665,Sector 15,Villa,3,1655,East,Semi-Furnished,0,0,7,8,"Garden, Swimming Pool, Parking, Security, CCTV, Club House, Gym, Power Backup",16377958,9896.05
+PROP0666,Sector 25,Villa,2,1298,North,Unfurnished,6,13,21,9,"Gym, Intercom, Lift, Garden, Swimming Pool, Power Backup, Parking, Security, CCTV",15030367,11579.64
+PROP0667,Sector 30,Flat,3,2010,South,Unfurnished,11,10,13,4,"Lift, CCTV, Gym, Parking",7714510,3838.06
+PROP0668,Sector 3,Builder Floor,3,1693,East,Unfurnished,7,13,18,8,"Lift, Power Backup, Club House, Gym, Swimming Pool, Parking, CCTV, Intercom",14383870,8496.08
+PROP0669,Sector 40,Studio,1,838,North-East,Unfurnished,14,21,25,7,"Gym, Intercom, Lift, Garden, Parking, Power Backup, Security",3766116,4494.17
+PROP0670,Sector 20,Flat,2,1704,South,Unfurnished,13,11,13,6,"Swimming Pool, Power Backup, Gym, Intercom, Lift, CCTV",9914772,5818.53
+PROP0671,Sector 9,Penthouse,3,1757,West,Semi-Furnished,1,14,16,10,"CCTV, Security, Lift, Club House, Power Backup, Parking, Intercom, Garden, Swimming Pool, Gym",36800163,20944.89
+PROP0672,Sector 48,Builder Floor,4,1684,North,Unfurnished,11,20,24,5,"Power Backup, Lift, Garden, Club House, Intercom",10959722,6508.15
+PROP0673,Sector 22,Villa,2,1372,North-West,Fully Furnished,14,5,9,5,"Swimming Pool, Lift, Power Backup, Garden, Security",10674650,7780.36
+PROP0674,Sector 1,Villa,5,1886,South,Semi-Furnished,17,21,30,6,"Power Backup, Intercom, Lift, Club House, Security, Gym",17039118,9034.53
+PROP0675,Sector 15,Villa,3,1777,South,Semi-Furnished,0,22,26,10,"Swimming Pool, Security, Power Backup, Parking, CCTV, Intercom, Gym, Club House, Lift, Garden",18002667,10130.93
+PROP0676,Sector 43,Builder Floor,3,1946,West,Fully Furnished,19,14,15,8,"Security, Parking, Garden, Power Backup, Swimming Pool, Intercom, CCTV, Gym",7210178,3705.13
+PROP0677,Sector 42,Flat,2,1629,North-East,Unfurnished,1,0,7,10,"Power Backup, Intercom, Lift, Garden, Club House, Gym, Parking, Swimming Pool, CCTV, Security",15048126,9237.65
+PROP0678,Sector 19,Villa,3,1894,South,Fully Furnished,6,18,20,10,"Swimming Pool, Power Backup, Parking, Security, Gym, Garden, Intercom, Club House, Lift, CCTV",26308717,13890.56
+PROP0679,Sector 14,Flat,1,1298,South,Fully Furnished,17,4,11,2,"Club House, Lift",7045400,5427.89
+PROP0680,Sector 13,Builder Floor,3,1369,North-East,Unfurnished,3,19,22,9,"Swimming Pool, Power Backup, Gym, Intercom, Garden, Security, Club House, Parking, CCTV",13029647,9517.64
+PROP0681,Sector 22,Builder Floor,2,1552,North,Unfurnished,12,4,11,6,"Swimming Pool, Parking, Lift, Security, Intercom, Garden",6454483,4158.82
+PROP0682,Sector 7,Villa,2,1753,South,Fully Furnished,19,12,19,4,"Lift, Parking, Gym, Garden",10424053,5946.41
+PROP0683,Sector 11,Builder Floor,1,831,West,Fully Furnished,14,8,16,6,"Parking, Club House, Security, CCTV, Garden, Intercom",2864328,3446.84
+PROP0684,Sector 5,Flat,2,1653,East,Semi-Furnished,11,16,17,4,"Garden, CCTV, Gym, Lift",8160705,4936.91
+PROP0685,Sector 37,Builder Floor,3,2167,North-East,Unfurnished,4,10,15,3,"CCTV, Lift, Club House",11554142,5331.86
+PROP0686,Sector 45,Penthouse,3,1374,North-East,Fully Furnished,7,6,11,10,"Parking, Lift, Gym, Intercom, Swimming Pool, Security, CCTV, Power Backup, Club House, Garden",20008071,14561.91
+PROP0687,Sector 5,Flat,4,2181,South,Semi-Furnished,18,1,6,10,"Security, Club House, Swimming Pool, Gym, Garden, Parking, Intercom, CCTV, Lift, Power Backup",10845394,4972.67
+PROP0688,Sector 19,Villa,5,2111,North,Unfurnished,8,20,22,3,"Parking, Club House, Power Backup",21417638,10145.73
+PROP0689,Sector 19,Builder Floor,3,2254,North-East,Fully Furnished,8,13,17,5,"Club House, Power Backup, Swimming Pool, Gym, CCTV",15356262,6812.89
+PROP0690,Sector 45,Flat,4,1841,West,Unfurnished,6,12,14,8,"Club House, Security, Power Backup, CCTV, Swimming Pool, Gym, Garden, Lift",11650964,6328.61
+PROP0691,Sector 44,Villa,5,1776,East,Unfurnished,13,5,14,3,"CCTV, Gym, Power Backup",26407128,14868.88
+PROP0692,Sector 30,Builder Floor,1,988,West,Unfurnished,2,23,31,4,"Swimming Pool, Lift, Gym, Garden",3606999,3650.81
+PROP0693,Sector 6,Flat,1,712,South,Unfurnished,13,7,10,2,"Security, Gym",3347068,4700.94
+PROP0694,Sector 28,Flat,3,1324,North,Fully Furnished,18,23,25,3,"Club House, Gym, Lift",10394281,7850.67
+PROP0695,Sector 30,Flat,2,1419,West,Semi-Furnished,2,9,13,2,"Gym, Power Backup",6524635,4598.05
+PROP0696,Sector 9,Villa,2,1260,West,Fully Furnished,0,21,28,6,"Club House, Swimming Pool, CCTV, Power Backup, Intercom, Security",22788892,18086.42
+PROP0697,Sector 15,Villa,4,2182,North,Unfurnished,11,7,8,8,"Club House, Power Backup, Garden, Lift, Security, Intercom, Gym, Swimming Pool",18406560,8435.64
+PROP0698,Sector 15,Villa,4,2082,North-East,Semi-Furnished,0,22,23,5,"Lift, Garden, Intercom, Swimming Pool, Club House",20149882,9678.14
+PROP0699,Sector 6,Builder Floor,3,1329,East,Unfurnished,8,2,3,7,"Lift, Garden, Gym, Intercom, Power Backup, CCTV, Swimming Pool",5914970,4450.69
+PROP0700,Sector 44,Villa,4,1552,North,Semi-Furnished,14,13,21,5,"Club House, Intercom, Security, Parking, CCTV",23847084,15365.39
+PROP0701,Sector 22,Flat,3,1365,North-East,Unfurnished,6,5,10,6,"Power Backup, Gym, Intercom, Club House, CCTV, Garden",7359782,5391.78
+PROP0702,Sector 13,Builder Floor,5,2093,North-West,Unfurnished,7,10,15,4,"Lift, CCTV, Club House, Intercom",17150015,8193.99
+PROP0703,Sector 46,Flat,3,2249,North-West,Unfurnished,14,24,27,5,"Swimming Pool, Security, CCTV, Power Backup, Parking",18517271,8233.56
+PROP0704,Sector 28,Flat,3,1869,South,Unfurnished,0,10,16,9,"Club House, Swimming Pool, Gym, Parking, Garden, CCTV, Security, Lift, Power Backup",16728945,8950.75
+PROP0705,Sector 43,Builder Floor,4,1898,South,Semi-Furnished,17,19,22,4,"Parking, Gym, Lift, Swimming Pool",6128093,3228.71
+PROP0706,Sector 32,Studio,4,2712,North,Semi-Furnished,15,0,7,3,"Lift, Swimming Pool, CCTV",8950844,3300.46
+PROP0707,Sector 19,Builder Floor,2,1748,North-East,Semi-Furnished,13,16,19,4,"Security, Swimming Pool, Parking, Power Backup",10584593,6055.26
+PROP0708,Sector 15,Villa,2,1204,North-West,Semi-Furnished,11,9,12,10,"Garden, Gym, CCTV, Lift, Swimming Pool, Club House, Power Backup, Security, Intercom, Parking",10713285,8898.08
+PROP0709,Sector 22,Builder Floor,3,2101,West,Unfurnished,12,4,10,6,"Club House, Parking, Gym, CCTV, Security, Intercom",8515854,4053.24
+PROP0710,Sector 22,Studio,1,962,North,Unfurnished,0,9,11,5,"Club House, Intercom, Security, Gym, Parking",3878685,4031.9
+PROP0711,Sector 40,Studio,2,1284,South,Semi-Furnished,9,17,20,9,"Intercom, Lift, Security, Gym, CCTV, Swimming Pool, Garden, Power Backup, Club House",7801159,6075.67
+PROP0712,Sector 45,Flat,3,1734,East,Semi-Furnished,9,6,9,6,"Lift, Gym, Garden, Swimming Pool, Club House, Power Backup",10783668,6218.96
+PROP0713,Sector 46,Penthouse,3,1961,North-East,Unfurnished,18,8,17,2,"Swimming Pool, Garden",25314726,12909.09
+PROP0714,Sector 30,Builder Floor,4,2311,North-West,Unfurnished,18,6,8,8,"Swimming Pool, Gym, Security, Club House, Lift, Intercom, Power Backup, Parking",7537842,3261.72
+PROP0715,Sector 46,Flat,3,2171,North-East,Semi-Furnished,1,15,16,5,"Lift, Intercom, Gym, Security, Swimming Pool",24794852,11420.94
+PROP0716,Sector 13,Flat,3,1258,North,Semi-Furnished,4,10,12,3,"CCTV, Garden, Power Backup",15415558,12254.02
+PROP0717,Sector 46,Flat,2,1357,South,Fully Furnished,18,19,25,6,"Club House, Parking, Garden, Security, Power Backup, Intercom",12934569,9531.74
+PROP0718,Sector 34,Villa,2,1589,North-West,Semi-Furnished,16,6,13,5,"Lift, Intercom, Power Backup, Parking, Club House",25792788,16232.09
+PROP0719,Sector 16,Flat,2,1244,West,Fully Furnished,7,23,32,10,"Intercom, Lift, Parking, Security, Garden, Swimming Pool, Gym, CCTV, Club House, Power Backup",8804742,7077.77
+PROP0720,Sector 23,Flat,5,2852,North-West,Semi-Furnished,15,10,17,7,"Intercom, Swimming Pool, Security, Power Backup, Lift, Gym, Club House",16566957,5808.89
+PROP0721,Sector 16,Flat,4,1949,West,Unfurnished,3,22,29,3,"Garden, Security, Lift",10457990,5365.82
+PROP0722,Sector 24,Flat,3,1623,South,Fully Furnished,12,7,16,7,"Club House, Intercom, Gym, Power Backup, Parking, Swimming Pool, Lift",13073751,8055.3
+PROP0723,Sector 39,Villa,4,1931,West,Fully Furnished,11,4,10,8,"Parking, Gym, Power Backup, Garden, CCTV, Lift, Club House, Swimming Pool",32134101,16641.17
+PROP0724,Sector 45,Flat,5,2176,South,Unfurnished,5,19,22,5,"CCTV, Intercom, Parking, Security, Lift",13195253,6063.99
+PROP0725,Sector 20,Builder Floor,2,1766,North,Semi-Furnished,17,10,13,7,"Security, Garden, Intercom, Gym, Lift, Swimming Pool, CCTV",9120040,5164.24
+PROP0726,Sector 45,Flat,4,1889,South,Unfurnished,5,6,11,5,"Power Backup, Parking, Gym, Swimming Pool, Club House",11083562,5867.42
+PROP0727,Sector 39,Flat,3,1503,South,Fully Furnished,0,3,10,7,"Garden, Swimming Pool, Club House, Lift, Gym, Power Backup, Intercom",18303611,12178.05
+PROP0728,Sector 45,Studio,4,2162,North,Fully Furnished,8,6,7,9,"Club House, Garden, Gym, Power Backup, Lift, Intercom, CCTV, Swimming Pool, Parking",11229056,5193.83
+PROP0729,Sector 29,Flat,3,2044,South,Unfurnished,10,1,5,7,"Lift, Swimming Pool, CCTV, Garden, Club House, Security, Parking",16958671,8296.81
+PROP0730,Sector 46,Studio,3,1703,East,Fully Furnished,11,21,25,5,"Lift, CCTV, Swimming Pool, Gym, Club House",12367268,7262.05
+PROP0731,Sector 16,Flat,1,1042,South,Semi-Furnished,2,20,25,2,"CCTV, Lift",6078881,5833.86
+PROP0732,Sector 44,Villa,3,1949,South,Unfurnished,2,20,25,2,"Club House, Lift",33559936,17219.05
+PROP0733,Sector 39,Builder Floor,3,2013,North,Fully Furnished,4,8,13,6,"Garden, Club House, Gym, Lift, Security, Swimming Pool",18739478,9309.23
+PROP0734,Sector 44,Flat,4,2512,North,Fully Furnished,5,19,21,10,"Gym, Garden, Power Backup, CCTV, Intercom, Parking, Lift, Club House, Security, Swimming Pool",39144767,15583.11
+PROP0735,Sector 31,Builder Floor,3,1393,North-West,Fully Furnished,17,13,18,6,"Intercom, Swimming Pool, Parking, CCTV, Security, Power Backup",9824895,7053.05
+PROP0736,Sector 30,Flat,3,1562,North,Fully Furnished,1,17,26,10,"Gym, Security, Swimming Pool, Lift, CCTV, Intercom, Garden, Club House, Parking, Power Backup",9176014,5874.53
+PROP0737,Sector 37,Builder Floor,2,1095,North-West,Semi-Furnished,7,17,20,2,"Gym, CCTV",6010521,5489.06
+PROP0738,Sector 36,Villa,3,1437,East,Semi-Furnished,6,9,15,7,"Power Backup, Lift, Security, Garden, Swimming Pool, Parking, Club House",25371712,17656.03
+PROP0739,Sector 25,Flat,4,1838,North-West,Unfurnished,1,4,13,3,"Intercom, Swimming Pool, Lift",14944415,8130.8
+PROP0740,Sector 41,Flat,1,883,West,Unfurnished,13,0,4,10,"Security, Club House, Power Backup, Lift, Parking, Garden, Swimming Pool, CCTV, Intercom, Gym",4164030,4715.78
+PROP0741,Sector 2,Penthouse,2,1573,North-East,Unfurnished,16,2,9,10,"CCTV, Parking, Gym, Club House, Swimming Pool, Security, Lift, Power Backup, Intercom, Garden",29275825,18611.46
+PROP0742,Sector 31,Flat,2,1773,North-East,Fully Furnished,9,2,6,3,"CCTV, Club House, Parking",17084485,9635.92
+PROP0743,Sector 34,Flat,2,1262,South,Semi-Furnished,10,19,21,4,"Lift, Gym, Intercom, Parking",13745514,10891.85
+PROP0744,Sector 6,Flat,3,1588,North-East,Unfurnished,18,20,23,5,"Swimming Pool, CCTV, Gym, Garden, Security",6514468,4102.31
+PROP0745,Sector 1,Flat,2,1703,North,Unfurnished,8,18,24,10,"Power Backup, Parking, Security, CCTV, Intercom, Lift, Garden, Club House, Swimming Pool, Gym",11898156,6986.59
+PROP0746,Sector 45,Penthouse,3,1637,East,Unfurnished,14,22,31,6,"Garden, Club House, Gym, Security, Power Backup, Intercom",15569275,9510.86
+PROP0747,Sector 23,Flat,3,1957,West,Unfurnished,1,18,25,10,"Lift, Swimming Pool, Intercom, Power Backup, Garden, Parking, Club House, Security, CCTV, Gym",15190587,7762.18
+PROP0748,Sector 11,Villa,2,1255,North,Semi-Furnished,5,16,25,7,"Gym, Swimming Pool, Club House, Power Backup, Garden, Intercom, CCTV",8546070,6809.62
+PROP0749,Sector 48,Villa,4,1632,North,Unfurnished,15,14,15,5,"Intercom, Swimming Pool, Parking, Gym, CCTV",16415826,10058.72
+PROP0750,Sector 46,Flat,1,972,South,Semi-Furnished,15,22,27,8,"Security, Parking, CCTV, Lift, Intercom, Swimming Pool, Club House, Gym",8696646,8947.17
+PROP0751,Sector 15,Builder Floor,5,1613,West,Fully Furnished,16,7,16,5,"Gym, Power Backup, Garden, CCTV, Parking",7508021,4654.69
+PROP0752,Sector 1,Flat,4,2707,East,Fully Furnished,14,17,24,4,"Lift, Intercom, Club House, Parking",18871632,6971.42
+PROP0753,Sector 17,Flat,2,1529,West,Unfurnished,9,2,10,2,"Lift, Garden",8664009,5666.45
+PROP0754,Sector 35,Flat,3,1504,West,Unfurnished,1,22,29,9,"Garden, Gym, Club House, Parking, Swimming Pool, Security, Lift, Intercom, Power Backup",21918545,14573.5
+PROP0755,Sector 22,Flat,2,1273,North-East,Unfurnished,14,22,28,3,"Security, Parking, Lift",5150083,4045.63
+PROP0756,Sector 13,Penthouse,1,712,South,Fully Furnished,14,20,27,6,"Lift, Garden, Swimming Pool, Intercom, Power Backup, Gym",14003762,19668.21
+PROP0757,Sector 41,Flat,2,1394,North-East,Semi-Furnished,19,3,4,4,"Lift, Garden, Gym, Intercom",5671982,4068.85
+PROP0758,Sector 12,Studio,4,1764,West,Fully Furnished,10,11,19,9,"Security, Club House, Parking, Intercom, Lift, Garden, CCTV, Swimming Pool, Power Backup",16879555,9568.91
+PROP0759,Sector 11,Flat,3,1133,West,Unfurnished,16,16,18,5,"Swimming Pool, Garden, Intercom, Gym, Parking",3679147,3247.26
+PROP0760,Sector 39,Flat,2,1764,North-East,Semi-Furnished,19,0,8,8,"CCTV, Lift, Power Backup, Parking, Garden, Intercom, Security, Gym",15430759,8747.6
+PROP0761,Sector 26,Villa,5,2271,South,Unfurnished,15,2,11,3,"Garden, Club House, Security",28083083,12365.95
+PROP0762,Sector 18,Builder Floor,4,1744,North-West,Fully Furnished,13,0,4,7,"Intercom, Power Backup, CCTV, Security, Lift, Club House, Gym",13854396,7944.03
+PROP0763,Sector 48,Flat,4,2428,South,Fully Furnished,12,8,16,4,"Power Backup, CCTV, Garden, Club House",21114067,8696.07
+PROP0764,Sector 3,Builder Floor,4,2424,North-West,Fully Furnished,8,5,6,7,"Intercom, Security, Lift, Gym, Garden, Swimming Pool, Parking",22463422,9267.09
+PROP0765,Sector 43,Flat,5,3054,North,Semi-Furnished,9,10,12,4,"Power Backup, CCTV, Gym, Club House",13660125,4472.86
+PROP0766,Sector 42,Villa,3,1515,South,Fully Furnished,5,15,21,6,"Gym, Lift, Security, Garden, Swimming Pool, Power Backup",23239348,15339.5
+PROP0767,Sector 5,Flat,4,2414,North-East,Semi-Furnished,5,24,32,4,"Lift, Intercom, Garden, CCTV",12924565,5354.0
+PROP0768,Sector 47,Studio,3,2174,South,Unfurnished,6,18,22,5,"Security, Garden, Swimming Pool, Lift, Parking",9513135,4375.87
+PROP0769,Sector 43,Studio,3,1656,South,Semi-Furnished,5,6,8,7,"Club House, Garden, Security, Lift, Power Backup, Intercom, Parking",5778324,3489.33
+PROP0770,Sector 21,Flat,3,1287,North,Unfurnished,14,17,21,8,"Power Backup, Lift, Swimming Pool, Intercom, Security, Gym, Parking, Club House",10905746,8473.77
+PROP0771,Sector 22,Flat,2,1465,East,Semi-Furnished,4,8,14,7,"Lift, Intercom, Parking, CCTV, Swimming Pool, Garden, Club House",8488901,5794.47
+PROP0772,Sector 48,Builder Floor,2,1282,South,Fully Furnished,10,20,25,6,"Garden, CCTV, Security, Intercom, Gym, Lift",10273223,8013.43
+PROP0773,Sector 33,Builder Floor,1,1243,North,Semi-Furnished,5,1,10,5,"Club House, Security, Gym, Parking, Swimming Pool",4976859,4003.91
+PROP0774,Sector 28,Studio,4,2592,North,Semi-Furnished,17,19,26,8,"Security, Garden, Power Backup, Club House, Swimming Pool, Gym, Lift, Intercom",12788137,4933.69
+PROP0775,Sector 26,Flat,2,967,North,Semi-Furnished,3,12,20,9,"Swimming Pool, Parking, Power Backup, Security, Garden, Club House, Intercom, CCTV, Lift",11550896,11945.08
+PROP0776,Sector 25,Villa,5,2889,North-West,Unfurnished,6,24,25,5,"Swimming Pool, Garden, Lift, Parking, Gym",30898021,10695.06
+PROP0777,Sector 3,Builder Floor,4,2102,North,Semi-Furnished,6,14,19,10,"Club House, Lift, CCTV, Intercom, Security, Parking, Swimming Pool, Garden, Power Backup, Gym",19513513,9283.31
+PROP0778,Sector 10,Flat,3,1243,North-West,Semi-Furnished,1,23,30,7,"Security, CCTV, Power Backup, Swimming Pool, Club House, Parking, Intercom",13985153,11251.13
+PROP0779,Sector 28,Flat,4,2446,North,Semi-Furnished,1,0,4,6,"Security, Club House, Power Backup, Garden, Intercom, Gym",25150443,10282.27
+PROP0780,Sector 5,Studio,3,1513,East,Semi-Furnished,18,6,11,10,"Gym, CCTV, Lift, Parking, Garden, Club House, Swimming Pool, Intercom, Power Backup, Security",5121587,3385.05
+PROP0781,Sector 37,Villa,1,939,South,Unfurnished,18,22,31,6,"Gym, CCTV, Power Backup, Intercom, Parking, Security",7573152,8065.12
+PROP0782,Sector 29,Villa,5,3088,West,Unfurnished,6,2,4,8,"CCTV, Lift, Club House, Security, Gym, Power Backup, Intercom, Parking",41781242,13530.19
+PROP0783,Sector 33,Penthouse,1,1090,East,Unfurnished,1,4,10,2,"Lift, Power Backup",9433510,8654.6
+PROP0784,Sector 41,Villa,4,1947,West,Fully Furnished,1,12,14,2,"Swimming Pool, Club House",17248014,8858.76
+PROP0785,Sector 49,Flat,5,3063,West,Fully Furnished,13,15,16,3,"Parking, Power Backup, Gym",26749943,8733.25
+PROP0786,Sector 28,Penthouse,3,1749,East,Fully Furnished,2,18,20,9,"Lift, Security, Parking, CCTV, Intercom, Swimming Pool, Club House, Garden, Power Backup",34071801,19480.73
+PROP0787,Sector 50,Villa,2,1068,South,Unfurnished,13,3,5,4,"Power Backup, Club House, Lift, CCTV",7834360,7335.54
+PROP0788,Sector 29,Flat,2,1319,East,Semi-Furnished,16,11,17,9,"Club House, Parking, Gym, CCTV, Intercom, Security, Power Backup, Swimming Pool, Garden",10880552,8249.09
+PROP0789,Sector 47,Villa,2,1063,North-West,Unfurnished,16,15,24,2,"CCTV, Parking",8506733,8002.57
+PROP0790,Sector 22,Villa,4,2139,West,Semi-Furnished,1,18,26,6,"Security, CCTV, Gym, Power Backup, Swimming Pool, Garden",19082717,8921.33
+PROP0791,Sector 12,Villa,3,1916,North-East,Fully Furnished,6,17,21,10,"Gym, Parking, Power Backup, Security, CCTV, Swimming Pool, Intercom, Garden, Lift, Club House",43291320,22594.63
+PROP0792,Sector 3,Flat,2,957,North,Unfurnished,15,20,22,3,"Power Backup, Parking, Intercom",8097082,8460.9
+PROP0793,Sector 47,Builder Floor,4,1324,North-East,Fully Furnished,14,23,26,7,"Swimming Pool, Security, Garden, Intercom, Gym, Power Backup, Club House",8084670,6106.25
+PROP0794,Sector 14,Builder Floor,1,1223,West,Unfurnished,1,21,27,6,"Lift, Gym, Intercom, Parking, Power Backup, Club House",6380712,5217.26
+PROP0795,Sector 5,Builder Floor,1,888,North-East,Unfurnished,3,13,21,5,"Gym, Lift, Swimming Pool, Intercom, CCTV",4111912,4630.53
+PROP0796,Sector 13,Villa,3,1871,West,Fully Furnished,9,3,6,5,"Lift, Security, Garden, Intercom, Gym",33993275,18168.51
+PROP0797,Sector 34,Flat,3,1907,East,Semi-Furnished,15,18,19,7,"Swimming Pool, Security, Club House, Garden, CCTV, Power Backup, Parking",21214342,11124.46
+PROP0798,Sector 19,Flat,2,976,West,Semi-Furnished,4,6,8,9,"Security, Gym, Club House, Swimming Pool, Garden, Intercom, CCTV, Power Backup, Lift",8216224,8418.26
+PROP0799,Sector 18,Flat,1,1117,West,Unfurnished,5,11,16,5,"CCTV, Garden, Swimming Pool, Power Backup, Club House",9826759,8797.46
+PROP0800,Sector 43,Flat,2,1564,West,Semi-Furnished,19,13,21,6,"Club House, Power Backup, Parking, Intercom, Swimming Pool, CCTV",5628709,3598.92
+PROP0801,Sector 9,Villa,3,1194,East,Semi-Furnished,0,1,6,6,"Security, Parking, Swimming Pool, Club House, Gym, Lift",19560087,16381.98
+PROP0802,Sector 8,Flat,1,844,North-East,Semi-Furnished,4,17,26,10,"Intercom, CCTV, Club House, Parking, Swimming Pool, Security, Gym, Power Backup, Lift, Garden",10463272,12397.24
+PROP0803,Sector 10,Flat,3,1962,North-East,Fully Furnished,8,8,16,2,"Intercom, Club House",20133642,10261.8
+PROP0804,Sector 4,Flat,4,1741,North-West,Unfurnished,3,5,7,8,"Intercom, Lift, Power Backup, Swimming Pool, Garden, Parking, CCTV, Security",17465464,10031.86
+PROP0805,Sector 22,Builder Floor,3,2076,South,Unfurnished,5,3,7,4,"Power Backup, Garden, Security, Club House",9387214,4521.78
+PROP0806,Sector 43,Flat,4,1985,North-West,Semi-Furnished,6,16,20,7,"Lift, Intercom, Garden, Club House, Swimming Pool, Security, CCTV",8954915,4511.29
+PROP0807,Sector 4,Flat,1,1004,North-East,Fully Furnished,2,5,8,9,"Power Backup, Security, Club House, Intercom, Gym, Swimming Pool, CCTV, Garden, Parking",12035528,11987.58
+PROP0808,Sector 15,Villa,5,2846,North-West,Semi-Furnished,9,4,13,9,"Intercom, Swimming Pool, Power Backup, Parking, CCTV, Gym, Security, Club House, Garden",26754213,9400.64
+PROP0809,Sector 5,Builder Floor,4,1859,South,Unfurnished,4,8,10,4,"Swimming Pool, Lift, Gym, Club House",8182081,4401.33
+PROP0810,Sector 34,Builder Floor,3,1835,North-West,Semi-Furnished,6,4,6,6,"Gym, Intercom, Parking, Security, Lift, Club House",18558428,10113.58
+PROP0811,Sector 1,Builder Floor,1,1290,East,Semi-Furnished,7,7,9,6,"Security, CCTV, Lift, Swimming Pool, Parking, Intercom",8283035,6420.96
+PROP0812,Sector 7,Flat,2,1287,North,Unfurnished,14,19,21,9,"Security, Gym, Lift, Swimming Pool, Garden, Power Backup, Intercom, Parking, CCTV",5278912,4101.72
+PROP0813,Sector 37,Studio,2,1784,West,Unfurnished,4,10,16,2,"Gym, Parking",7721378,4328.13
+PROP0814,Sector 23,Studio,1,1075,West,Fully Furnished,4,17,26,2,"Swimming Pool, Club House",5796821,5392.39
+PROP0815,Sector 18,Villa,3,2062,West,Unfurnished,10,8,10,8,"Parking, Security, Lift, CCTV, Intercom, Power Backup, Club House, Swimming Pool",23740459,11513.32
+PROP0816,Sector 24,Builder Floor,2,1060,East,Fully Furnished,13,17,25,2,"Intercom, Club House",5993040,5653.81
+PROP0817,Sector 8,Builder Floor,3,1686,South,Unfurnished,1,8,11,9,"Garden, Security, Power Backup, Lift, Club House, Swimming Pool, Intercom, CCTV, Gym",17886546,10608.86
+PROP0818,Sector 50,Flat,4,1892,West,Semi-Furnished,6,4,12,9,"Lift, Parking, Security, Club House, CCTV, Swimming Pool, Gym, Power Backup, Garden",12110215,6400.75
+PROP0819,Sector 12,Flat,3,2017,South,Fully Furnished,16,9,14,7,"Parking, Gym, Lift, Garden, Security, Swimming Pool, Intercom",22591463,11200.53
+PROP0820,Sector 47,Villa,4,1978,West,Semi-Furnished,1,7,11,6,"Swimming Pool, Garden, Intercom, Parking, Gym, Security",23777216,12020.84
+PROP0821,Sector 15,Flat,4,2343,North-East,Unfurnished,3,15,16,6,"Security, Club House, Power Backup, Parking, Lift, CCTV",13578595,5795.39
+PROP0822,Sector 40,Flat,2,1482,South,Fully Furnished,11,14,23,8,"Parking, Swimming Pool, Garden, Lift, Security, Power Backup, Club House, Intercom",13111900,8847.44
+PROP0823,Sector 1,Villa,1,875,South,Fully Furnished,10,2,11,10,"Power Backup, Intercom, Lift, Parking, CCTV, Gym, Swimming Pool, Security, Garden, Club House",11119124,12707.57
+PROP0824,Sector 14,Flat,2,1746,South,Unfurnished,9,14,20,4,"Intercom, Gym, Parking, Power Backup",9448307,5411.4
+PROP0825,Sector 48,Flat,3,1864,West,Semi-Furnished,3,23,29,4,"Lift, Gym, Parking, Intercom",17359967,9313.29
+PROP0826,Sector 18,Flat,3,1406,South,Semi-Furnished,2,16,19,7,"Power Backup, Swimming Pool, Club House, Security, Parking, Lift, CCTV",14201869,10100.9
+PROP0827,Sector 33,Villa,3,2271,North-West,Unfurnished,18,4,12,7,"Gym, Garden, Security, Lift, Club House, Parking, Intercom",12583778,5541.07
+PROP0828,Sector 44,Flat,1,1192,North,Semi-Furnished,15,7,9,10,"Lift, Security, Gym, Intercom, Parking, Club House, Garden, Swimming Pool, Power Backup, CCTV",13316488,11171.55
+PROP0829,Sector 49,Flat,3,2240,South,Semi-Furnished,13,20,29,4,"Garden, Club House, Lift, Intercom",18784700,8386.03
+PROP0830,Sector 27,Flat,5,3295,North,Unfurnished,1,8,13,5,"Parking, Intercom, Garden, Lift, Gym",20922312,6349.72
+PROP0831,Sector 38,Studio,5,1812,North,Semi-Furnished,10,2,6,5,"CCTV, Gym, Power Backup, Club House, Lift",6168568,3404.29
+PROP0832,Sector 17,Flat,2,1680,West,Fully Furnished,16,9,15,3,"Intercom, Lift, Parking",10719075,6380.4
+PROP0833,Sector 43,Flat,5,2007,North-West,Fully Furnished,2,18,27,10,"Swimming Pool, Club House, Intercom, Power Backup, Security, Parking, CCTV, Lift, Gym, Garden",11538583,5749.17
+PROP0834,Sector 10,Flat,3,1736,North-West,Fully Furnished,2,13,19,8,"Intercom, Security, Garden, CCTV, Club House, Swimming Pool, Lift, Power Backup",22551795,12990.67
+PROP0835,Sector 18,Villa,3,1564,North,Semi-Furnished,5,9,15,8,"Parking, CCTV, Swimming Pool, Security, Garden, Gym, Lift, Intercom",22300572,14258.68
+PROP0836,Sector 29,Flat,3,1573,North-West,Fully Furnished,8,7,11,7,"Club House, Power Backup, Garden, Parking, CCTV, Swimming Pool, Security",15946130,10137.4
+PROP0837,Sector 49,Flat,2,1350,East,Semi-Furnished,16,3,11,10,"Gym, Garden, Parking, Power Backup, Club House, Swimming Pool, Security, Lift, CCTV, Intercom",10665396,7900.29
+PROP0838,Sector 6,Builder Floor,2,1284,South,Semi-Furnished,17,0,4,2,"Club House, Gym",4747386,3697.34
+PROP0839,Sector 2,Builder Floor,2,1289,North,Unfurnished,13,24,33,10,"Club House, Lift, Intercom, Security, Garden, CCTV, Power Backup, Swimming Pool, Gym, Parking",12255399,9507.68
+PROP0840,Sector 8,Flat,2,1164,North-West,Semi-Furnished,5,2,6,9,"Power Backup, Gym, Swimming Pool, CCTV, Garden, Parking, Club House, Lift, Intercom",14551268,12501.09
+PROP0841,Sector 38,Studio,1,1143,West,Semi-Furnished,17,4,7,10,"CCTV, Power Backup, Gym, Security, Club House, Swimming Pool, Intercom, Garden, Parking, Lift",3876740,3391.72
+PROP0842,Sector 13,Flat,3,2048,North-East,Semi-Furnished,14,0,6,2,"CCTV, Gym",18611504,9087.65
+PROP0843,Sector 49,Flat,4,1769,South,Unfurnished,12,16,24,7,"Intercom, Lift, Gym, Garden, Parking, Power Backup, Swimming Pool",14193947,8023.71
+PROP0844,Sector 21,Flat,3,1700,East,Semi-Furnished,2,10,17,10,"Lift, Garden, Security, Club House, Power Backup, Swimming Pool, Gym, Parking, Intercom, CCTV",19199280,11293.69
+PROP0845,Sector 41,Builder Floor,4,1988,North-East,Fully Furnished,13,0,2,9,"Security, CCTV, Lift, Garden, Gym, Parking, Swimming Pool, Power Backup, Club House",9662194,4860.26
+PROP0846,Sector 40,Flat,3,1337,West,Semi-Furnished,13,11,20,6,"Power Backup, Swimming Pool, Parking, Club House, CCTV, Intercom",10302506,7705.69
+PROP0847,Sector 32,Flat,3,1587,South,Semi-Furnished,0,22,28,7,"Parking, Gym, Club House, Security, Swimming Pool, Garden, Power Backup",10563157,6656.05
+PROP0848,Sector 49,Villa,3,2179,South,Semi-Furnished,12,19,20,3,"Power Backup, Garden, Swimming Pool",26252758,12048.08
+PROP0849,Sector 2,Flat,2,1108,North,Unfurnished,14,13,20,9,"Lift, Gym, Parking, Power Backup, Club House, CCTV, Security, Swimming Pool, Intercom",11595502,10465.25
+PROP0850,Sector 34,Villa,4,1576,North,Unfurnished,12,19,26,6,"Security, Lift, Garden, CCTV, Parking, Intercom",25083788,15916.11
+PROP0851,Sector 47,Flat,3,1432,East,Fully Furnished,7,19,21,10,"Security, Parking, Swimming Pool, Garden, Intercom, Power Backup, Gym, Lift, Club House, CCTV",12543580,8759.48
+PROP0852,Sector 27,Villa,2,1592,North-East,Fully Furnished,14,5,9,9,"Parking, Security, Gym, CCTV, Intercom, Club House, Swimming Pool, Power Backup, Garden",15288819,9603.53
+PROP0853,Sector 28,Flat,3,1842,South,Fully Furnished,14,13,18,2,"Security, Gym",14809797,8040.06
+PROP0854,Sector 17,Flat,3,1162,South,Semi-Furnished,9,24,28,9,"Parking, Lift, Club House, Intercom, Swimming Pool, Garden, Security, CCTV, Power Backup",8580048,7383.86
+PROP0855,Sector 31,Flat,3,1212,North,Semi-Furnished,10,17,20,4,"Lift, Security, Parking, CCTV",9951965,8211.19
+PROP0856,Sector 49,Studio,1,922,East,Semi-Furnished,4,12,13,3,"Gym, Garden, Power Backup",6178631,6701.34
+PROP0857,Sector 45,Flat,2,1357,East,Semi-Furnished,18,24,33,5,"Intercom, Garden, Security, CCTV, Gym",7518072,5540.22
+PROP0858,Sector 19,Flat,5,2227,West,Fully Furnished,6,11,14,3,"CCTV, Parking, Security",17715066,7954.68
+PROP0859,Sector 1,Builder Floor,4,2375,North,Fully Furnished,17,8,10,3,"Intercom, Swimming Pool, Garden",12301870,5179.73
+PROP0860,Sector 10,Flat,2,1440,South,Fully Furnished,16,23,26,5,"Gym, Swimming Pool, Power Backup, Security, CCTV",14268388,9908.6
+PROP0861,Sector 40,Villa,5,2709,North-East,Fully Furnished,8,19,28,3,"Club House, Lift, Intercom",32392323,11957.3
+PROP0862,Sector 12,Studio,4,1985,North-West,Semi-Furnished,11,6,7,4,"Swimming Pool, Power Backup, Security, Parking",15129443,7621.89
+PROP0863,Sector 31,Villa,2,1178,East,Unfurnished,14,24,33,2,"Garden, Intercom",12216494,10370.54
+PROP0864,Sector 42,Builder Floor,3,1644,North-West,Semi-Furnished,12,1,9,9,"Swimming Pool, Lift, Gym, Garden, Security, Power Backup, CCTV, Parking, Intercom",11959702,7274.76
+PROP0865,Sector 43,Villa,3,1715,North-West,Fully Furnished,11,16,22,3,"Garden, CCTV, Lift",11633146,6783.18
+PROP0866,Sector 24,Studio,2,1254,East,Fully Furnished,15,6,12,3,"Security, Lift, Parking",6227877,4966.41
+PROP0867,Sector 14,Flat,5,2505,South,Unfurnished,1,22,27,2,"Gym, Security",14773502,5897.61
+PROP0868,Sector 29,Villa,3,2135,North,Unfurnished,15,4,10,7,"Swimming Pool, Lift, Club House, CCTV, Parking, Security, Intercom",24725037,11580.81
+PROP0869,Sector 23,Builder Floor,2,1701,North-West,Unfurnished,9,23,24,5,"Power Backup, CCTV, Swimming Pool, Security, Garden",8211263,4827.32
+PROP0870,Sector 49,Builder Floor,2,1097,West,Unfurnished,19,24,32,10,"Security, CCTV, Swimming Pool, Gym, Garden, Parking, Club House, Power Backup, Intercom, Lift",6404762,5838.43
+PROP0871,Sector 4,Flat,3,1278,East,Semi-Furnished,15,13,20,8,"Gym, Swimming Pool, Parking, Intercom, CCTV, Power Backup, Lift, Security",11024032,8626.0
+PROP0872,Sector 34,Flat,2,1073,South,Semi-Furnished,1,2,7,2,"Intercom, Parking",14455136,13471.7
+PROP0873,Sector 40,Villa,4,1586,North-East,Unfurnished,16,19,27,3,"Garden, Power Backup, Club House",13840829,8726.88
+PROP0874,Sector 24,Flat,2,1136,North,Unfurnished,14,2,9,2,"Power Backup, Parking",6542570,5759.3
+PROP0875,Sector 14,Studio,3,2120,North-West,Fully Furnished,9,19,21,6,"Power Backup, Security, Gym, CCTV, Garden, Swimming Pool",9413296,4440.23
+PROP0876,Sector 28,Flat,2,1755,North-West,Unfurnished,12,23,25,9,"CCTV, Lift, Power Backup, Intercom, Gym, Garden, Security, Club House, Parking",14109818,8039.78
+PROP0877,Sector 1,Villa,5,2996,East,Unfurnished,0,24,33,3,"Club House, Gym, Intercom",35296537,11781.22
+PROP0878,Sector 37,Villa,5,1673,East,Unfurnished,17,1,9,5,"Club House, Security, Gym, Lift, CCTV",13791399,8243.51
+PROP0879,Sector 12,Flat,2,1412,North-East,Unfurnished,13,13,16,5,"CCTV, Power Backup, Swimming Pool, Intercom, Garden",15042635,10653.42
+PROP0880,Sector 8,Flat,5,2705,North-West,Unfurnished,4,17,24,2,"Garden, Power Backup",28441079,10514.26
+PROP0881,Sector 41,Flat,4,2227,North-East,Unfurnished,10,9,18,4,"Security, Power Backup, Garden, Intercom",9531219,4279.85
+PROP0882,Sector 49,Villa,3,2065,North-West,Unfurnished,18,11,13,3,"Garden, CCTV, Parking",18839314,9123.15
+PROP0883,Sector 31,Villa,2,1704,South,Semi-Furnished,6,21,25,10,"CCTV, Gym, Lift, Club House, Garden, Parking, Power Backup, Swimming Pool, Intercom, Security",26174930,15360.87
+PROP0884,Sector 30,Flat,5,1640,South,Fully Furnished,3,21,28,2,"Swimming Pool, CCTV",8241169,5025.1
+PROP0885,Sector 23,Flat,4,2762,West,Unfurnished,4,16,23,6,"Lift, Gym, CCTV, Club House, Intercom, Garden",18815805,6812.38
+PROP0886,Sector 42,Villa,2,908,South,Fully Furnished,16,6,9,3,"Swimming Pool, Lift, Security",9630904,10606.72
+PROP0887,Sector 38,Flat,2,1675,West,Unfurnished,11,5,8,7,"Power Backup, Security, Lift, Club House, Gym, Garden, Swimming Pool",8105500,4839.1
+PROP0888,Sector 13,Villa,5,2995,South,Unfurnished,13,8,9,8,"CCTV, Parking, Security, Gym, Power Backup, Intercom, Club House, Swimming Pool",42944567,14338.75
+PROP0889,Sector 28,Villa,3,1296,North-West,Fully Furnished,12,12,17,4,"Swimming Pool, Parking, Power Backup, Security",15696769,12111.7
+PROP0890,Sector 34,Flat,1,791,North,Semi-Furnished,1,4,8,7,"Swimming Pool, Parking, CCTV, Lift, Intercom, Club House, Power Backup",11257053,14231.42
+PROP0891,Sector 22,Builder Floor,3,2087,North,Semi-Furnished,16,3,12,4,"Intercom, Gym, Club House, CCTV",7983951,3825.56
+PROP0892,Sector 1,Flat,3,1315,South,Fully Furnished,18,3,9,5,"Garden, Power Backup, Gym, Club House, Lift",8286434,6301.47
+PROP0893,Sector 19,Flat,2,1309,North-East,Unfurnished,5,0,5,9,"Lift, Intercom, CCTV, Power Backup, Parking, Club House, Security, Garden, Swimming Pool",11353134,8673.14
+PROP0894,Sector 9,Penthouse,3,1982,West,Semi-Furnished,15,7,13,4,"Garden, Swimming Pool, Gym, Lift",26841578,13542.67
+PROP0895,Sector 38,Flat,2,1216,North-East,Fully Furnished,19,0,6,4,"Club House, Lift, Parking, CCTV",5293326,4353.06
+PROP0896,Sector 22,Flat,3,1620,South,Semi-Furnished,2,9,11,7,"Gym, Garden, Power Backup, Swimming Pool, Intercom, CCTV, Parking",9516005,5874.08
+PROP0897,Sector 41,Villa,3,1892,North-East,Fully Furnished,2,3,9,10,"Power Backup, Club House, Garden, CCTV, Intercom, Security, Gym, Swimming Pool, Lift, Parking",20300548,10729.68
+PROP0898,Sector 34,Penthouse,1,764,North-East,Semi-Furnished,13,22,25,2,"Gym, Swimming Pool",15051035,19700.31
+PROP0899,Sector 44,Flat,2,1368,North-East,Fully Furnished,5,2,5,7,"Club House, Swimming Pool, Power Backup, Gym, Lift, Parking, Security",18976963,13872.05
+PROP0900,Sector 49,Villa,3,1950,East,Fully Furnished,12,15,18,9,"CCTV, Power Backup, Parking, Intercom, Security, Swimming Pool, Lift, Garden, Club House",27590245,14148.84
+PROP0901,Sector 13,Flat,1,1275,North-West,Unfurnished,17,9,11,4,"Swimming Pool, Intercom, Garden, Club House",11671556,9154.16
+PROP0902,Sector 14,Villa,3,1721,South,Unfurnished,0,2,3,10,"CCTV, Lift, Security, Intercom, Parking, Gym, Garden, Club House, Swimming Pool, Power Backup",17677636,10271.72
+PROP0903,Sector 45,Villa,2,1752,North-West,Unfurnished,15,2,3,4,"Club House, Power Backup, Lift, Gym",14203395,8106.96
+PROP0904,Sector 47,Studio,2,1754,South,Unfurnished,1,2,11,5,"Swimming Pool, Security, Power Backup, CCTV, Club House",8402182,4790.3
+PROP0905,Sector 22,Builder Floor,4,2348,West,Fully Furnished,10,13,20,10,"Lift, Garden, Swimming Pool, Power Backup, Club House, CCTV, Parking, Intercom, Security, Gym",12615011,5372.66
+PROP0906,Sector 15,Penthouse,4,1667,East,Fully Furnished,0,5,6,4,"Security, Garden, Club House, Lift",20647905,12386.27
+PROP0907,Sector 22,Flat,3,1697,East,Semi-Furnished,4,5,8,6,"Gym, Power Backup, CCTV, Lift, Security, Parking",9290708,5474.78
+PROP0908,Sector 46,Studio,2,1657,North-West,Semi-Furnished,2,21,24,8,"Lift, Intercom, Garden, Parking, Club House, Gym, Security, Power Backup",13632688,8227.33
+PROP0909,Sector 38,Studio,2,1311,North-West,Fully Furnished,2,23,32,9,"Gym, Garden, Parking, Club House, Power Backup, Intercom, Lift, Swimming Pool, Security",5890297,4492.98
+PROP0910,Sector 22,Flat,1,1180,East,Unfurnished,11,11,12,4,"Club House, Power Backup, Garden, Parking",5653779,4791.34
+PROP0911,Sector 32,Penthouse,3,2012,North-West,Semi-Furnished,6,2,10,5,"Garden, Security, Swimming Pool, Lift, CCTV",21286952,10580.0
+PROP0912,Sector 7,Builder Floor,3,1539,North-West,Fully Furnished,16,14,15,5,"Swimming Pool, CCTV, Garden, Gym, Club House",6083109,3952.64
+PROP0913,Sector 2,Builder Floor,3,1134,South,Unfurnished,1,17,21,10,"Club House, CCTV, Swimming Pool, Intercom, Gym, Parking, Lift, Power Backup, Garden, Security",14091389,12426.27
+PROP0914,Sector 10,Villa,2,1158,South,Semi-Furnished,12,4,5,4,"Gym, Garden, Intercom, Parking",16999078,14679.69
+PROP0915,Sector 50,Flat,3,1527,East,Unfurnished,16,22,25,7,"Club House, Garden, Security, CCTV, Gym, Intercom, Swimming Pool",6914657,4528.26
+PROP0916,Sector 47,Flat,2,1075,North,Semi-Furnished,0,24,28,10,"Intercom, Security, Gym, Lift, Club House, CCTV, Power Backup, Parking, Swimming Pool, Garden",8458982,7868.82
+PROP0917,Sector 14,Penthouse,5,1656,North-West,Semi-Furnished,13,1,9,6,"Garden, Club House, CCTV, Intercom, Parking, Security",15475086,9344.86
+PROP0918,Sector 33,Flat,2,1068,West,Semi-Furnished,4,1,8,6,"Lift, Garden, Gym, CCTV, Power Backup, Swimming Pool",5321837,4982.99
+PROP0919,Sector 8,Studio,5,1546,North,Fully Furnished,6,21,23,3,"Power Backup, Garden, Club House",14322690,9264.35
+PROP0920,Sector 21,Builder Floor,5,3078,North-West,Unfurnished,9,8,12,7,"Swimming Pool, Intercom, Lift, Parking, Club House, Gym, Garden",23306372,7571.92
+PROP0921,Sector 13,Villa,2,1727,North-West,Fully Furnished,3,7,11,4,"CCTV, Swimming Pool, Gym, Intercom",34834214,20170.36
+PROP0922,Sector 12,Flat,3,1698,North-West,Unfurnished,9,21,28,10,"Club House, CCTV, Power Backup, Garden, Gym, Parking, Security, Intercom, Swimming Pool, Lift",20397458,12012.64
+PROP0923,Sector 16,Studio,3,2122,West,Semi-Furnished,2,4,6,3,"Security, Garden, Power Backup",8834909,4163.48
+PROP0924,Sector 32,Flat,4,1502,North,Fully Furnished,19,20,26,4,"Intercom, Garden, CCTV, Club House",6987878,4652.38
+PROP0925,Sector 20,Penthouse,1,875,North-West,Semi-Furnished,10,17,21,3,"Club House, Lift, Gym",10241954,11705.09
+PROP0926,Sector 29,Villa,3,1268,East,Unfurnished,6,1,9,9,"Garden, Parking, Swimming Pool, Lift, CCTV, Security, Club House, Intercom, Gym",17060598,13454.73
+PROP0927,Sector 39,Penthouse,2,1120,North,Unfurnished,15,18,24,7,"Parking, Gym, Club House, Security, CCTV, Swimming Pool, Garden",16398988,14641.95
+PROP0928,Sector 16,Villa,2,1527,North-East,Unfurnished,0,0,5,9,"Power Backup, Swimming Pool, Garden, Lift, Club House, Security, Parking, Gym, Intercom",14580038,9548.16
+PROP0929,Sector 48,Flat,3,1878,South,Semi-Furnished,17,5,11,3,"Club House, Garden, Power Backup",13467318,7171.1
+PROP0930,Sector 24,Villa,5,2050,North-West,Fully Furnished,15,23,25,8,"Gym, Swimming Pool, Garden, CCTV, Security, Intercom, Club House, Lift",23943988,11679.99
+PROP0931,Sector 8,Studio,1,1024,North-West,Semi-Furnished,18,12,17,2,"Security, Swimming Pool",6250242,6103.75
+PROP0932,Sector 34,Studio,3,1179,East,Semi-Furnished,15,9,18,3,"Garden, Club House, Parking",8528697,7233.84
+PROP0933,Sector 50,Studio,2,1044,South,Unfurnished,10,0,1,8,"Parking, Garden, Security, Power Backup, Gym, Intercom, Lift, CCTV",4116952,3943.44
+PROP0934,Sector 42,Flat,4,2680,North-West,Fully Furnished,19,21,27,10,"Club House, Intercom, Power Backup, Swimming Pool, Garden, Parking, Security, CCTV, Gym, Lift",21933770,8184.24
+PROP0935,Sector 37,Flat,3,2161,North-West,Fully Furnished,8,23,27,3,"Intercom, Lift, CCTV",16030784,7418.22
+PROP0936,Sector 46,Builder Floor,3,1983,West,Unfurnished,17,23,31,9,"Intercom, Club House, Garden, CCTV, Power Backup, Security, Gym, Swimming Pool, Parking",13852095,6985.42
+PROP0937,Sector 9,Flat,3,1908,East,Fully Furnished,16,7,9,8,"Security, Swimming Pool, Club House, Lift, Parking, Power Backup, Gym, Intercom",17647985,9249.47
+PROP0938,Sector 24,Villa,2,1645,North-East,Semi-Furnished,19,6,11,4,"Parking, Gym, Intercom, CCTV",13701683,8329.29
+PROP0939,Sector 4,Flat,1,884,North-West,Unfurnished,7,3,8,7,"Security, Parking, Club House, CCTV, Swimming Pool, Garden, Gym",7670934,8677.53
+PROP0940,Sector 36,Builder Floor,3,1601,South,Fully Furnished,3,8,11,2,"CCTV, Parking",16262837,10157.92
+PROP0941,Sector 3,Villa,2,1651,East,Semi-Furnished,7,22,27,6,"Swimming Pool, Intercom, Lift, Parking, Security, CCTV",26019383,15759.77
+PROP0942,Sector 45,Flat,3,1978,West,Semi-Furnished,14,7,14,8,"Garden, Club House, CCTV, Parking, Security, Intercom, Swimming Pool, Power Backup",11383206,5754.91
+PROP0943,Sector 29,Flat,5,2735,North,Unfurnished,4,14,19,9,"Power Backup, Swimming Pool, Gym, Club House, Intercom, Parking, Security, Lift, Garden",26392959,9650.08
+PROP0944,Sector 44,Builder Floor,1,741,South,Semi-Furnished,3,0,4,7,"Lift, Power Backup, Intercom, CCTV, Club House, Swimming Pool, Garden",8089375,10916.84
+PROP0945,Sector 46,Flat,3,1987,North-East,Fully Furnished,7,2,10,5,"Parking, Swimming Pool, CCTV, Gym, Security",20718331,10426.94
+PROP0946,Sector 30,Flat,3,1252,North,Semi-Furnished,11,8,9,3,"Swimming Pool, Gym, CCTV",5012973,4003.97
+PROP0947,Sector 1,Studio,3,2160,North,Unfurnished,10,15,19,5,"Gym, Swimming Pool, CCTV, Parking, Club House",10040816,4648.53
+PROP0948,Sector 14,Flat,3,1582,East,Unfurnished,3,12,20,2,"Club House, Parking",9440015,5967.14
+PROP0949,Sector 26,Villa,2,1525,North-West,Fully Furnished,9,13,18,5,"Swimming Pool, Garden, Security, Club House, CCTV",26701800,17509.38
+PROP0950,Sector 43,Flat,3,2296,North-West,Fully Furnished,0,19,23,7,"Gym, Swimming Pool, Intercom, Power Backup, Garden, Lift, Parking",13211341,5754.07
+PROP0951,Sector 5,Builder Floor,3,2288,North-West,Fully Furnished,17,21,26,2,"CCTV, Parking",8808879,3850.03
+PROP0952,Sector 40,Flat,2,1481,South,Fully Furnished,18,10,17,5,"Swimming Pool, Power Backup, Intercom, Security, Lift",11112896,7503.64
+PROP0953,Sector 19,Villa,1,795,North-East,Fully Furnished,14,14,16,2,"Swimming Pool, Power Backup",9090477,11434.56
+PROP0954,Sector 36,Flat,1,970,South,Unfurnished,0,2,6,6,"Security, Parking, Club House, Garden, Gym, CCTV",11156966,11502.03
+PROP0955,Sector 7,Studio,2,1452,North-West,Fully Furnished,4,6,8,3,"Club House, Parking, Swimming Pool",5119927,3526.12
+PROP0956,Sector 4,Builder Floor,2,1435,South,Fully Furnished,12,11,15,9,"Security, Swimming Pool, Intercom, Gym, CCTV, Parking, Club House, Lift, Garden",12775405,8902.72
+PROP0957,Sector 26,Penthouse,1,951,West,Unfurnished,2,19,26,4,"Garden, Parking, CCTV, Gym",17294432,18185.52
+PROP0958,Sector 21,Villa,1,1008,North-West,Semi-Furnished,3,6,12,4,"Club House, Power Backup, Parking, Security",15297739,15176.33
+PROP0959,Sector 21,Flat,2,1740,South,Semi-Furnished,2,2,11,9,"Garden, Intercom, Parking, CCTV, Swimming Pool, Club House, Security, Power Backup, Gym",19680677,11310.73
+PROP0960,Sector 15,Villa,2,1568,North,Fully Furnished,8,10,14,6,"Security, Gym, Parking, Intercom, Garden, Swimming Pool",15444839,9850.02
+PROP0961,Sector 4,Penthouse,2,1214,West,Fully Furnished,6,23,30,6,"CCTV, Swimming Pool, Club House, Parking, Intercom, Power Backup",22378030,18433.3
+PROP0962,Sector 17,Builder Floor,3,1713,North,Fully Furnished,0,5,11,7,"Gym, Garden, Swimming Pool, Lift, Security, Power Backup, Club House",12843544,7497.69
+PROP0963,Sector 4,Flat,3,1373,West,Unfurnished,12,24,26,10,"CCTV, Lift, Club House, Garden, Swimming Pool, Power Backup, Gym, Parking, Security, Intercom",11391445,8296.76
+PROP0964,Sector 10,Flat,2,1265,North-East,Semi-Furnished,8,24,29,5,"Swimming Pool, Gym, Security, Garden, Intercom",12582665,9946.77
+PROP0965,Sector 40,Flat,3,1550,North,Semi-Furnished,8,0,9,3,"Parking, Swimming Pool, Intercom",12488848,8057.32
+PROP0966,Sector 43,Flat,1,1010,North-East,Unfurnished,12,24,31,3,"CCTV, Swimming Pool, Gym",3982421,3942.99
+PROP0967,Sector 25,Flat,2,1454,West,Semi-Furnished,1,0,6,7,"Garden, Power Backup, Parking, CCTV, Security, Gym, Club House",13215168,9088.84
+PROP0968,Sector 10,Flat,3,1550,East,Fully Furnished,10,2,9,6,"Club House, Swimming Pool, Parking, CCTV, Security, Power Backup",16417726,10592.08
+PROP0969,Sector 36,Studio,2,1462,East,Unfurnished,6,15,24,6,"Gym, Parking, Garden, Club House, Swimming Pool, Lift",10667048,7296.2
+PROP0970,Sector 33,Builder Floor,2,911,North,Unfurnished,14,0,4,10,"Club House, CCTV, Power Backup, Parking, Lift, Intercom, Swimming Pool, Security, Gym, Garden",3541838,3887.86
+PROP0971,Sector 28,Villa,2,1778,South,Unfurnished,18,14,21,3,"Garden, CCTV, Swimming Pool",15645976,8799.76
+PROP0972,Sector 4,Flat,3,2100,South,Fully Furnished,12,11,12,7,"Swimming Pool, Power Backup, Parking, Security, Gym, Garden, Club House",20070101,9557.19
+PROP0973,Sector 46,Villa,3,1908,North-West,Unfurnished,16,0,8,7,"Club House, Lift, Garden, Security, Swimming Pool, Intercom, CCTV",24149469,12656.95
+PROP0974,Sector 16,Builder Floor,4,2380,East,Fully Furnished,17,8,9,10,"Swimming Pool, Lift, CCTV, Intercom, Garden, Security, Power Backup, Parking, Gym, Club House",12200114,5126.1
+PROP0975,Sector 40,Builder Floor,5,2269,North-West,Semi-Furnished,16,13,20,8,"Intercom, Power Backup, Security, Garden, Lift, Club House, CCTV, Swimming Pool",13329085,5874.43
+PROP0976,Sector 7,Penthouse,2,1378,North-West,Fully Furnished,2,1,7,9,"Power Backup, CCTV, Club House, Swimming Pool, Gym, Security, Garden, Intercom, Parking",14584582,10583.88
+PROP0977,Sector 19,Villa,3,1210,West,Semi-Furnished,3,1,7,3,"Lift, Swimming Pool, Security",13883584,11474.04
+PROP0978,Sector 16,Villa,5,3117,North-West,Semi-Furnished,3,12,18,10,"Intercom, Gym, Garden, Security, CCTV, Lift, Power Backup, Parking, Club House, Swimming Pool",31930892,10244.11
+PROP0979,Sector 10,Villa,3,1299,South,Unfurnished,3,5,14,5,"Club House, Swimming Pool, Power Backup, Parking, Intercom",21086710,16233.03
+PROP0980,Sector 31,Villa,3,2103,West,Unfurnished,15,15,16,7,"Intercom, CCTV, Lift, Power Backup, Garden, Club House, Security",23598382,11221.29
+PROP0981,Sector 50,Flat,2,985,North-West,Semi-Furnished,0,4,7,3,"Security, Swimming Pool, Club House",6098026,6190.89
+PROP0982,Sector 45,Builder Floor,3,1131,North-East,Unfurnished,17,24,31,4,"Club House, Lift, Garden, CCTV",4489023,3969.07
+PROP0983,Sector 24,Builder Floor,4,2386,East,Unfurnished,1,1,5,5,"Club House, Lift, Garden, CCTV, Power Backup",15848736,6642.39
+PROP0984,Sector 28,Flat,2,1785,North-West,Fully Furnished,18,19,24,3,"Parking, Intercom, Gym",12388585,6940.38
+PROP0985,Sector 28,Builder Floor,2,1750,North-West,Fully Furnished,0,20,25,2,"Lift, Power Backup",15634265,8933.87
+PROP0986,Sector 7,Studio,3,1363,North-East,Fully Furnished,4,6,9,5,"Security, Gym, Lift, Swimming Pool, Power Backup",5485028,4024.23
+PROP0987,Sector 3,Flat,2,1418,East,Unfurnished,0,12,15,10,"CCTV, Security, Parking, Garden, Lift, Intercom, Swimming Pool, Power Backup, Gym, Club House",16779854,11833.47
+PROP0988,Sector 34,Flat,2,928,East,Semi-Furnished,12,17,23,3,"Club House, Lift, Security",10757171,11591.78
+PROP0989,Sector 42,Flat,1,1021,South,Fully Furnished,12,11,20,8,"Parking, Garden, Security, CCTV, Power Backup, Gym, Club House, Swimming Pool",9172361,8983.7
+PROP0990,Sector 27,Builder Floor,5,2283,South,Semi-Furnished,16,18,23,5,"Intercom, Swimming Pool, Gym, Garden, Lift",10462859,4582.94
+PROP0991,Sector 37,Flat,4,1680,West,Semi-Furnished,3,10,19,5,"Security, CCTV, Club House, Lift, Parking",12509622,7446.2
+PROP0992,Sector 12,Flat,1,1161,East,Semi-Furnished,4,1,10,2,"Power Backup, Garden",13696537,11797.19
+PROP0993,Sector 17,Villa,1,1069,East,Unfurnished,3,20,29,9,"Power Backup, Security, Parking, Intercom, CCTV, Swimming Pool, Club House, Gym, Lift",10818137,10119.87
+PROP0994,Sector 6,Studio,3,1816,East,Unfurnished,12,13,21,3,"Security, Gym, Power Backup",5402397,2974.89
+PROP0995,Sector 21,Flat,2,1268,North-West,Semi-Furnished,8,10,11,4,"Club House, Parking, Garden, Swimming Pool",11994600,9459.46
+PROP0996,Sector 16,Studio,3,1948,East,Unfurnished,17,13,21,8,"Intercom, Lift, Power Backup, Swimming Pool, CCTV, Club House, Garden, Parking",6315694,3242.14
+PROP0997,Sector 27,Villa,3,1785,North-East,Semi-Furnished,15,23,27,5,"Intercom, Garden, CCTV, Club House, Swimming Pool",13637660,7640.15
+PROP0998,Sector 11,Flat,2,1718,East,Unfurnished,13,11,19,8,"Parking, Lift, Power Backup, Garden, Security, Intercom, Swimming Pool, CCTV",6633007,3860.89
+PROP0999,Sector 12,Villa,3,1400,South,Fully Furnished,0,17,26,8,"Gym, CCTV, Garden, Lift, Power Backup, Club House, Security, Swimming Pool",34903693,24931.21
+PROP1000,Sector 27,Villa,3,1400,South,Fully Furnished,19,19,24,5,"Gym, Security, Garden, Swimming Pool, Club House",10346658,7390.47
